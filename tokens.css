@@ -1,0 +1,51 @@
+/* VetMentor · cores e letra copiadas do Lovable da Lara ("Pet Pal Health", 12/12/2026), medidas nas capturas:
+ * verde-água #62B8AC (botões, ícones, aba ativa) · azul-marinho #2E5592 (títulos, botão Entrar) · fundo #F4FAFC com brilho #DBF4F1
+ * letra Inter (a mais parecida com a dela) · base de 18 px (melhoria nossa para o público mais velho)
+ */
+:root {
+  --color-verde: oklch(72.5% 0.086 183.8);
+  --color-verde-hover: oklch(66% 0.09 183.8);
+  --color-verde-ink: oklch(45% 0.07 183.8);
+  --color-verde-soft: oklch(95% 0.024 188);
+  --color-verde-soft-2: oklch(91% 0.04 186);
+  --color-marinho: oklch(45.3% 0.11 259);
+  --color-marinho-hover: oklch(39% 0.11 259);
+  --color-branco: oklch(100% 0 0);
+  --color-paper: oklch(98.1% 0.007 219.6);
+  --color-brilho: oklch(94.8% 0.026 188);
+  --color-brilho-2: oklch(93% 0.02 250);
+  --color-cinza: oklch(95.8% 0.007 233.6);
+  --color-cinza-2: oklch(92% 0.01 233);
+  --color-ink: oklch(30% 0.04 255);
+  --color-ink-2: oklch(51.4% 0.016 231.5);
+  --color-ink-3: oklch(60% 0.014 231);
+  --color-rule: oklch(93% 0.008 230);
+  --color-amarelo-soft: oklch(96% 0.019 83);
+  --color-amarelo-borda: oklch(88% 0.05 83);
+  --color-amarelo-ink: oklch(40% 0.07 70);
+  --color-alerta: oklch(55% 0.19 27);
+  --color-alerta-soft: oklch(95% 0.03 25);
+  --color-laranja: oklch(50% 0.13 50);
+  --color-laranja-soft: oklch(95% 0.035 60);
+  --color-ok: oklch(52% 0.11 155);
+  --color-ok-soft: oklch(94% 0.04 155);
+  --color-perto-soft: oklch(95% 0.05 85);
+  --color-perto-ink: oklch(45% 0.09 70);
+  --color-heart: oklch(60% 0.2 20);
+  --color-sombra: oklch(45% 0.05 240 / 0.08);
+
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* Emoji das espécies como no desenho dela (no Windows sai o Segoe UI Emoji). */
+  --font-emoji: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+
+  --text-2xs: 0.6875rem; --text-xs: 0.75rem; --text-sm: 0.8125rem; --text-md: 0.9375rem; --text-lg: 1.0625rem;
+  --text-xl: 1.25rem; --text-2xl: 1.5rem; --text-3xl: 1.75rem;
+
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px;
+  --radius-sm: 14px; --radius-md: 22px; --radius-lg: 30px; --radius-pill: 999px;
+  --sombra: 0 2px 6px var(--color-sombra), 0 10px 28px var(--color-sombra);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --coluna: 560px;
+  --barra: 72px;
+}
