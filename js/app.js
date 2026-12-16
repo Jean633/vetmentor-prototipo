@@ -74,7 +74,7 @@ function salvar() {
 // ---------- ajudantes ----------
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const ic = (nome, cls = '') => `<span class="ic ${cls}" style="--i:url(/icons/${nome}.svg)" aria-hidden="true"></span>`;
+const ic = (nome, cls = '') => `<span class="ic ${cls}" style="--i:url(icons/${nome}.svg)" aria-hidden="true"></span>`;
 // Fotos do Unsplash (licença Unsplash). shortcut: carregadas da internet, sem cópia local.
 const foto = (id, w, h) => `https://images.unsplash.com/photo-${id}?w=${w}&h=${h}&fit=crop&crop=faces,center&q=70&auto=format`;
 const especie = id => D.ESPECIES.find(e => e.id === id) || D.ESPECIES.at(-1);
