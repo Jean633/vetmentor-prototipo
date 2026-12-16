@@ -9436,11 +9436,11 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Muitas aves escolhem o girassol primeiro na mistura de sementes. Um trabalho de conclusão de curso da UFRA (2022) e o Manual MSD descrevem essa semente como rica em gordura e pobre em cálcio e em aminoácidos essenciais, e indicam que dietas só de sementes podem ter pouca vitamina A."
+    "x": "Muitas aves escolhem o girassol primeiro na mistura de sementes. O Manual MSD descreve essa semente como rica em gordura e pobre em cálcio e em aminoácidos essenciais, e dietas só de sementes podem ter pouca vitamina A."
    },
    {
     "t": "p",
-    "x": "No hospital veterinário da UFPB, um TCC de 2021 olhou as fichas de 42 psitacídeos atendidos em 2019 e 2020: a maioria comia mistura de sementes como alimento principal. A autora relaciona esse tipo de dieta a sobrepeso, tumor de gordura (lipoma) e aterosclerose."
+    "x": "Num hospital veterinário da Paraíba, entre 42 psitacídeos atendidos em 2019 e 2020, a maioria comia mistura de sementes como alimento principal. Esse tipo de dieta é ligado a sobrepeso, tumor de gordura (lipoma) e aterosclerose."
    },
    {
     "t": "p",
@@ -9461,6 +9461,108 @@ export const GUIAS = {
   ],
   "secoes": [
    {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Valores de aves de companhia, segundo o Manual MSD. Conte a respiração com a ave calma, antes de pegar nela."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves com menos de 300 g: de 30 a 60 movimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves de 400 g a 1 kg: de 15 a 30 movimentos por minuto. Pese a ave para saber em qual faixa ela está."
+     },
+     {
+      "t": "li",
+      "x": "Coração: acelera muito quando a ave é segurada; um papagaio grande contido costuma passar de 250 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo da maioria dos psitacídeos: de 39 °C a 41 °C."
+     },
+     {
+      "t": "li",
+      "x": "Fezes: a parte branca, parecida com giz, é o ácido úrico que sai pelos rins."
+     },
+     {
+      "t": "li",
+      "x": "Peso: uma pesagem certa ajuda a acompanhar a saúde e a recuperação. Na troca de sementes por ração, se a ave perder mais de 10 % do peso, ligue para o veterinário. Se não der para pesar, observe as fezes e ligue se a quantidade diminuir."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 32]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora, sem esperar:"
+     },
+     {
+      "t": "li",
+      "x": "Ave encolhida, fraca, sem reação ou deitada no fundo da gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que não para, de qualquer parte, principalmente da asa, do bico ou do pé."
+     },
+     {
+      "t": "li",
+      "x": "Dificuldade para respirar: a ave costuma precisar de oxigênio no hospital veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea fazendo força, com a barriga inchada e a cauda subindo e descendo a cada respiração: pode ser ovo preso."
+     },
+     {
+      "t": "li",
+      "x": "Tecido para fora da cloaca: o prolapso do oviduto precisa de atendimento imediato."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, mesmo que a ave pareça bem:"
+     },
+     {
+      "t": "li",
+      "x": "Mancar, dificuldade para mexer a asa, secreção, fezes diferentes ou menos atividade."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que já parou: não mexa no coágulo, para não voltar a sangrar, e leve para exame assim que puder."
+     },
+     {
+      "t": "rot",
+      "x": "Enquanto espera o atendimento:"
+     },
+     {
+      "t": "li",
+      "x": "Lugar quieto e fácil de aquecer, como um banheiro, de 27 °C a 32 °C até a consulta."
+     },
+     {
+      "t": "li",
+      "x": "Caixa de transporte segura, com pelo menos três lados cobertos por uma toalha."
+     },
+     {
+      "t": "li",
+      "x": "Se precisar segurar, envolva a ave com cuidado pelas costas e nunca aperte o peito: isso dificulta a respiração."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [33, 34]"
+     }
+    ]
+   },
+   {
     "titulo": "Alimentação: o que evitar e por quê",
     "blocos": [
      {
@@ -9469,7 +9571,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Abacate: num estudo publicado em 1989, de 8 periquitos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD cita o periquito, o canário e a calopsita como aves sensíveis ao abacate."
+      "x": "Abacate: numa publicação de 1989, de 8 periquitos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD cita o periquito, o canário e a calopsita como aves sensíveis ao abacate."
      },
      {
       "t": "li",
@@ -9505,7 +9607,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Não encontramos estudo científico que comprove que a semente de uva (ou a uva) faça mal às aves. Também não encontramos estudo que prove que ela seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
+      "x": "Não encontramos comprovação de que a semente de uva (ou a uva) faça mal às aves, nem de que seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
      },
      {
       "t": "rot",
@@ -9521,7 +9623,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Num estudo alemão de 2025 com 692 aves, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
+      "x": "Em 692 aves avaliadas na Alemanha em 2025, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
      },
      {
       "t": "p",
@@ -9542,7 +9644,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Ave acima do peso pode não mostrar nenhum sinal no começo. O Manual MSD indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. Um estudo de 2024 com mais de 26 mil laudos de patologia de psitacídeos encontrou 450 lipomas e mostrou que o periquito-australiano teve cerca de 3,4 vezes mais chance de ter tumor de gordura do que a média das outras espécies."
+        "x": "Ave acima do peso pode não mostrar nenhum sinal no começo. O Manual MSD indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. Em mais de 26 mil laudos de patologia de psitacídeos (2024), apareceram 450 lipomas, e o periquito-australiano teve cerca de 3,4 vezes mais chance de ter tumor de gordura do que a média das outras espécies."
        },
        {
         "t": "rot",
@@ -9652,7 +9754,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de gordura no fígado. Os TCCs e revisões brasileiros sobre psitacídeos relacionam o quadro a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema."
+        "x": "É o acúmulo de gordura no fígado, ligado a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema."
        },
        {
         "t": "rot",
@@ -9707,7 +9809,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Um estudo da USP com papagaios atendidos entre 1957 e 1961 encontrou o problema em 42 de 121 aves, ligado à alimentação."
+        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Entre papagaios atendidos em São Paulo de 1957 a 1961, o problema apareceu em 42 de 121 aves, ligado à alimentação."
        },
        {
         "t": "rot",
@@ -9758,7 +9860,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de placas de gordura nas artérias. Num estudo com 7.683 aves, a idade e o sexo feminino apareceram ligados a mais risco, e calopsitas, papagaios do gênero Amazona e papagaios-cinzentos tiveram mais chance. Dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
+        "x": "É o acúmulo de placas de gordura nas artérias. Em 7.683 aves avaliadas, a idade e o sexo feminino apareceram ligados a mais risco, e calopsitas, papagaios do gênero Amazona e papagaios-cinzentos tiveram mais chance. Dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
        },
        {
         "t": "rot",
@@ -9954,7 +10056,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Medidas exatas de gaiola e temperatura ideal para o periquito: não achamos em fonte acadêmica aberta; converse com o veterinário sobre o seu caso."
+      "x": "Medidas exatas de gaiola e temperatura ideal para o periquito: não achamos em fonte técnica aberta; converse com o veterinário sobre o seu caso."
      },
      {
       "t": "p",
@@ -9966,7 +10068,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Um TCC sobre o tema (CEULP/ULBRA, 2021) descreve que muitas vezes o primeiro e único sinal é a morte súbita da ave."
+        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Muitas vezes o primeiro e único sinal é a morte súbita da ave."
        },
        {
         "t": "rot",
@@ -10022,7 +10124,7 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "p",
-      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Um TCC de revisão (UniLeão, 2024) sobre aves que se machucam ou arrancam as penas indica que as causas costumam ser várias juntas e que vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
+      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Em aves que se machucam ou arrancam as penas, as causas costumam ser várias juntas, e vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
      },
      {
       "t": "item",
@@ -10141,11 +10243,11 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Verduras inteiras para bicar: num estudo da UFLA (2017) com 16 calopsitas, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %. O grupo com talo também comeu mais ração."
+      "x": "Verduras inteiras para bicar: em 16 calopsitas observadas em 2017, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %. O grupo com talo também comeu mais ração."
      },
      {
       "t": "li",
-      "x": "Balanços, escadas e poleiros diferentes: um TCC da UFRA (2023) reúne estudos de enriquecimento físico com calopsitas usando esses itens."
+      "x": "Balanços, escadas e poleiros diferentes são itens de enriquecimento físico usados com calopsitas."
      },
      {
       "t": "li",
@@ -10157,7 +10259,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Num estudo da UFPR (2026) com 30 periquitos-de-colar, sem enriquecimento as aves passavam 48 % do tempo paradas no poleiro, e com enriquecimento ficaram menos paradas. Cerca de 20 % das aves não interagiram com nada: cada ave tem o seu gosto, e é sugerido testar opções diferentes."
+      "x": "Em 30 periquitos-de-colar observados no Paraná em 2026, sem enriquecimento as aves passavam 48 % do tempo paradas no poleiro, e com enriquecimento ficaram menos paradas. Cerca de 20 % das aves não interagiram com nada: cada ave tem o seu gosto, e é sugerido testar opções diferentes."
      },
      {
       "t": "img",
@@ -10168,6 +10270,113 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [5, 10, 12, 28]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Além do vapor do antiaderente (veja Ambiente certo e ambiente errado), o Manual MSD cita:"
+     },
+     {
+      "t": "li",
+      "x": "Chumbo: persiana, bijuteria, fundo de espelho, brinquedo de ave, tela de arame e peso de cortina."
+     },
+     {
+      "t": "li",
+      "x": "Zinco: tudo o que é galvanizado, como brinquedo, corrente, tela, sino e chave."
+     },
+     {
+      "t": "li",
+      "x": "Gás do antiaderente também sai de ferro de passar, capa de tábua de passar e alguns fornos autolimpantes."
+     },
+     {
+      "t": "li",
+      "x": "Cigarro: a fumaça e também o resíduo nas mãos, nos dedos, no cabelo e na roupa de quem fuma."
+     },
+     {
+      "t": "li",
+      "x": "Aerossóis, como alguns aromatizadores de carpete, perfume, desodorizador de ambiente, vela e sistema de aquecimento novo podem irritar ou intoxicar a ave na gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Óleos essenciais: as vias respiratórias das aves são muito sensíveis, e o difusor ligado é um risco a mais."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para aves de companhia. Deixe as plantas fora do alcance e pergunte ao veterinário antes de soltar a ave perto delas."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [35, 36]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cortar demais as penas da asa, principalmente junto com o corte de unhas: a ave pode cair e machucar o bico ou o peito, e a ave jovem pode ficar com problema de comportamento. Cortar as penas de uma asa só não é recomendado."
+     },
+     {
+      "t": "li",
+      "x": "Trocar sementes por ração de uma vez, ou com a ave magra ou doente: a troca é aos poucos e só com a ave sadia."
+     },
+     {
+      "t": "li",
+      "x": "Não pesar a ave: o peso certo ajuda a ver doença cedo."
+     },
+     {
+      "t": "li",
+      "x": "Brinquedo, corrente ou sino galvanizado, ou ave solta perto de persiana e bijuteria."
+     },
+     {
+      "t": "li",
+      "x": "Fumar perto da ave ou pegar nela sem lavar as mãos depois de fumar."
+     },
+     {
+      "t": "li",
+      "x": "Difusor de óleo essencial, aromatizador ou vela no mesmo cômodo."
+     },
+     {
+      "t": "li",
+      "x": "Varrer ou aspirar a sujeira da gaiola a seco: levanta pó das fezes."
+     },
+     {
+      "t": "li",
+      "x": "Achar que a areia (grit) é obrigatória: o Manual MSD indica que os psitacídeos, que tiram a casca da semente antes de comer, não precisam dela."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 35, 36, 37, 38]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): para transportar aves de companhia, o Ministério da Agricultura exige a GTA, emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama."
+     },
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (IN 50/2013): influenza aviária, de imediato, já na suspeita; doença de Newcastle e laringotraqueíte infecciosa, de imediato, na suspeita; clamidiose aviária, micoplasmose (M. gallisepticum, M. meleagridis e M. synoviae) e quatro salmonelas (S. Enteritidis, S. Gallinarum, S. Pullorum e S. Typhimurium), de imediato, quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Comunicar é obrigação de qualquer cidadão. Não é preciso ter diagnóstico confirmado, e o serviço é gratuito: pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a psitacose é uma doença respiratória de pessoas causada por uma bactéria que infecta principalmente aves. Na limpeza da gaiola, molhe a sujeira com água ou desinfetante antes, não varra nem aspire a seco, use luvas e máscara com ave doente e lave as mãos com água corrente e sabão depois de mexer na ave, nas fezes e nos objetos da gaiola."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [37, 39, 40, 41]"
      }
     ]
    },
@@ -10229,7 +10438,18 @@ export const GUIAS = {
    "27. HOPPES, S. M. Doenças reprodutivas de aves de estimação. Manual MSD de Veterinária, 2024. Disponível em: https://www.msdvetmanual.com/pt/exotic-and-laboratory-animals/aves-de-estima%C3%A7%C3%A3o/doen%C3%A7as-reprodutivas-de-aves-de-estima%C3%A7%C3%A3o. Acesso em: 15 dez. 2026.",
    "28. HOPPES, S. M. Nutritional diseases of pet birds. MSD Veterinary Manual, revisão set. 2021, atualizado jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/nutritional-diseases-of-pet-birds. Acesso em: 15 dez. 2026.",
    "29. MSD VETERINARY MANUAL. Disorders affecting multiple body systems of pet birds (versão para tutores). Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/disorders-affecting-multiple-body-systems-of-pet-birds. Acesso em: 15 dez. 2026.",
-   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Melopsittacus undulatus Alice Springs Desert Park (crop 2)\", de Richard.Fisher, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Melopsittacus_undulatus_Alice_Springs_Desert_Park_(crop_2).jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração."
+   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Melopsittacus undulatus Alice Springs Desert Park (crop 2)\", de Richard.Fisher, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Melopsittacus_undulatus_Alice_Springs_Desert_Park_(crop_2).jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração.",
+   "31. HOPPES, S. M. Management of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em set. 2024. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "32. HESS, L. Kidney and urinary tract disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/kidney-and-urinary-tract-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "33. HESS, L. Injuries and accidents of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/injuries-and-accidents-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "34. HESS, L. Reproductive disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/reproductive-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "35. HOPPES, S. M. Toxicoses of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em maio 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/toxicoses-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "36. BENSON, K. Toxicoses from essential oils in animals. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., revisado em mar. 2025. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals. Acesso em: 16 dez. 2026.",
+   "37. CENTERS FOR DISEASE CONTROL AND PREVENTION. Preventing psittacosis. Atlanta: CDC, 18 set. 2025. Disponível em: https://www.cdc.gov/psittacosis/prevention/index.html. Acesso em: 16 dez. 2026.",
+   "38. NIJBOER, J.; FENS, A. Nutrition in psittacines. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jul. 2026. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/nutrition-exotic-and-zoo-animals/nutrition-in-psittacines. Acesso em: 16 dez. 2026.",
+   "39. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "40. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "41. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Periquito"
  },
@@ -10254,11 +10474,11 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Um TCC da UFPB (2021) olhou as fichas de 42 psitacídeos atendidos no hospital veterinário da universidade em 2019 e 2020. Das 42 aves, 26 eram calopsitas. A maioria comia mistura de sementes como alimento principal, e a autora relaciona esse tipo de dieta a sobrepeso, tumor de gordura (lipoma) e aterosclerose."
+    "x": "Entre 42 psitacídeos atendidos num hospital veterinário da Paraíba em 2019 e 2020, 26 eram calopsitas. A maioria comia mistura de sementes como alimento principal, e esse tipo de dieta é ligado a sobrepeso, tumor de gordura (lipoma) e aterosclerose."
    },
    {
     "t": "p",
-    "x": "A semente de girassol, a preferida de muitas aves, é descrita por um TCC da UFRA (2022) e pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais. Por isso, é sugerido que a base da alimentação seja ração extrusada própria para a espécie, com verduras e legumes, e que sementes fiquem como petisco. A troca de dieta deve ser feita aos poucos e com orientação do veterinário, conferindo se a ave está realmente comendo o alimento novo."
+    "x": "A semente de girassol, a preferida de muitas aves, é descrita pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais. Por isso, é sugerido que a base da alimentação seja ração extrusada própria para a espécie, com verduras e legumes, e que sementes fiquem como petisco. A troca de dieta deve ser feita aos poucos e com orientação do veterinário, conferindo se a ave está realmente comendo o alimento novo."
    },
    {
     "t": "p",
@@ -10275,6 +10495,108 @@ export const GUIAS = {
   ],
   "secoes": [
    {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Valores de aves de companhia, segundo o Manual MSD. Conte a respiração com a ave calma, antes de pegar nela."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves com menos de 300 g: de 30 a 60 movimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves de 400 g a 1 kg: de 15 a 30 movimentos por minuto. Pese a ave para saber em qual faixa ela está."
+     },
+     {
+      "t": "li",
+      "x": "Coração: acelera muito quando a ave é segurada; um papagaio grande contido costuma passar de 250 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo da maioria dos psitacídeos: de 39 °C a 41 °C."
+     },
+     {
+      "t": "li",
+      "x": "Fezes: a parte branca, parecida com giz, é o ácido úrico que sai pelos rins."
+     },
+     {
+      "t": "li",
+      "x": "Peso: uma pesagem certa ajuda a acompanhar a saúde e a recuperação. Na troca de sementes por ração, se a ave perder mais de 10 % do peso, ligue para o veterinário. Se não der para pesar, observe as fezes e ligue se a quantidade diminuir."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 32]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora, sem esperar:"
+     },
+     {
+      "t": "li",
+      "x": "Ave encolhida, fraca, sem reação ou deitada no fundo da gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que não para, de qualquer parte, principalmente da asa, do bico ou do pé."
+     },
+     {
+      "t": "li",
+      "x": "Dificuldade para respirar: a ave costuma precisar de oxigênio no hospital veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea fazendo força, com a barriga inchada e a cauda subindo e descendo a cada respiração: pode ser ovo preso."
+     },
+     {
+      "t": "li",
+      "x": "Tecido para fora da cloaca: o prolapso do oviduto precisa de atendimento imediato."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, mesmo que a ave pareça bem:"
+     },
+     {
+      "t": "li",
+      "x": "Mancar, dificuldade para mexer a asa, secreção, fezes diferentes ou menos atividade."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que já parou: não mexa no coágulo, para não voltar a sangrar, e leve para exame assim que puder."
+     },
+     {
+      "t": "rot",
+      "x": "Enquanto espera o atendimento:"
+     },
+     {
+      "t": "li",
+      "x": "Lugar quieto e fácil de aquecer, como um banheiro, de 27 °C a 32 °C até a consulta."
+     },
+     {
+      "t": "li",
+      "x": "Caixa de transporte segura, com pelo menos três lados cobertos por uma toalha."
+     },
+     {
+      "t": "li",
+      "x": "Se precisar segurar, envolva a ave com cuidado pelas costas e nunca aperte o peito: isso dificulta a respiração."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [33, 34]"
+     }
+    ]
+   },
+   {
     "titulo": "Alimentação: o que evitar e por quê",
     "blocos": [
      {
@@ -10283,7 +10605,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Abacate: o Manual MSD cita a calopsita, o periquito e o canário como aves sensíveis ao abacate. Num estudo publicado em 1989, de 8 periquitos que receberam abacate amassado, 6 morreram entre 24 e 47 horas."
+      "x": "Abacate: o Manual MSD cita a calopsita, o periquito e o canário como aves sensíveis ao abacate. Numa publicação de 1989, de 8 periquitos que receberam abacate amassado, 6 morreram entre 24 e 47 horas."
      },
      {
       "t": "li",
@@ -10319,7 +10641,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Não encontramos estudo científico que comprove que a semente de uva (ou a uva) faça mal às aves. Também não encontramos estudo que prove que ela seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
+      "x": "Não encontramos comprovação de que a semente de uva (ou a uva) faça mal às aves, nem de que seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
      },
      {
       "t": "rot",
@@ -10331,7 +10653,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Num estudo alemão de 2025 com 692 aves, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
+      "x": "Em 692 aves avaliadas na Alemanha em 2025, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
      },
      {
       "t": "p",
@@ -10407,7 +10729,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Ave acima do peso pode não mostrar nenhum sinal no começo. O Manual MSD indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. No levantamento da UFPB (2021), 8 das 42 aves atendidas estavam acima do peso e 1 estava obesa."
+        "x": "Ave acima do peso pode não mostrar nenhum sinal no começo. O Manual MSD indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. Num hospital veterinário da Paraíba (2019 e 2020), 8 das 42 aves atendidas estavam acima do peso e 1 estava obesa."
        },
        {
         "t": "rot",
@@ -10466,7 +10788,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de placas de gordura nas artérias. Num estudo com 7.683 aves, a calopsita esteve entre os grupos com mais chance, junto com os papagaios do gênero Amazona e o papagaio-cinzento; a idade e o sexo feminino também apareceram ligados a mais risco. Dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
+        "x": "É o acúmulo de placas de gordura nas artérias. Em 7.683 aves avaliadas, a calopsita esteve entre os grupos com mais chance, junto com os papagaios do gênero Amazona e o papagaio-cinzento; a idade e o sexo feminino também apareceram ligados a mais risco. Dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
        },
        {
         "t": "rot",
@@ -10564,7 +10886,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Um estudo da USP com papagaios atendidos entre 1957 e 1961 encontrou o problema em 42 de 121 aves, ligado à alimentação."
+        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Entre papagaios atendidos em São Paulo de 1957 a 1961, o problema apareceu em 42 de 121 aves, ligado à alimentação."
        },
        {
         "t": "rot",
@@ -10717,7 +11039,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Medidas exatas de gaiola e temperatura ideal para a calopsita: não achamos em fonte acadêmica aberta; converse com o veterinário sobre o seu caso."
+      "x": "Medidas exatas de gaiola e temperatura ideal para a calopsita: não achamos em fonte técnica aberta; converse com o veterinário sobre o seu caso."
      },
      {
       "t": "p",
@@ -10729,7 +11051,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Um TCC sobre o tema (CEULP/ULBRA, 2021) descreve que muitas vezes o primeiro e único sinal é a morte súbita da ave."
+        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Muitas vezes o primeiro e único sinal é a morte súbita da ave."
        },
        {
         "t": "rot",
@@ -10785,7 +11107,7 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "p",
-      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Um TCC de revisão (UniLeão, 2024) sobre aves que se machucam ou arrancam as penas indica que as causas costumam ser várias juntas e que vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
+      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Em aves que se machucam ou arrancam as penas, as causas costumam ser várias juntas, e vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
      },
      {
       "t": "item",
@@ -10902,11 +11224,11 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Verduras inteiras para bicar: num estudo da UFLA (2017) com 16 calopsitas, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %. O grupo com talo também comeu mais ração."
+      "x": "Verduras inteiras para bicar: em 16 calopsitas observadas em 2017, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %. O grupo com talo também comeu mais ração."
      },
      {
       "t": "li",
-      "x": "Balanços, escadas e poleiros diferentes: um TCC da UFRA (2023) reúne estudos de enriquecimento físico com calopsitas usando esses itens."
+      "x": "Balanços, escadas e poleiros diferentes são itens de enriquecimento físico usados com calopsitas."
      },
      {
       "t": "li",
@@ -10926,7 +11248,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Cada ave tem o seu gosto: num estudo da UFPR (2026) com periquitos-de-colar, cerca de 20 % das aves não interagiram com nenhum item oferecido. É sugerido testar opções diferentes."
+      "x": "Cada ave tem o seu gosto: em periquitos-de-colar observados em 2026, cerca de 20 % das aves não interagiram com nenhum item oferecido. É sugerido testar opções diferentes."
      },
      {
       "t": "img",
@@ -10937,6 +11259,113 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [5, 10, 12, 28]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Além do vapor do antiaderente (veja Ambiente certo e ambiente errado), o Manual MSD cita:"
+     },
+     {
+      "t": "li",
+      "x": "Chumbo: persiana, bijuteria, fundo de espelho, brinquedo de ave, tela de arame e peso de cortina."
+     },
+     {
+      "t": "li",
+      "x": "Zinco: tudo o que é galvanizado, como brinquedo, corrente, tela, sino e chave."
+     },
+     {
+      "t": "li",
+      "x": "Gás do antiaderente também sai de ferro de passar, capa de tábua de passar e alguns fornos autolimpantes."
+     },
+     {
+      "t": "li",
+      "x": "Cigarro: a fumaça e também o resíduo nas mãos, nos dedos, no cabelo e na roupa de quem fuma."
+     },
+     {
+      "t": "li",
+      "x": "Aerossóis, como alguns aromatizadores de carpete, perfume, desodorizador de ambiente, vela e sistema de aquecimento novo podem irritar ou intoxicar a ave na gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Óleos essenciais: as vias respiratórias das aves são muito sensíveis, e o difusor ligado é um risco a mais."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para aves de companhia. Deixe as plantas fora do alcance e pergunte ao veterinário antes de soltar a ave perto delas."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [35, 36]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cortar demais as penas da asa, principalmente junto com o corte de unhas: a ave pode cair e machucar o bico ou o peito, e a ave jovem pode ficar com problema de comportamento. Cortar as penas de uma asa só não é recomendado."
+     },
+     {
+      "t": "li",
+      "x": "Trocar sementes por ração de uma vez, ou com a ave magra ou doente: a troca é aos poucos e só com a ave sadia."
+     },
+     {
+      "t": "li",
+      "x": "Não pesar a ave: o peso certo ajuda a ver doença cedo."
+     },
+     {
+      "t": "li",
+      "x": "Brinquedo, corrente ou sino galvanizado, ou ave solta perto de persiana e bijuteria."
+     },
+     {
+      "t": "li",
+      "x": "Fumar perto da ave ou pegar nela sem lavar as mãos depois de fumar."
+     },
+     {
+      "t": "li",
+      "x": "Difusor de óleo essencial, aromatizador ou vela no mesmo cômodo."
+     },
+     {
+      "t": "li",
+      "x": "Varrer ou aspirar a sujeira da gaiola a seco: levanta pó das fezes."
+     },
+     {
+      "t": "li",
+      "x": "Achar que a areia (grit) é obrigatória: o Manual MSD indica que os psitacídeos, que tiram a casca da semente antes de comer, não precisam dela."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 35, 36, 37, 38]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): para transportar aves de companhia, o Ministério da Agricultura exige a GTA, emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama."
+     },
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (IN 50/2013): influenza aviária, de imediato, já na suspeita; doença de Newcastle e laringotraqueíte infecciosa, de imediato, na suspeita; clamidiose aviária, micoplasmose (M. gallisepticum, M. meleagridis e M. synoviae) e quatro salmonelas (S. Enteritidis, S. Gallinarum, S. Pullorum e S. Typhimurium), de imediato, quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Comunicar é obrigação de qualquer cidadão. Não é preciso ter diagnóstico confirmado, e o serviço é gratuito: pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a psitacose é uma doença respiratória de pessoas causada por uma bactéria que infecta principalmente aves. Na limpeza da gaiola, molhe a sujeira com água ou desinfetante antes, não varra nem aspire a seco, use luvas e máscara com ave doente e lave as mãos com água corrente e sabão depois de mexer na ave, nas fezes e nos objetos da gaiola."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [37, 39, 40, 41]"
      }
     ]
    },
@@ -10996,7 +11425,18 @@ export const GUIAS = {
    "27. HOPPES, S. M. Doenças reprodutivas de aves de estimação. Manual MSD de Veterinária, 2024. Disponível em: https://www.msdvetmanual.com/pt/exotic-and-laboratory-animals/aves-de-estima%C3%A7%C3%A3o/doen%C3%A7as-reprodutivas-de-aves-de-estima%C3%A7%C3%A3o. Acesso em: 15 dez. 2026.",
    "28. HOPPES, S. M. Nutritional diseases of pet birds. MSD Veterinary Manual, revisão set. 2021, atualizado jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/nutritional-diseases-of-pet-birds. Acesso em: 15 dez. 2026.",
    "29. MSD VETERINARY MANUAL. Disorders affecting multiple body systems of pet birds (versão para tutores). Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/disorders-affecting-multiple-body-systems-of-pet-birds. Acesso em: 15 dez. 2026.",
-   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Cockatiel 3\", de Ganatron (paulweberphoto.com), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cockatiel_3.jpg; \"Cockatiel with plucked shoulder\", de Zandperl (Wikipedia em inglês), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Cockatiel_with_plucked_shoulder.jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração."
+   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Cockatiel 3\", de Ganatron (paulweberphoto.com), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cockatiel_3.jpg; \"Cockatiel with plucked shoulder\", de Zandperl (Wikipedia em inglês), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Cockatiel_with_plucked_shoulder.jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração.",
+   "31. HOPPES, S. M. Management of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em set. 2024. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "32. HESS, L. Kidney and urinary tract disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/kidney-and-urinary-tract-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "33. HESS, L. Injuries and accidents of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/injuries-and-accidents-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "34. HESS, L. Reproductive disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/reproductive-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "35. HOPPES, S. M. Toxicoses of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em maio 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/toxicoses-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "36. BENSON, K. Toxicoses from essential oils in animals. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., revisado em mar. 2025. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals. Acesso em: 16 dez. 2026.",
+   "37. CENTERS FOR DISEASE CONTROL AND PREVENTION. Preventing psittacosis. Atlanta: CDC, 18 set. 2025. Disponível em: https://www.cdc.gov/psittacosis/prevention/index.html. Acesso em: 16 dez. 2026.",
+   "38. NIJBOER, J.; FENS, A. Nutrition in psittacines. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jul. 2026. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/nutrition-exotic-and-zoo-animals/nutrition-in-psittacines. Acesso em: 16 dez. 2026.",
+   "39. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "40. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "41. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Calopsita"
  },
@@ -11021,11 +11461,11 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Num estudo da UFPR apresentado em 2026, com 30 periquitos-de-colar, as aves sem enriquecimento passavam 48 % do tempo paradas no poleiro. Quando receberam itens para explorar, ficaram menos tempo paradas. A caixa de ovo atraiu as aves mais rápido, e a palha de milho prendeu a atenção por mais tempo."
+    "x": "Em 30 periquitos-de-colar observados no Paraná em 2026, as aves sem enriquecimento passavam 48 % do tempo paradas no poleiro. Quando receberam itens para explorar, ficaram menos tempo paradas. A caixa de ovo atraiu as aves mais rápido, e a palha de milho prendeu a atenção por mais tempo."
    },
    {
     "t": "p",
-    "x": "O mesmo estudo mostrou que cerca de 20 % das aves não interagiram com nada. Cada ave tem o seu gosto, e é sugerido testar opções diferentes e trocar com frequência."
+    "x": "Nesse mesmo grupo, cerca de 20 % das aves não interagiram com nada. Cada ave tem o seu gosto, e é sugerido testar opções diferentes e trocar com frequência."
    },
    {
     "t": "p",
@@ -11042,6 +11482,108 @@ export const GUIAS = {
   ],
   "secoes": [
    {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Valores de aves de companhia, segundo o Manual MSD. Conte a respiração com a ave calma, antes de pegar nela."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves com menos de 300 g: de 30 a 60 movimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves de 400 g a 1 kg: de 15 a 30 movimentos por minuto. Pese a ave para saber em qual faixa ela está."
+     },
+     {
+      "t": "li",
+      "x": "Coração: acelera muito quando a ave é segurada; um papagaio grande contido costuma passar de 250 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo da maioria dos psitacídeos: de 39 °C a 41 °C."
+     },
+     {
+      "t": "li",
+      "x": "Fezes: a parte branca, parecida com giz, é o ácido úrico que sai pelos rins."
+     },
+     {
+      "t": "li",
+      "x": "Peso: uma pesagem certa ajuda a acompanhar a saúde e a recuperação. Na troca de sementes por ração, se a ave perder mais de 10 % do peso, ligue para o veterinário. Se não der para pesar, observe as fezes e ligue se a quantidade diminuir."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 32]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora, sem esperar:"
+     },
+     {
+      "t": "li",
+      "x": "Ave encolhida, fraca, sem reação ou deitada no fundo da gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que não para, de qualquer parte, principalmente da asa, do bico ou do pé."
+     },
+     {
+      "t": "li",
+      "x": "Dificuldade para respirar: a ave costuma precisar de oxigênio no hospital veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea fazendo força, com a barriga inchada e a cauda subindo e descendo a cada respiração: pode ser ovo preso."
+     },
+     {
+      "t": "li",
+      "x": "Tecido para fora da cloaca: o prolapso do oviduto precisa de atendimento imediato."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, mesmo que a ave pareça bem:"
+     },
+     {
+      "t": "li",
+      "x": "Mancar, dificuldade para mexer a asa, secreção, fezes diferentes ou menos atividade."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que já parou: não mexa no coágulo, para não voltar a sangrar, e leve para exame assim que puder."
+     },
+     {
+      "t": "rot",
+      "x": "Enquanto espera o atendimento:"
+     },
+     {
+      "t": "li",
+      "x": "Lugar quieto e fácil de aquecer, como um banheiro, de 27 °C a 32 °C até a consulta."
+     },
+     {
+      "t": "li",
+      "x": "Caixa de transporte segura, com pelo menos três lados cobertos por uma toalha."
+     },
+     {
+      "t": "li",
+      "x": "Se precisar segurar, envolva a ave com cuidado pelas costas e nunca aperte o peito: isso dificulta a respiração."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [33, 34]"
+     }
+    ]
+   },
+   {
     "titulo": "Alimentação: o que evitar e por quê",
     "blocos": [
      {
@@ -11050,7 +11592,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Abacate: num estudo publicado em 1989, de 8 periquitos-australianos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD descreve o abacate como perigoso para várias aves."
+      "x": "Abacate: numa publicação de 1989, de 8 periquitos-australianos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD descreve o abacate como perigoso para várias aves."
      },
      {
       "t": "li",
@@ -11086,7 +11628,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Não encontramos estudo científico que comprove que a semente de uva (ou a uva) faça mal às aves. Também não encontramos estudo que prove que ela seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
+      "x": "Não encontramos comprovação de que a semente de uva (ou a uva) faça mal às aves, nem de que seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
      },
      {
       "t": "rot",
@@ -11094,7 +11636,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "A semente de girassol é descrita por um TCC da UFRA (2022) e pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais."
+      "x": "A semente de girassol é descrita pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais."
      },
      {
       "t": "li",
@@ -11119,7 +11661,7 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "p",
-      "x": "Não achamos, em fonte acadêmica brasileira aberta, um levantamento das doenças mais comuns do ring neck. Os itens abaixo vêm de estudos com psitacídeos em geral e dos relatos com a espécie citados em cada um."
+      "x": "Não achamos, em fonte brasileira aberta, um levantamento das doenças mais comuns do ring neck. Os itens abaixo vêm de fontes sobre psitacídeos em geral e dos relatos com a espécie citados em cada um."
      },
      {
       "t": "grupo",
@@ -11131,7 +11673,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Um relato de caso brasileiro (2026) descreveu um ring neck alimentado com girassol com coceira, penas alteradas e descamação no bico. Um estudo da USP com papagaios atendidos entre 1957 e 1961 encontrou o problema em 42 de 121 aves."
+        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Um relato de caso brasileiro (2026) descreveu um ring neck alimentado com girassol com coceira, penas alteradas e descamação no bico. Entre papagaios atendidos em São Paulo de 1957 a 1961, o problema apareceu em 42 de 121 aves."
        },
        {
         "t": "rot",
@@ -11182,7 +11724,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Ave acima do peso pode não mostrar nenhum sinal no começo. O Manual MSD indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. Num levantamento de hospital veterinário da UFPB (2021), a autora relaciona dieta de sementes a sobrepeso, lipoma e aterosclerose em psitacídeos."
+        "x": "Ave acima do peso pode não mostrar nenhum sinal no começo. O Manual MSD indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. A dieta de sementes é ligada a sobrepeso, lipoma e aterosclerose em psitacídeos."
        },
        {
         "t": "rot",
@@ -11241,7 +11783,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de gordura no fígado. Os TCCs e revisões brasileiros sobre psitacídeos relacionam o quadro a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema."
+        "x": "É o acúmulo de gordura no fígado, ligado a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema."
        },
        {
         "t": "rot",
@@ -11296,7 +11838,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de placas de gordura nas artérias. Num estudo com 7.683 psitacídeos, a idade e o sexo feminino apareceram ligados a mais risco, e um estudo alemão de 2025 ligou a dieta só de sementes a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
+        "x": "É o acúmulo de placas de gordura nas artérias. Em 7.683 psitacídeos, a idade e o sexo feminino apareceram ligados a mais risco, e em aves avaliadas na Alemanha em 2025 a dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
        },
        {
         "t": "rot",
@@ -11398,7 +11940,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É uma doença viral (circovírus) que pode atingir penas, bico e defesas do corpo. Em 2026, pesquisadores brasileiros descreveram um surto em ring necks de três criatórios de Fortaleza (CE): 13 filhotes perderam penas, comeram menos e emagreceram, e o exame de PCR encontrou o vírus em todos. Os autores alertam que o ring neck pode levar o vírus a papagaios nativos."
+        "x": "É uma doença viral (circovírus) que pode atingir penas, bico e defesas do corpo. Em 2026, foi descrito um surto em ring necks de três criatórios de Fortaleza (CE): 13 filhotes perderam penas, comeram menos e emagreceram, e o exame de PCR encontrou o vírus em todos. O ring neck pode levar o vírus a papagaios nativos."
        },
        {
         "t": "rot",
@@ -11490,7 +12032,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Medidas exatas de gaiola e temperatura ideal para o ring neck: não achamos em fonte acadêmica aberta; converse com o veterinário sobre o seu caso."
+      "x": "Medidas exatas de gaiola e temperatura ideal para o ring neck: não achamos em fonte técnica aberta; converse com o veterinário sobre o seu caso."
      },
      {
       "t": "p",
@@ -11502,7 +12044,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Um TCC sobre o tema (CEULP/ULBRA, 2021) descreve que muitas vezes o primeiro e único sinal é a morte súbita da ave."
+        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Muitas vezes o primeiro e único sinal é a morte súbita da ave."
        },
        {
         "t": "rot",
@@ -11558,7 +12100,7 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "p",
-      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Um TCC de revisão (UniLeão, 2024) sobre aves que se machucam ou arrancam as penas indica que as causas costumam ser várias juntas e que vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento. No ring neck, perda de penas também pode estar ligada à doença do bico e das penas (veja Enfermidades)."
+      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Em aves que se machucam ou arrancam as penas, as causas costumam ser várias juntas, e vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento. No ring neck, perda de penas também pode estar ligada à doença do bico e das penas (veja Enfermidades)."
      },
      {
       "t": "item",
@@ -11641,7 +12183,7 @@ export const GUIAS = {
        },
        {
         "t": "li",
-        "x": "Enriquecimento ambiental, trocado com frequência: no estudo da UFPR, as aves com enriquecimento ficaram menos tempo paradas."
+        "x": "Enriquecimento ambiental, trocado com frequência: em periquitos-de-colar, as aves com enriquecimento ficaram menos tempo paradas."
        },
        {
         "t": "li",
@@ -11669,7 +12211,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Caixa de ovo e palha de milho: foram os itens que mais atraíram os ring necks no estudo da UFPR (2026)."
+      "x": "Caixa de ovo e palha de milho: foram os itens que mais atraíram periquitos-de-colar observados no Paraná em 2026."
      },
      {
       "t": "li",
@@ -11681,7 +12223,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Verduras inteiras para bicar: num estudo da UFLA (2017) com calopsitas, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %."
+      "x": "Verduras inteiras para bicar: em calopsitas observadas em 2017, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %."
      },
      {
       "t": "li",
@@ -11704,6 +12246,113 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [5, 10, 12, 28]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Além do vapor do antiaderente (veja Ambiente certo e ambiente errado), o Manual MSD cita:"
+     },
+     {
+      "t": "li",
+      "x": "Chumbo: persiana, bijuteria, fundo de espelho, brinquedo de ave, tela de arame e peso de cortina."
+     },
+     {
+      "t": "li",
+      "x": "Zinco: tudo o que é galvanizado, como brinquedo, corrente, tela, sino e chave."
+     },
+     {
+      "t": "li",
+      "x": "Gás do antiaderente também sai de ferro de passar, capa de tábua de passar e alguns fornos autolimpantes."
+     },
+     {
+      "t": "li",
+      "x": "Cigarro: a fumaça e também o resíduo nas mãos, nos dedos, no cabelo e na roupa de quem fuma."
+     },
+     {
+      "t": "li",
+      "x": "Aerossóis, como alguns aromatizadores de carpete, perfume, desodorizador de ambiente, vela e sistema de aquecimento novo podem irritar ou intoxicar a ave na gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Óleos essenciais: as vias respiratórias das aves são muito sensíveis, e o difusor ligado é um risco a mais."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para aves de companhia. Deixe as plantas fora do alcance e pergunte ao veterinário antes de soltar a ave perto delas."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [35, 36]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cortar demais as penas da asa, principalmente junto com o corte de unhas: a ave pode cair e machucar o bico ou o peito, e a ave jovem pode ficar com problema de comportamento. Cortar as penas de uma asa só não é recomendado."
+     },
+     {
+      "t": "li",
+      "x": "Trocar sementes por ração de uma vez, ou com a ave magra ou doente: a troca é aos poucos e só com a ave sadia."
+     },
+     {
+      "t": "li",
+      "x": "Não pesar a ave: o peso certo ajuda a ver doença cedo."
+     },
+     {
+      "t": "li",
+      "x": "Brinquedo, corrente ou sino galvanizado, ou ave solta perto de persiana e bijuteria."
+     },
+     {
+      "t": "li",
+      "x": "Fumar perto da ave ou pegar nela sem lavar as mãos depois de fumar."
+     },
+     {
+      "t": "li",
+      "x": "Difusor de óleo essencial, aromatizador ou vela no mesmo cômodo."
+     },
+     {
+      "t": "li",
+      "x": "Varrer ou aspirar a sujeira da gaiola a seco: levanta pó das fezes."
+     },
+     {
+      "t": "li",
+      "x": "Achar que a areia (grit) é obrigatória: o Manual MSD indica que os psitacídeos, que tiram a casca da semente antes de comer, não precisam dela."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 35, 36, 37, 38]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): para transportar aves de companhia, o Ministério da Agricultura exige a GTA, emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama."
+     },
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (IN 50/2013): influenza aviária, de imediato, já na suspeita; doença de Newcastle e laringotraqueíte infecciosa, de imediato, na suspeita; clamidiose aviária, micoplasmose (M. gallisepticum, M. meleagridis e M. synoviae) e quatro salmonelas (S. Enteritidis, S. Gallinarum, S. Pullorum e S. Typhimurium), de imediato, quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Comunicar é obrigação de qualquer cidadão. Não é preciso ter diagnóstico confirmado, e o serviço é gratuito: pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a psitacose é uma doença respiratória de pessoas causada por uma bactéria que infecta principalmente aves. Na limpeza da gaiola, molhe a sujeira com água ou desinfetante antes, não varra nem aspire a seco, use luvas e máscara com ave doente e lave as mãos com água corrente e sabão depois de mexer na ave, nas fezes e nos objetos da gaiola."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [37, 39, 40, 41]"
      }
     ]
    },
@@ -11767,7 +12416,18 @@ export const GUIAS = {
    "27. HOPPES, S. M. Doenças reprodutivas de aves de estimação. Manual MSD de Veterinária, 2024. Disponível em: https://www.msdvetmanual.com/pt/exotic-and-laboratory-animals/aves-de-estima%C3%A7%C3%A3o/doen%C3%A7as-reprodutivas-de-aves-de-estima%C3%A7%C3%A3o. Acesso em: 15 dez. 2026.",
    "28. HOPPES, S. M. Nutritional diseases of pet birds. MSD Veterinary Manual, revisão set. 2021, atualizado jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/nutritional-diseases-of-pet-birds. Acesso em: 15 dez. 2026.",
    "29. MSD VETERINARY MANUAL. Disorders affecting multiple body systems of pet birds (versão para tutores). Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/disorders-affecting-multiple-body-systems-of-pet-birds. Acesso em: 15 dez. 2026.",
-   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Rose-ringed parakeet (Psittacula krameri borealis) male Jaipur 2\", de Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(Psittacula_krameri_borealis)_male_Jaipur_2.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração."
+   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Rose-ringed parakeet (Psittacula krameri borealis) male Jaipur 2\", de Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(Psittacula_krameri_borealis)_male_Jaipur_2.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração.",
+   "31. HOPPES, S. M. Management of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em set. 2024. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "32. HESS, L. Kidney and urinary tract disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/kidney-and-urinary-tract-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "33. HESS, L. Injuries and accidents of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/injuries-and-accidents-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "34. HESS, L. Reproductive disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/reproductive-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "35. HOPPES, S. M. Toxicoses of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em maio 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/toxicoses-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "36. BENSON, K. Toxicoses from essential oils in animals. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., revisado em mar. 2025. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals. Acesso em: 16 dez. 2026.",
+   "37. CENTERS FOR DISEASE CONTROL AND PREVENTION. Preventing psittacosis. Atlanta: CDC, 18 set. 2025. Disponível em: https://www.cdc.gov/psittacosis/prevention/index.html. Acesso em: 16 dez. 2026.",
+   "38. NIJBOER, J.; FENS, A. Nutrition in psittacines. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jul. 2026. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/nutrition-exotic-and-zoo-animals/nutrition-in-psittacines. Acesso em: 16 dez. 2026.",
+   "39. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "40. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "41. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Ring neck"
  },
@@ -11796,11 +12456,11 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Um TCC da Universidade de Brasília (2018) avaliou 4 papagaios-verdadeiros que chegaram ao Centro de Triagem de Animais Silvestres de Brasília depois de uma apreensão de 171 aves em Unaí (MG). Eles tinham perda parcial do pigmento escuro das penas, que ficavam amareladas (flavismo). Os exames de sangue mostraram alteração principalmente nas enzimas do fígado, e o exame para o vírus da doença do bico e das penas deu negativo. Isso aumentou a suspeita de um problema de nutrição, mas o trabalho não conseguiu fazer todos os exames e não provou a causa."
+    "x": "Em Brasília, 4 papagaios-verdadeiros que chegaram ao Centro de Triagem de Animais Silvestres, depois de uma apreensão de 171 aves em Unaí (MG), tinham perda parcial do pigmento escuro das penas, que ficavam amareladas (flavismo). Os exames de sangue mostraram alteração principalmente nas enzimas do fígado, e o exame para o vírus da doença do bico e das penas deu negativo. Isso aumentou a suspeita de um problema de nutrição, mas nem todos os exames foram feitos e a causa não foi confirmada."
    },
    {
     "t": "p",
-    "x": "O mesmo TCC lista outras causas possíveis para a mudança de cor das penas: problemas nutricionais, alteração da tireoide, intoxicação por chumbo, tumor na hipófise e o circovírus. Por isso, pena amarelada pode indicar várias coisas, e quem investiga é o veterinário."
+    "x": "Outras causas possíveis para a mudança de cor das penas: problemas nutricionais, alteração da tireoide, intoxicação por chumbo, tumor na hipófise e o circovírus. Por isso, pena amarelada pode indicar várias coisas, e quem investiga é o veterinário."
    },
    {
     "t": "p",
@@ -11817,6 +12477,108 @@ export const GUIAS = {
   ],
   "secoes": [
    {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Valores de aves de companhia, segundo o Manual MSD. Conte a respiração com a ave calma, antes de pegar nela."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves com menos de 300 g: de 30 a 60 movimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves de 400 g a 1 kg: de 15 a 30 movimentos por minuto. Pese a ave para saber em qual faixa ela está."
+     },
+     {
+      "t": "li",
+      "x": "Coração: acelera muito quando a ave é segurada; um papagaio grande contido costuma passar de 250 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo da maioria dos psitacídeos: de 39 °C a 41 °C."
+     },
+     {
+      "t": "li",
+      "x": "Fezes: a parte branca, parecida com giz, é o ácido úrico que sai pelos rins."
+     },
+     {
+      "t": "li",
+      "x": "Peso: uma pesagem certa ajuda a acompanhar a saúde e a recuperação. Na troca de sementes por ração, se a ave perder mais de 10 % do peso, ligue para o veterinário. Se não der para pesar, observe as fezes e ligue se a quantidade diminuir."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [32, 33]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora, sem esperar:"
+     },
+     {
+      "t": "li",
+      "x": "Ave encolhida, fraca, sem reação ou deitada no fundo da gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que não para, de qualquer parte, principalmente da asa, do bico ou do pé."
+     },
+     {
+      "t": "li",
+      "x": "Dificuldade para respirar: a ave costuma precisar de oxigênio no hospital veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea fazendo força, com a barriga inchada e a cauda subindo e descendo a cada respiração: pode ser ovo preso."
+     },
+     {
+      "t": "li",
+      "x": "Tecido para fora da cloaca: o prolapso do oviduto precisa de atendimento imediato."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, mesmo que a ave pareça bem:"
+     },
+     {
+      "t": "li",
+      "x": "Mancar, dificuldade para mexer a asa, secreção, fezes diferentes ou menos atividade."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que já parou: não mexa no coágulo, para não voltar a sangrar, e leve para exame assim que puder."
+     },
+     {
+      "t": "rot",
+      "x": "Enquanto espera o atendimento:"
+     },
+     {
+      "t": "li",
+      "x": "Lugar quieto e fácil de aquecer, como um banheiro, de 27 °C a 32 °C até a consulta."
+     },
+     {
+      "t": "li",
+      "x": "Caixa de transporte segura, com pelo menos três lados cobertos por uma toalha."
+     },
+     {
+      "t": "li",
+      "x": "Se precisar segurar, envolva a ave com cuidado pelas costas e nunca aperte o peito: isso dificulta a respiração."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [34, 35]"
+     }
+    ]
+   },
+   {
     "titulo": "Alimentação: o que evitar e por quê",
     "blocos": [
      {
@@ -11825,7 +12587,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Abacate: num estudo publicado em 1989, de 8 periquitos-australianos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD descreve o abacate como perigoso para várias aves."
+      "x": "Abacate: numa publicação de 1989, de 8 periquitos-australianos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD descreve o abacate como perigoso para várias aves."
      },
      {
       "t": "li",
@@ -11861,7 +12623,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Não encontramos estudo científico que comprove que a semente de uva (ou a uva) faça mal às aves. Também não encontramos estudo que prove que ela seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
+      "x": "Não encontramos comprovação de que a semente de uva (ou a uva) faça mal às aves, nem de que seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
      },
      {
       "t": "rot",
@@ -11869,7 +12631,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "A semente de girassol é descrita por um TCC da UFRA (2022) e pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais. Muitas aves escolhem o girassol primeiro e deixam o resto."
+      "x": "A semente de girassol é descrita pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais. Muitas aves escolhem o girassol primeiro e deixam o resto."
      },
      {
       "t": "li",
@@ -11881,7 +12643,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Num estudo alemão de 2025 com 692 aves, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
+      "x": "Em 692 aves avaliadas na Alemanha em 2025, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
      },
      {
       "t": "li",
@@ -11906,7 +12668,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de gordura no fígado. Uma revisão brasileira (Pubvet, 2022) trata do problema no papagaio-verdadeiro, e os TCCs sobre psitacídeos relacionam o quadro a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema."
+        "x": "É o acúmulo de gordura no fígado, também descrito no papagaio-verdadeiro e ligado a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema."
        },
        {
         "t": "rot",
@@ -11961,7 +12723,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Pena amarela em área que costuma ser verde pode indicar problema de nutrição ou de fígado, mas também alteração da tireoide, intoxicação por chumbo, tumor ou vírus. No TCC da UnB (2018), os 4 papagaios com penas amareladas tinham alteração nas enzimas do fígado, e a suspeita foi de problema nutricional, sem prova da causa."
+        "x": "Pena amarela em área que costuma ser verde pode indicar problema de nutrição ou de fígado, mas também alteração da tireoide, intoxicação por chumbo, tumor ou vírus. Nos 4 papagaios de Brasília com penas amareladas, havia alteração nas enzimas do fígado, e a suspeita foi de problema nutricional, sem confirmação da causa."
        },
        {
         "t": "rot",
@@ -12008,7 +12770,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Um estudo da USP com papagaios-verdadeiros atendidos entre 1957 e 1961 encontrou o problema em 42 de 121 aves (34,7 %), ligado à alimentação. Todas tinham placas brancas na boca e na garganta, 48 % tinham diarreia e 43 % espirravam."
+        "x": "Entre papagaios-verdadeiros atendidos em São Paulo de 1957 a 1961, o problema apareceu em 42 de 121 aves (34,7 %), ligado à alimentação. Todas tinham placas brancas na boca e na garganta, 48 % tinham diarreia e 43 % espirravam."
        },
        {
         "t": "rot",
@@ -12059,7 +12821,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "O Manual MSD cita os papagaios do gênero Amazona entre as aves com tendência à obesidade, e indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. Num levantamento do hospital veterinário da UFPB (2021), 5 das 42 aves atendidas eram papagaios-verdadeiros, e a autora relaciona a dieta de sementes a sobrepeso, lipoma e aterosclerose."
+        "x": "O Manual MSD cita os papagaios do gênero Amazona entre as aves com tendência à obesidade, e indica que aves obesas podem ter mais artrite, fígado com gordura, aterosclerose e problemas no coração. Num hospital veterinário da Paraíba (2019 e 2020), 5 das 42 aves atendidas eram papagaios-verdadeiros, e a dieta de sementes é ligada a sobrepeso, lipoma e aterosclerose."
        },
        {
         "t": "rot",
@@ -12118,7 +12880,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de placas de gordura nas artérias. Num estudo com 7.683 aves, os papagaios do gênero Amazona estiveram entre os grupos com mais chance, junto com a calopsita e o papagaio-cinzento; a idade e o sexo feminino também apareceram ligados a mais risco. Dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
+        "x": "É o acúmulo de placas de gordura nas artérias. Em 7.683 aves avaliadas, os papagaios do gênero Amazona estiveram entre os grupos com mais chance, junto com a calopsita e o papagaio-cinzento; a idade e o sexo feminino também apareceram ligados a mais risco. Dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
        },
        {
         "t": "rot",
@@ -12314,7 +13076,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Medidas exatas de gaiola e temperatura ideal para o papagaio-verdadeiro: não achamos em fonte acadêmica aberta; converse com o veterinário sobre o seu caso."
+      "x": "Medidas exatas de gaiola e temperatura ideal para o papagaio-verdadeiro: não achamos em fonte técnica aberta; converse com o veterinário sobre o seu caso."
      },
      {
       "t": "p",
@@ -12326,7 +13088,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Um TCC sobre o tema (CEULP/ULBRA, 2021) descreve que muitas vezes o primeiro e único sinal é a morte súbita da ave."
+        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Muitas vezes o primeiro e único sinal é a morte súbita da ave."
        },
        {
         "t": "rot",
@@ -12382,7 +13144,7 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "p",
-      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Um TCC de revisão (UniLeão, 2024) sobre aves que se machucam ou arrancam as penas indica que as causas costumam ser várias juntas e que vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
+      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Em aves que se machucam ou arrancam as penas, as causas costumam ser várias juntas, e vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
      },
      {
       "t": "item",
@@ -12390,7 +13152,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num estudo com 408 psitacídeos que arrancavam as penas, 210 tinham doença inflamatória na pele e 198 tinham lesão por trauma, o que mostra como doença e comportamento se misturam."
+        "x": "Em 408 psitacídeos que arrancavam as penas, 210 tinham doença inflamatória na pele e 198 tinham lesão por trauma, o que mostra como doença e comportamento se misturam."
        },
        {
         "t": "img",
@@ -12515,11 +13277,11 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Verduras inteiras para bicar: num estudo da UFLA (2017) com calopsitas, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %."
+      "x": "Verduras inteiras para bicar: em calopsitas observadas em 2017, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %."
      },
      {
       "t": "li",
-      "x": "Balanços, escadas, cordas e poleiros diferentes: um TCC da UFRA (2023) reúne estudos de enriquecimento físico com psitacídeos usando esses itens."
+      "x": "Balanços, escadas, cordas e poleiros diferentes são itens de enriquecimento físico usados com psitacídeos."
      },
      {
       "t": "li",
@@ -12531,7 +13293,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Cada ave tem o seu gosto: num estudo da UFPR (2026) com periquitos-de-colar, cerca de 20 % das aves não interagiram com nenhum item oferecido. É sugerido testar opções diferentes."
+      "x": "Cada ave tem o seu gosto: em periquitos-de-colar observados em 2026, cerca de 20 % das aves não interagiram com nenhum item oferecido. É sugerido testar opções diferentes."
      },
      {
       "t": "img",
@@ -12542,6 +13304,113 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [5, 10, 12, 28]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Além do vapor do antiaderente (veja Ambiente certo e ambiente errado), o Manual MSD cita:"
+     },
+     {
+      "t": "li",
+      "x": "Chumbo: persiana, bijuteria, fundo de espelho, brinquedo de ave, tela de arame e peso de cortina."
+     },
+     {
+      "t": "li",
+      "x": "Zinco: tudo o que é galvanizado, como brinquedo, corrente, tela, sino e chave."
+     },
+     {
+      "t": "li",
+      "x": "Gás do antiaderente também sai de ferro de passar, capa de tábua de passar e alguns fornos autolimpantes."
+     },
+     {
+      "t": "li",
+      "x": "Cigarro: a fumaça e também o resíduo nas mãos, nos dedos, no cabelo e na roupa de quem fuma."
+     },
+     {
+      "t": "li",
+      "x": "Aerossóis, como alguns aromatizadores de carpete, perfume, desodorizador de ambiente, vela e sistema de aquecimento novo podem irritar ou intoxicar a ave na gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Óleos essenciais: as vias respiratórias das aves são muito sensíveis, e o difusor ligado é um risco a mais."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para aves de companhia. Deixe as plantas fora do alcance e pergunte ao veterinário antes de soltar a ave perto delas."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [36, 37]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cortar demais as penas da asa, principalmente junto com o corte de unhas: a ave pode cair e machucar o bico ou o peito, e a ave jovem pode ficar com problema de comportamento. Cortar as penas de uma asa só não é recomendado."
+     },
+     {
+      "t": "li",
+      "x": "Trocar sementes por ração de uma vez, ou com a ave magra ou doente: a troca é aos poucos e só com a ave sadia."
+     },
+     {
+      "t": "li",
+      "x": "Não pesar a ave: o peso certo ajuda a ver doença cedo."
+     },
+     {
+      "t": "li",
+      "x": "Brinquedo, corrente ou sino galvanizado, ou ave solta perto de persiana e bijuteria."
+     },
+     {
+      "t": "li",
+      "x": "Fumar perto da ave ou pegar nela sem lavar as mãos depois de fumar."
+     },
+     {
+      "t": "li",
+      "x": "Difusor de óleo essencial, aromatizador ou vela no mesmo cômodo."
+     },
+     {
+      "t": "li",
+      "x": "Varrer ou aspirar a sujeira da gaiola a seco: levanta pó das fezes."
+     },
+     {
+      "t": "li",
+      "x": "Achar que a areia (grit) é obrigatória: o Manual MSD indica que os psitacídeos, que tiram a casca da semente antes de comer, não precisam dela."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [32, 36, 37, 38, 39]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): para transportar aves de companhia, o Ministério da Agricultura exige a GTA, emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama. O papagaio-verdadeiro é espécie nativa: veja também a Origem legal."
+     },
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (IN 50/2013): influenza aviária, de imediato, já na suspeita; doença de Newcastle e laringotraqueíte infecciosa, de imediato, na suspeita; clamidiose aviária, micoplasmose (M. gallisepticum, M. meleagridis e M. synoviae) e quatro salmonelas (S. Enteritidis, S. Gallinarum, S. Pullorum e S. Typhimurium), de imediato, quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Comunicar é obrigação de qualquer cidadão. Não é preciso ter diagnóstico confirmado, e o serviço é gratuito: pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a psitacose é uma doença respiratória de pessoas causada por uma bactéria que infecta principalmente aves. Na limpeza da gaiola, molhe a sujeira com água ou desinfetante antes, não varra nem aspire a seco, use luvas e máscara com ave doente e lave as mãos com água corrente e sabão depois de mexer na ave, nas fezes e nos objetos da gaiola."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [38, 40, 41, 42]"
      }
     ]
    },
@@ -12570,7 +13439,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Comprar papagaio sem documento pode alimentar o tráfico: no TCC da UnB, as aves avaliadas vieram de uma apreensão de 171 papagaios. Em 2026, o IBAMA abriu consulta pública sobre uma lista de espécies nativas que poderão ser criadas como pet; até a norma final sair, valem as regras atuais. Consulte também o órgão ambiental do seu estado."
+      "x": "Comprar papagaio sem documento pode alimentar o tráfico: os 4 papagaios de Brasília citados acima vieram de uma apreensão de 171 papagaios. Em 2026, o IBAMA abriu consulta pública sobre uma lista de espécies nativas que poderão ser criadas como pet; até a norma final sair, valem as regras atuais. Consulte também o órgão ambiental do seu estado."
      },
      {
       "t": "p",
@@ -12604,7 +13473,18 @@ export const GUIAS = {
    "28. HOPPES, S. M. Nutritional diseases of pet birds. MSD Veterinary Manual, revisão set. 2021, atualizado jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/nutritional-diseases-of-pet-birds. Acesso em: 15 dez. 2026.",
    "29. MSD VETERINARY MANUAL. Disorders affecting multiple body systems of pet birds (versão para tutores). Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/disorders-affecting-multiple-body-systems-of-pet-birds. Acesso em: 15 dez. 2026.",
    "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Turquoise-fronted amazon (Amazona aestiva) older adult\", de Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Turquoise-fronted_amazon_(Amazona_aestiva)_older_adult.JPG; \"Psittacus erithacus -feather plucking -pet-6\", de JoelZimmer, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_-feather_plucking_-pet-6.jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração. Foto de papagaio com penas amareladas: não achamos uma com licença livre e descrição clínica conferida.",
-   "31. IBAMA. Consulta pública sobre norma que estabelecerá a lista de espécies silvestres nativas que poderão ser criadas como animais de estimação. 2026. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/notas/2026/consulta-publica-sobre-norma-que-estabelecera-a-lista-de-especie-silvestres-nativos-que-poderao-ser-criados-como-animais-de-estimacao. Acesso em: 15 dez. 2026."
+   "31. IBAMA. Consulta pública sobre norma que estabelecerá a lista de espécies silvestres nativas que poderão ser criadas como animais de estimação. 2026. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/notas/2026/consulta-publica-sobre-norma-que-estabelecera-a-lista-de-especie-silvestres-nativos-que-poderao-ser-criados-como-animais-de-estimacao. Acesso em: 15 dez. 2026.",
+   "32. HOPPES, S. M. Management of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em set. 2024. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "33. HESS, L. Kidney and urinary tract disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/kidney-and-urinary-tract-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "34. HESS, L. Injuries and accidents of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/injuries-and-accidents-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "35. HESS, L. Reproductive disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/reproductive-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "36. HOPPES, S. M. Toxicoses of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em maio 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/toxicoses-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "37. BENSON, K. Toxicoses from essential oils in animals. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., revisado em mar. 2025. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals. Acesso em: 16 dez. 2026.",
+   "38. CENTERS FOR DISEASE CONTROL AND PREVENTION. Preventing psittacosis. Atlanta: CDC, 18 set. 2025. Disponível em: https://www.cdc.gov/psittacosis/prevention/index.html. Acesso em: 16 dez. 2026.",
+   "39. NIJBOER, J.; FENS, A. Nutrition in psittacines. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jul. 2026. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/nutrition-exotic-and-zoo-animals/nutrition-in-psittacines. Acesso em: 16 dez. 2026.",
+   "40. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "41. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "42. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Papagaio"
  },
@@ -12629,11 +13509,11 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Num estudo com 408 psitacídeos que arrancavam as penas, os pesquisadores olharam a pele no microscópio: 210 aves tinham doença inflamatória na pele e 198 tinham lesão por trauma. Nas cacatuas, predominou a lesão por trauma, o que pode indicar que a própria ave estava se machucando."
+    "x": "Em 408 psitacídeos que arrancavam as penas, a pele vista no microscópio mostrou: 210 aves tinham doença inflamatória na pele e 198 tinham lesão por trauma. Nas cacatuas, predominou a lesão por trauma, o que pode indicar que a própria ave estava se machucando."
    },
    {
     "t": "p",
-    "x": "Isso não quer dizer que a causa seja só emocional. Um TCC de revisão (UniLeão, 2024) indica que as causas costumam ser várias juntas e que vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário. Mas mostra que, na cacatua, rotina, atenção e enriquecimento merecem cuidado especial."
+    "x": "Isso não quer dizer que a causa seja só emocional. As causas costumam ser várias juntas, e vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário. Mas, na cacatua, rotina, atenção e enriquecimento merecem cuidado especial."
    },
    {
     "t": "p",
@@ -12649,10 +13529,112 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Não achamos trabalho acadêmico brasileiro específico sobre cacatuas. Este guia usa TCCs brasileiros sobre psitacídeos em geral e estudos de fora com cacatuas."
+    "x": "Não achamos material brasileiro próprio sobre cacatuas; este guia usa fontes sobre psitacídeos em geral e de fora do país com cacatuas."
    }
   ],
   "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Valores de aves de companhia, segundo o Manual MSD. Conte a respiração com a ave calma, antes de pegar nela."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves com menos de 300 g: de 30 a 60 movimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves de 400 g a 1 kg: de 15 a 30 movimentos por minuto. Pese a ave para saber em qual faixa ela está."
+     },
+     {
+      "t": "li",
+      "x": "Coração: acelera muito quando a ave é segurada; um papagaio grande contido costuma passar de 250 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo da maioria dos psitacídeos: de 39 °C a 41 °C."
+     },
+     {
+      "t": "li",
+      "x": "Fezes: a parte branca, parecida com giz, é o ácido úrico que sai pelos rins."
+     },
+     {
+      "t": "li",
+      "x": "Peso: uma pesagem certa ajuda a acompanhar a saúde e a recuperação. Na troca de sementes por ração, se a ave perder mais de 10 % do peso, ligue para o veterinário. Se não der para pesar, observe as fezes e ligue se a quantidade diminuir."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 32]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora, sem esperar:"
+     },
+     {
+      "t": "li",
+      "x": "Ave encolhida, fraca, sem reação ou deitada no fundo da gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que não para, de qualquer parte, principalmente da asa, do bico ou do pé."
+     },
+     {
+      "t": "li",
+      "x": "Dificuldade para respirar: a ave costuma precisar de oxigênio no hospital veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea fazendo força, com a barriga inchada e a cauda subindo e descendo a cada respiração: pode ser ovo preso."
+     },
+     {
+      "t": "li",
+      "x": "Tecido para fora da cloaca: o prolapso do oviduto precisa de atendimento imediato."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, mesmo que a ave pareça bem:"
+     },
+     {
+      "t": "li",
+      "x": "Mancar, dificuldade para mexer a asa, secreção, fezes diferentes ou menos atividade."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que já parou: não mexa no coágulo, para não voltar a sangrar, e leve para exame assim que puder."
+     },
+     {
+      "t": "rot",
+      "x": "Enquanto espera o atendimento:"
+     },
+     {
+      "t": "li",
+      "x": "Lugar quieto e fácil de aquecer, como um banheiro, de 27 °C a 32 °C até a consulta."
+     },
+     {
+      "t": "li",
+      "x": "Caixa de transporte segura, com pelo menos três lados cobertos por uma toalha."
+     },
+     {
+      "t": "li",
+      "x": "Se precisar segurar, envolva a ave com cuidado pelas costas e nunca aperte o peito: isso dificulta a respiração."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [33, 34]"
+     }
+    ]
+   },
    {
     "titulo": "Alimentação: o que evitar e por quê",
     "blocos": [
@@ -12662,7 +13644,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Abacate: num estudo publicado em 1989, de 8 periquitos-australianos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD descreve o abacate como perigoso para várias aves."
+      "x": "Abacate: numa publicação de 1989, de 8 periquitos-australianos que receberam abacate amassado, 6 morreram entre 24 e 47 horas. O Manual MSD descreve o abacate como perigoso para várias aves."
      },
      {
       "t": "li",
@@ -12698,7 +13680,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Não encontramos estudo científico que comprove que a semente de uva (ou a uva) faça mal às aves. Também não encontramos estudo que prove que ela seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
+      "x": "Não encontramos comprovação de que a semente de uva (ou a uva) faça mal às aves, nem de que seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
      },
      {
       "t": "rot",
@@ -12706,7 +13688,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "A semente de girassol é descrita por um TCC da UFRA (2022) e pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais."
+      "x": "A semente de girassol é descrita pelo Manual MSD como rica em gordura e pobre em cálcio e em aminoácidos essenciais."
      },
      {
       "t": "li",
@@ -12714,7 +13696,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Num estudo alemão de 2025 com 692 aves, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
+      "x": "Em 692 aves avaliadas na Alemanha em 2025, as que comiam só sementes tinham colesterol \"ruim\" (LDL) mais alto e mais aterosclerose do que as que comiam ração extrusada."
      },
      {
       "t": "li",
@@ -12798,7 +13780,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de gordura no fígado. Os TCCs sobre psitacídeos relacionam o quadro a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema, e a cacatua-galah obesa do relato de 2019 tinha fígado muito gorduroso."
+        "x": "É o acúmulo de gordura no fígado, ligado a dietas ricas em gordura, como a de sementes, e a pouca atividade. O Manual MSD indica que aves obesas têm mais chance de desenvolver o problema, e a cacatua-galah obesa do relato de 2019 tinha fígado muito gorduroso."
        },
        {
         "t": "rot",
@@ -12853,7 +13835,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Um estudo da USP com papagaios atendidos entre 1957 e 1961 encontrou o problema em 42 de 121 aves, ligado à alimentação."
+        "x": "Dieta só de sementes pode ter pouca vitamina A. A vitamina A ajuda a proteger a pele e as mucosas da boca, do nariz e dos olhos. Entre papagaios atendidos em São Paulo de 1957 a 1961, o problema apareceu em 42 de 121 aves, ligado à alimentação."
        },
        {
         "t": "rot",
@@ -12904,7 +13886,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É o acúmulo de placas de gordura nas artérias. Num estudo com 7.683 psitacídeos, a idade e o sexo feminino apareceram ligados a mais risco, e um estudo alemão de 2025 ligou a dieta só de sementes a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
+        "x": "É o acúmulo de placas de gordura nas artérias. Em 7.683 psitacídeos, a idade e o sexo feminino apareceram ligados a mais risco, e em aves avaliadas na Alemanha em 2025 a dieta só de sementes apareceu ligada a colesterol \"ruim\" mais alto. Muitas vezes não há sinal antes de uma crise."
        },
        {
         "t": "rot",
@@ -13100,7 +14082,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Medidas exatas de gaiola e temperatura ideal para a cacatua: não achamos em fonte acadêmica aberta; converse com o veterinário sobre o seu caso."
+      "x": "Medidas exatas de gaiola e temperatura ideal para a cacatua: não achamos em fonte técnica aberta; converse com o veterinário sobre o seu caso."
      },
      {
       "t": "p",
@@ -13112,7 +14094,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Um TCC sobre o tema (CEULP/ULBRA, 2021) descreve que muitas vezes o primeiro e único sinal é a morte súbita da ave."
+        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Muitas vezes o primeiro e único sinal é a morte súbita da ave."
        },
        {
         "t": "rot",
@@ -13168,7 +14150,7 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "p",
-      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. Um TCC de revisão (UniLeão, 2024) indica que as causas costumam ser várias juntas e que vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
+      "x": "Os comportamentos abaixo podem indicar estresse, ansiedade ou tristeza, mas também podem indicar doença no corpo. As causas costumam ser várias juntas, e vírus, bactérias, parasitas e alimentação precisam ser investigados pelo veterinário antes de pensar só em comportamento."
      },
      {
       "t": "item",
@@ -13176,7 +14158,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Nas cacatuas, o estudo com 408 psitacídeos encontrou mais lesão por trauma do que por doença de pele, o que pode indicar que a própria ave está se machucando."
+        "x": "Nas cacatuas, entre 408 psitacídeos que arrancavam as penas, apareceu mais lesão por trauma do que por doença de pele, o que pode indicar que a própria ave está se machucando."
        },
        {
         "t": "img",
@@ -13301,11 +14283,11 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Verduras inteiras para bicar: num estudo da UFLA (2017) com calopsitas, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %."
+      "x": "Verduras inteiras para bicar: em calopsitas observadas em 2017, o grupo que recebeu talo de couve passou cerca de 12 % do tempo dormindo, e o grupo sem talo, cerca de 28 %."
      },
      {
       "t": "li",
-      "x": "Balanços, escadas, cordas e poleiros diferentes: um TCC da UFRA (2023) reúne estudos de enriquecimento físico com psitacídeos usando esses itens."
+      "x": "Balanços, escadas, cordas e poleiros diferentes são itens de enriquecimento físico usados com psitacídeos."
      },
      {
       "t": "li",
@@ -13317,7 +14299,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Cada ave tem o seu gosto: num estudo da UFPR (2026) com periquitos-de-colar, cerca de 20 % das aves não interagiram com nenhum item oferecido. É sugerido testar opções diferentes."
+      "x": "Cada ave tem o seu gosto: em periquitos-de-colar observados em 2026, cerca de 20 % das aves não interagiram com nenhum item oferecido. É sugerido testar opções diferentes."
      },
      {
       "t": "img",
@@ -13328,6 +14310,113 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [5, 10, 12, 28]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Além do vapor do antiaderente (veja Ambiente certo e ambiente errado), o Manual MSD cita:"
+     },
+     {
+      "t": "li",
+      "x": "Chumbo: persiana, bijuteria, fundo de espelho, brinquedo de ave, tela de arame e peso de cortina."
+     },
+     {
+      "t": "li",
+      "x": "Zinco: tudo o que é galvanizado, como brinquedo, corrente, tela, sino e chave."
+     },
+     {
+      "t": "li",
+      "x": "Gás do antiaderente também sai de ferro de passar, capa de tábua de passar e alguns fornos autolimpantes."
+     },
+     {
+      "t": "li",
+      "x": "Cigarro: a fumaça e também o resíduo nas mãos, nos dedos, no cabelo e na roupa de quem fuma."
+     },
+     {
+      "t": "li",
+      "x": "Aerossóis, como alguns aromatizadores de carpete, perfume, desodorizador de ambiente, vela e sistema de aquecimento novo podem irritar ou intoxicar a ave na gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Óleos essenciais: as vias respiratórias das aves são muito sensíveis, e o difusor ligado é um risco a mais."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para aves de companhia. Deixe as plantas fora do alcance e pergunte ao veterinário antes de soltar a ave perto delas."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [35, 36]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cortar demais as penas da asa, principalmente junto com o corte de unhas: a ave pode cair e machucar o bico ou o peito, e a ave jovem pode ficar com problema de comportamento. Cortar as penas de uma asa só não é recomendado."
+     },
+     {
+      "t": "li",
+      "x": "Trocar sementes por ração de uma vez, ou com a ave magra ou doente: a troca é aos poucos e só com a ave sadia."
+     },
+     {
+      "t": "li",
+      "x": "Não pesar a ave: o peso certo ajuda a ver doença cedo."
+     },
+     {
+      "t": "li",
+      "x": "Brinquedo, corrente ou sino galvanizado, ou ave solta perto de persiana e bijuteria."
+     },
+     {
+      "t": "li",
+      "x": "Fumar perto da ave ou pegar nela sem lavar as mãos depois de fumar."
+     },
+     {
+      "t": "li",
+      "x": "Difusor de óleo essencial, aromatizador ou vela no mesmo cômodo."
+     },
+     {
+      "t": "li",
+      "x": "Varrer ou aspirar a sujeira da gaiola a seco: levanta pó das fezes."
+     },
+     {
+      "t": "li",
+      "x": "Achar que a areia (grit) é obrigatória: o Manual MSD indica que os psitacídeos, que tiram a casca da semente antes de comer, não precisam dela."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 35, 36, 37, 38]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): para transportar aves de companhia, o Ministério da Agricultura exige a GTA, emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama."
+     },
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (IN 50/2013): influenza aviária, de imediato, já na suspeita; doença de Newcastle e laringotraqueíte infecciosa, de imediato, na suspeita; clamidiose aviária, micoplasmose (M. gallisepticum, M. meleagridis e M. synoviae) e quatro salmonelas (S. Enteritidis, S. Gallinarum, S. Pullorum e S. Typhimurium), de imediato, quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Comunicar é obrigação de qualquer cidadão. Não é preciso ter diagnóstico confirmado, e o serviço é gratuito: pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a psitacose é uma doença respiratória de pessoas causada por uma bactéria que infecta principalmente aves. Na limpeza da gaiola, molhe a sujeira com água ou desinfetante antes, não varra nem aspire a seco, use luvas e máscara com ave doente e lave as mãos com água corrente e sabão depois de mexer na ave, nas fezes e nos objetos da gaiola."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [37, 39, 40, 41]"
      }
     ]
    },
@@ -13384,7 +14473,18 @@ export const GUIAS = {
    "27. HOPPES, S. M. Doenças reprodutivas de aves de estimação. Manual MSD de Veterinária, 2024. Disponível em: https://www.msdvetmanual.com/pt/exotic-and-laboratory-animals/aves-de-estima%C3%A7%C3%A3o/doen%C3%A7as-reprodutivas-de-aves-de-estima%C3%A7%C3%A3o. Acesso em: 15 dez. 2026.",
    "28. HOPPES, S. M. Nutritional diseases of pet birds. MSD Veterinary Manual, revisão set. 2021, atualizado jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/nutritional-diseases-of-pet-birds. Acesso em: 15 dez. 2026.",
    "29. MSD VETERINARY MANUAL. Disorders affecting multiple body systems of pet birds (versão para tutores). Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/disorders-affecting-multiple-body-systems-of-pet-birds. Acesso em: 15 dez. 2026.",
-   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Cacatua galerita Tas 2\", de JJ Harrison, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cacatua_galerita_Tas_2.jpg; \"Moluccan Cockatoo (Cacatua moluccensis) -feather plucking\", de julie corsi, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Moluccan_Cockatoo_(Cacatua_moluccensis)_-feather_plucking.jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração."
+   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Cacatua galerita Tas 2\", de JJ Harrison, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cacatua_galerita_Tas_2.jpg; \"Moluccan Cockatoo (Cacatua moluccensis) -feather plucking\", de julie corsi, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Moluccan_Cockatoo_(Cacatua_moluccensis)_-feather_plucking.jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg; \"Parrot in cage with toys and ropes\", de therouxdown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Parrot_in_cage_with_toys_and_ropes.jpg. Fotos usadas sem alteração.",
+   "31. HOPPES, S. M. Management of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em set. 2024. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "32. HESS, L. Kidney and urinary tract disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/kidney-and-urinary-tract-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "33. HESS, L. Injuries and accidents of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/injuries-and-accidents-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "34. HESS, L. Reproductive disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/reproductive-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "35. HOPPES, S. M. Toxicoses of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em maio 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/toxicoses-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "36. BENSON, K. Toxicoses from essential oils in animals. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., revisado em mar. 2025. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals. Acesso em: 16 dez. 2026.",
+   "37. CENTERS FOR DISEASE CONTROL AND PREVENTION. Preventing psittacosis. Atlanta: CDC, 18 set. 2025. Disponível em: https://www.cdc.gov/psittacosis/prevention/index.html. Acesso em: 16 dez. 2026.",
+   "38. NIJBOER, J.; FENS, A. Nutrition in psittacines. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jul. 2026. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/nutrition-exotic-and-zoo-animals/nutrition-in-psittacines. Acesso em: 16 dez. 2026.",
+   "39. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "40. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "41. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Cacatua"
  },
@@ -13409,7 +14509,7 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Num estudo publicado em 1989, pesquisadores ofereceram abacate amassado a 8 periquitos e 8 canários: morreram 6 periquitos e 1 canário, entre 24 e 47 horas depois. O Manual MSD cita o canário, o periquito e a calopsita como aves sensíveis ao abacate."
+    "x": "Numa publicação de 1989, 8 periquitos e 8 canários receberam abacate amassado: morreram 6 periquitos e 1 canário, entre 24 e 47 horas depois. O Manual MSD cita o canário, o periquito e a calopsita como aves sensíveis ao abacate."
    },
    {
     "t": "p",
@@ -13425,10 +14525,112 @@ export const GUIAS = {
    },
    {
     "t": "p",
-    "x": "Observação importante: o canário-do-reino está na lista de fauna doméstica do IBAMA, desde que nascido em cativeiro. O nome \"canário\" também é usado para aves nativas do Brasil, como o canário-da-terra, que são silvestres e têm outras regras: confira o nome científico na nota fiscal. Este guia é sobre o canário-do-reino. Não achamos trabalho acadêmico brasileiro específico sobre a saúde do canário-do-reino; o guia usa o Manual MSD, estudos com aves de gaiola e TCCs brasileiros sobre aves em geral."
+    "x": "Observação importante: o canário-do-reino está na lista de fauna doméstica do IBAMA, desde que nascido em cativeiro. O nome \"canário\" também é usado para aves nativas do Brasil, como o canário-da-terra, que são silvestres e têm outras regras: confira o nome científico na nota fiscal. Este guia é sobre o canário-do-reino. Não achamos material brasileiro próprio sobre a saúde do canário-do-reino; o guia usa o Manual MSD e fontes sobre aves de gaiola e aves em geral."
    }
   ],
   "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Valores de aves de companhia, segundo o Manual MSD. Conte a respiração com a ave calma, antes de pegar nela."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves com menos de 300 g: de 30 a 60 movimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso, aves de 400 g a 1 kg: de 15 a 30 movimentos por minuto. Pese a ave para saber em qual faixa ela está."
+     },
+     {
+      "t": "li",
+      "x": "Coração: acelera muito quando a ave é segurada; um papagaio grande contido costuma passar de 250 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo: não achamos o número próprio do canário em fonte aberta."
+     },
+     {
+      "t": "li",
+      "x": "Fezes: a parte branca, parecida com giz, é o ácido úrico que sai pelos rins."
+     },
+     {
+      "t": "li",
+      "x": "Peso: uma pesagem certa ajuda a acompanhar a saúde e a recuperação. Na troca de sementes por ração, se a ave perder mais de 10 % do peso, ligue para o veterinário. Se não der para pesar, observe as fezes e ligue se a quantidade diminuir."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 32]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora, sem esperar:"
+     },
+     {
+      "t": "li",
+      "x": "Ave encolhida, fraca, sem reação ou deitada no fundo da gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que não para, de qualquer parte, principalmente da asa, do bico ou do pé."
+     },
+     {
+      "t": "li",
+      "x": "Dificuldade para respirar: a ave costuma precisar de oxigênio no hospital veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea fazendo força, com a barriga inchada e a cauda subindo e descendo a cada respiração: pode ser ovo preso."
+     },
+     {
+      "t": "li",
+      "x": "Tecido para fora da cloaca: o prolapso do oviduto precisa de atendimento imediato."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, mesmo que a ave pareça bem:"
+     },
+     {
+      "t": "li",
+      "x": "Mancar, dificuldade para mexer a asa, secreção, fezes diferentes ou menos atividade."
+     },
+     {
+      "t": "li",
+      "x": "Sangramento que já parou: não mexa no coágulo, para não voltar a sangrar, e leve para exame assim que puder."
+     },
+     {
+      "t": "rot",
+      "x": "Enquanto espera o atendimento:"
+     },
+     {
+      "t": "li",
+      "x": "Lugar quieto e fácil de aquecer, como um banheiro, de 27 °C a 32 °C até a consulta."
+     },
+     {
+      "t": "li",
+      "x": "Caixa de transporte segura, com pelo menos três lados cobertos por uma toalha."
+     },
+     {
+      "t": "li",
+      "x": "Se precisar segurar, envolva a ave com cuidado pelas costas e nunca aperte o peito: isso dificulta a respiração."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [33, 34]"
+     }
+    ]
+   },
    {
     "titulo": "Alimentação: o que evitar e por quê",
     "blocos": [
@@ -13470,7 +14672,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Não encontramos estudo científico que comprove que a semente de uva (ou a uva) faça mal às aves. Também não encontramos estudo que prove que ela seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
+      "x": "Não encontramos comprovação de que a semente de uva (ou a uva) faça mal às aves, nem de que seja segura. Por falta de evidência, é sugerido não oferecer e conversar com o veterinário antes de incluir uva na dieta."
      },
      {
       "t": "rot",
@@ -13695,7 +14897,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Medidas exatas de gaiola e temperatura ideal para o canário: não achamos em fonte acadêmica aberta; converse com o veterinário sobre o seu caso."
+      "x": "Medidas exatas de gaiola e temperatura ideal para o canário: não achamos em fonte técnica aberta; converse com o veterinário sobre o seu caso."
      },
      {
       "t": "p",
@@ -13707,7 +14909,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Um TCC sobre o tema (CEULP/ULBRA, 2021) descreve que muitas vezes o primeiro e único sinal é a morte súbita da ave."
+        "x": "Panelas e outros utensílios com antiaderente (PTFE), quando superaquecidos, soltam gases que podem ser fatais para aves em pouco tempo. O Manual MSD cita a liberação a partir de cerca de 280 °C e outras fontes possíveis: ferro de passar com antiaderente, forno autolimpante e algumas lâmpadas de aquecimento. Muitas vezes o primeiro e único sinal é a morte súbita da ave."
        },
        {
         "t": "rot",
@@ -13783,7 +14985,7 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Não achamos estudo acadêmico sobre ansiedade ou depressão específico do canário."
+      "x": "Não achamos fonte técnica aberta sobre ansiedade ou depressão específica do canário."
      },
      {
       "t": "p",
@@ -13821,11 +15023,114 @@ export const GUIAS = {
      },
      {
       "t": "p",
-      "x": "Os estudos de enriquecimento que achamos foram feitos com psitacídeos (calopsitas e periquitos-de-colar), não com canários."
+      "x": "O enriquecimento que achamos em fonte aberta foi testado em psitacídeos (calopsitas e periquitos-de-colar), não em canários."
      },
      {
       "t": "p",
       "x": "Fontes: [5, 10, 12]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Além do vapor do antiaderente (veja Ambiente certo e ambiente errado), o Manual MSD cita:"
+     },
+     {
+      "t": "li",
+      "x": "Chumbo: persiana, bijuteria, fundo de espelho, brinquedo de ave, tela de arame e peso de cortina."
+     },
+     {
+      "t": "li",
+      "x": "Zinco: tudo o que é galvanizado, como brinquedo, corrente, tela, sino e chave."
+     },
+     {
+      "t": "li",
+      "x": "Gás do antiaderente também sai de ferro de passar, capa de tábua de passar e alguns fornos autolimpantes."
+     },
+     {
+      "t": "li",
+      "x": "Cigarro: a fumaça e também o resíduo nas mãos, nos dedos, no cabelo e na roupa de quem fuma."
+     },
+     {
+      "t": "li",
+      "x": "Aerossóis, como alguns aromatizadores de carpete, perfume, desodorizador de ambiente, vela e sistema de aquecimento novo podem irritar ou intoxicar a ave na gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Óleos essenciais: as vias respiratórias das aves são muito sensíveis, e o difusor ligado é um risco a mais."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para aves de companhia. Deixe as plantas fora do alcance e pergunte ao veterinário antes de soltar a ave perto delas."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [35, 36]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cortar demais as penas da asa, principalmente junto com o corte de unhas: a ave pode cair e machucar o bico ou o peito, e a ave jovem pode ficar com problema de comportamento. Cortar as penas de uma asa só não é recomendado."
+     },
+     {
+      "t": "li",
+      "x": "Trocar sementes por ração de uma vez, ou com a ave magra ou doente: a troca é aos poucos e só com a ave sadia."
+     },
+     {
+      "t": "li",
+      "x": "Não pesar a ave: o peso certo ajuda a ver doença cedo."
+     },
+     {
+      "t": "li",
+      "x": "Brinquedo, corrente ou sino galvanizado, ou ave solta perto de persiana e bijuteria."
+     },
+     {
+      "t": "li",
+      "x": "Fumar perto da ave ou pegar nela sem lavar as mãos depois de fumar."
+     },
+     {
+      "t": "li",
+      "x": "Difusor de óleo essencial, aromatizador ou vela no mesmo cômodo."
+     },
+     {
+      "t": "li",
+      "x": "Varrer ou aspirar a sujeira da gaiola a seco: levanta pó das fezes."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [31, 35, 36, 37]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): para transportar aves de companhia, o Ministério da Agricultura exige a GTA, emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama."
+     },
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (IN 50/2013): influenza aviária, de imediato, já na suspeita; doença de Newcastle e laringotraqueíte infecciosa, de imediato, na suspeita; clamidiose aviária, micoplasmose (M. gallisepticum, M. meleagridis e M. synoviae) e quatro salmonelas (S. Enteritidis, S. Gallinarum, S. Pullorum e S. Typhimurium), de imediato, quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Comunicar é obrigação de qualquer cidadão. Não é preciso ter diagnóstico confirmado, e o serviço é gratuito: pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a psitacose é uma doença respiratória de pessoas causada por uma bactéria que infecta principalmente aves. Na limpeza da gaiola, molhe a sujeira com água ou desinfetante antes, não varra nem aspire a seco, use luvas e máscara com ave doente e lave as mãos com água corrente e sabão depois de mexer na ave, nas fezes e nos objetos da gaiola."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [37, 38, 39, 40]"
      }
     ]
    },
@@ -13873,7 +15178,17 @@ export const GUIAS = {
    "27. HOPPES, S. M. Doenças reprodutivas de aves de estimação. Manual MSD de Veterinária, 2024. Disponível em: https://www.msdvetmanual.com/pt/exotic-and-laboratory-animals/aves-de-estima%C3%A7%C3%A3o/doen%C3%A7as-reprodutivas-de-aves-de-estima%C3%A7%C3%A3o. Acesso em: 15 dez. 2026.",
    "28. HOPPES, S. M. Nutritional diseases of pet birds. MSD Veterinary Manual, revisão set. 2021, atualizado jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/nutritional-diseases-of-pet-birds. Acesso em: 15 dez. 2026.",
    "29. MSD VETERINARY MANUAL. Disorders affecting multiple body systems of pet birds (versão para tutores). Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/disorders-affecting-multiple-body-systems-of-pet-birds. Acesso em: 15 dez. 2026.",
-   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"GelbA\", de NEWSchr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:GelbA.JPG; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg. Fotos usadas sem alteração."
+   "30. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"GelbA\", de NEWSchr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:GelbA.JPG; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg. Fotos usadas sem alteração.",
+   "31. HOPPES, S. M. Management of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em set. 2024. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "32. HESS, L. Kidney and urinary tract disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/kidney-and-urinary-tract-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "33. HESS, L. Injuries and accidents of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/injuries-and-accidents-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "34. HESS, L. Reproductive disorders of pet birds. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em maio 2026. Disponível em: https://www.msdvetmanual.com/bird-owners/disorders-and-diseases-of-birds/reproductive-disorders-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "35. HOPPES, S. M. Toxicoses of pet birds. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em maio 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/pet-birds/toxicoses-of-pet-birds. Acesso em: 16 dez. 2026.",
+   "36. BENSON, K. Toxicoses from essential oils in animals. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., revisado em mar. 2025. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals. Acesso em: 16 dez. 2026.",
+   "37. CENTERS FOR DISEASE CONTROL AND PREVENTION. Preventing psittacosis. Atlanta: CDC, 18 set. 2025. Disponível em: https://www.cdc.gov/psittacosis/prevention/index.html. Acesso em: 16 dez. 2026.",
+   "38. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "39. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "40. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Canário"
  },
@@ -13923,6 +15238,76 @@ export const GUIAS = {
   ],
   "secoes": [
    {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Valores da galinha, segundo o Manual MSD. Observe a ave calma, de longe, antes de pegar nela."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura retal, de dia: de 40,6 °C a 43,0 °C."
+     },
+     {
+      "t": "li",
+      "x": "Coração em repouso: galinha adulta, de 250 a 300 batimentos por minuto; pintinho, de 350 a 450."
+     },
+     {
+      "t": "li",
+      "x": "Respiração: sem esforço. A cauda subindo e descendo a cada respiração é sinal de esforço. Não achamos o número normal de respirações da galinha em fonte aberta."
+     },
+     {
+      "t": "li",
+      "x": "Crista: vermelho-viva, levemente quente, firme e sem casca nem feridas."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: limpos e brilhantes, com a íris cor de cobre avermelhada e a pupila redonda."
+     },
+     {
+      "t": "li",
+      "x": "Cloaca: penas em volta sem sangue e sem fezes. Cloaca suja de fezes moles pode indicar problema no intestino."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [10, 25, 26]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Chame o veterinário na hora, sem esperar (o Manual MSD pede atendimento de emergência antes do exame completo):"
+     },
+     {
+      "t": "li",
+      "x": "Sangramento forte, pancada na cabeça, convulsão ou outro sinal nervoso, osso exposto, falta de ar forte ou fraqueza."
+     },
+     {
+      "t": "li",
+      "x": "Várias aves doentes ou mortas ao mesmo tempo, ou suspeita de Newcastle ou gripe aviária: avise também o serviço veterinário oficial e não transporte nem venda aves enquanto espera a orientação (veja Você sabia?)."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Asa caída, cabeça torta, cauda subindo e descendo ao respirar, secreção ou casca no bico e no nariz, cloaca suja de fezes moles."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 10]"
+     }
+    ]
+   },
+   {
     "titulo": "Alimentação: o que evitar e por quê",
     "blocos": [
      {
@@ -13959,7 +15344,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Chocolate e café: não achamos estudo específico em galinhas; por precaução, é sugerido não oferecer."
+      "x": "Chocolate e café: não achamos fonte específica para galinhas; por precaução, é sugerido não oferecer."
      },
      {
       "t": "li",
@@ -13975,7 +15360,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Um TCC da Universidade Federal do Ceará (2022) observou milho e sobras de comida na alimentação de criações familiares; isso não prova que essa dieta seja completa."
+      "x": "Em criações familiares do Ceará, foram vistos milho e sobras de comida na alimentação; isso não quer dizer que essa dieta seja completa."
      },
      {
       "t": "p",
@@ -14381,7 +15766,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "O Manual MSD indica que dieta gordurosa e restos de comida favorecem o fígado gorduroso, e cita ave obesa, queda repentina da postura e crista e barbelas pálidas como sinais possíveis. Uma dissertação da UFMG (2021), com 300 casos de alterações de fígado em galinhas, mostrou que essas alterações têm causas variadas e que exames são necessários para esclarecer: a aparência da ave não basta."
+        "x": "O Manual MSD indica que dieta gordurosa e restos de comida favorecem o fígado gorduroso, e cita ave obesa, queda repentina da postura e crista e barbelas pálidas como sinais possíveis. Em 300 casos de alterações de fígado em galinhas avaliados em Minas Gerais, as alterações tiveram causas variadas, e exames são necessários para esclarecer: a aparência da ave não basta."
        },
        {
         "t": "rot",
@@ -14476,7 +15861,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Um TCC da Universidade Federal Rural do Semiárido (UFERSA, 2024) encontrou piolhos, o ácaro vermelho (Dermanyssus gallinae) e o ácaro da sarna das pernas (Knemidokoptes) em galinhas caipiras do Rio Grande do Norte. O Manual MSD descreve a pulga-de-galinha, que gruda nas partes sem penas, como rosto, crista e barbelas, e pode causar perda de sangue, principalmente em aves jovens."
+        "x": "Em galinhas caipiras do Rio Grande do Norte, foram encontrados piolhos, o ácaro vermelho (Dermanyssus gallinae) e o ácaro da sarna das pernas (Knemidokoptes). O Manual MSD descreve a pulga-de-galinha, que gruda nas partes sem penas, como rosto, crista e barbelas, e pode causar perda de sangue, principalmente em aves jovens."
        },
        {
         "t": "rot",
@@ -14583,7 +15968,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Um ninho para cada 4 ou 5 galinhas e poleiro para dormir, como sugere a Universidade de Minnesota."
+      "x": "Um ninho para cada 4 ou 5 galinhas e poleiro para dormir."
      },
      {
       "t": "li",
@@ -14714,6 +16099,77 @@ export const GUIAS = {
       "x": "Fontes: [5, 11, 12, 19, 20]"
      }
     ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Abacate (fruta, folhas, caroço e casca): o Manual MSD inclui a galinha entre as aves sensíveis."
+     },
+     {
+      "t": "li",
+      "x": "Comida mofada: fungos podem produzir aflatoxina, que afeta principalmente o fígado (veja Alimentação)."
+     },
+     {
+      "t": "li",
+      "x": "Plantas do quintal: não achamos lista aberta de plantas tóxicas própria para galinhas. Na dúvida, pergunte ao veterinário antes de soltar as aves num terreno novo."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [15, 16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Juntar ave nova, ou que voltou de feira, sem separar das outras por pelo menos 30 dias."
+     },
+     {
+      "t": "li",
+      "x": "Transportar ou vender aves com suspeita de Newcastle ou gripe aviária antes da orientação do serviço oficial."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida mofada."
+     },
+     {
+      "t": "li",
+      "x": "Levar para a cozinha os utensílios das aves ou não lavar as mãos depois de mexer nas aves e nos ovos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 11, 16, 19]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (IN 50/2013): influenza aviária, de imediato, já na suspeita; doença de Newcastle e laringotraqueíte infecciosa, de imediato, na suspeita; clamidiose aviária, micoplasmose (M. gallisepticum, M. meleagridis e M. synoviae) e quatro salmonelas (S. Enteritidis, S. Gallinarum, S. Pullorum e S. Typhimurium), de imediato, quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Comunicar é obrigação de qualquer cidadão, mesmo numa criação de quintal. Não é preciso ter diagnóstico confirmado, e o serviço é gratuito: pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Cadastro e trânsito: as regras variam por estado; consulte o órgão de defesa agropecuária do seu estado (veja a observação do início)."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: galinhas que parecem saudáveis podem carregar salmonela (veja Prevenção)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [11, 23, 27, 28]"
+     }
+    ]
    }
   ],
   "referencias": [
@@ -14740,7 +16196,11 @@ export const GUIAS = {
    "21. UNIVERSITY OF MINNESOTA EXTENSION. Raising chickens for eggs. Disponível em: https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs. Acesso em: 15 dez. 2026.",
    "22. Fotos (Wikimedia Commons, licença livre conferida na página de cada arquivo em 15 dez. 2026): \"Wyandotte chicken dust bathing\", de TurtleFrog, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wyandotte_chicken_dust_bathing.jpg; \"Pododermatitis (Bumblefoot) in a rooster\", de Sylvain Larrat, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pododermatitis_(Bumblefoot)_in_a_rooster.jpg. Fotos usadas sem alteração.",
    "23. CIDASC. Produção de aves: tipo de registro varia conforme quantidade de animais, finalidade da criação e destino dos animais e produtos produzidos. Florianópolis, 2022. Disponível em: https://www.cidasc.sc.gov.br/blog/2022/02/15/producao-de-aves-tipo-de-registro-varia-conforme-quantidade-de-animais-finalidade-da-criacao-e-destino-dos-animais-e-produtos-produzidos/. Acesso em: 15 dez. 2026.",
-   "24. EXTENSION FOUNDATION. Mycotoxins in poultry feed. Small and Backyard Poultry. Disponível em: https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/mycotoxins-in-poultry-feed/. Acesso em: 15 dez. 2026."
+   "24. EXTENSION FOUNDATION. Mycotoxins in poultry feed. Small and Backyard Poultry. Disponível em: https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/mycotoxins-in-poultry-feed/. Acesso em: 15 dez. 2026.",
+   "25. MSD VETERINARY MANUAL. Normal rectal temperature ranges (tabela). Rahway: Merck & Co., 2026. Disponível em: https://www.msdvetmanual.com/multimedia/table/normal-rectal-temperature-ranges. Acesso em: 16 dez. 2026.",
+   "26. MSD VETERINARY MANUAL. Resting heart rates (tabela). Rahway: Merck & Co., 2026. Disponível em: https://www.msdvetmanual.com/multimedia/table/resting-heart-rates. Acesso em: 16 dez. 2026.",
+   "27. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "28. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Galinha"
  },
@@ -14813,7 +16273,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "O betta vive bem em água quente e não se dá bem no frio. Num estudo da UFGD (2022), fêmeas de betta colocadas em água de 10 °C a 12 °C passaram a nadar de forma desordenada; o mesmo trabalho lembra que mudanças de temperatura podem alterar o apetite e baixar a imunidade."
+        "x": "O betta vive bem em água quente e não se dá bem no frio. Fêmeas de betta colocadas em água de 10 °C a 12 °C passaram a nadar de forma desordenada, e mudanças de temperatura podem alterar o apetite e baixar a imunidade."
        },
        {
         "t": "rot",
@@ -14837,7 +16297,7 @@ export const GUIAS = {
        },
        {
         "t": "li",
-        "x": "Sem aquecedor e sem filtro, a Universidade da Flórida sugere manter o cômodo a pelo menos 22 °C."
+        "x": "Sem aquecedor e sem filtro, é sugerido manter o cômodo a pelo menos 22 °C."
        },
        {
         "t": "p",
@@ -14935,6 +16395,88 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 19]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 20, 21]"
      }
     ]
    },
@@ -15253,7 +16795,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -15351,7 +16893,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -15424,11 +16966,11 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Água calma: um estudo citado pela Universidade da Flórida mostrou que correnteza estressa o betta."
+      "x": "Água calma: correnteza pode estressar o betta."
      },
      {
       "t": "li",
-      "x": "A Universidade da Flórida indica que o betta pode viver bem em aquário pequeno, desde que a água seja bem cuidada: o que garante a saúde é o manejo, não só o tamanho. Aquário pequeno e sem filtro pede trocas de água frequentes."
+      "x": "O betta pode viver bem em aquário pequeno, desde que a água seja bem cuidada: o que garante a saúde é o manejo, não só o tamanho. Aquário pequeno e sem filtro pede trocas de água frequentes."
      },
      {
       "t": "li",
@@ -15519,7 +17061,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -15532,11 +17074,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -15561,6 +17103,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [2, 5, 6, 10, 13, 14, 15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 19, 20, 22]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 19, 22]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [20, 21, 23]"
      }
     ]
    },
@@ -15604,7 +17241,12 @@ export const GUIAS = {
    "15. PARANÁ. Instituto Água e Terra. Para alertar a população, IAT lança questionário sobre espécies exóticas invasoras. Curitiba: IAT, 8 jun. 2022. Disponível em: https://www.iat.pr.gov.br/Noticia/Para-alertar-populacao-IAT-lanca-questionario-sobre-especies-exoticas-invasoras. Acesso em: 16 dez. 2026.",
    "16. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "17. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
-   "18. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026."
+   "18. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
+   "19. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "20. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "21. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "22. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "23. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Betta"
  },
@@ -15771,7 +17413,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Doença por vírus que atinge carpas e também já foi encontrada em kinguios. É de notificação obrigatória para a Organização Mundial de Saúde Animal. Os sinais são pouco específicos, e os peixes jovens são os mais sensíveis."
+        "x": "Doença por vírus que atinge carpas e também já foi encontrada em kinguios. É de notificação obrigatória para a Organização Mundial de Saúde Animal. No Brasil, a suspeita deve ser comunicada ao serviço veterinário oficial em até 24 horas (Portaria SDA/MAPA nº 1.623/2026). Os sinais são pouco específicos, e os peixes jovens são os mais sensíveis."
        },
        {
         "t": "rot",
@@ -15803,7 +17445,7 @@ export const GUIAS = {
        },
        {
         "t": "p",
-        "x": "Fontes: [3]"
+        "x": "Fontes: [3, 20]"
        },
        {
         "t": "urg",
@@ -15811,6 +17453,88 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 20, 22]"
      }
     ]
    },
@@ -16129,7 +17853,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -16227,7 +17951,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -16283,7 +18007,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Não encontramos estudo aberto que defina com quais espécies o kinguio pode dividir o aquário. Converse com o veterinário antes de misturar espécies."
+      "x": "Não encontramos fonte aberta que defina com quais espécies o kinguio pode dividir o aquário. Converse com o veterinário antes de misturar espécies."
      },
      {
       "t": "p",
@@ -16387,7 +18111,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -16400,11 +18124,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -16429,6 +18153,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [2, 5, 7, 10, 13, 14, 15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 21, 22, 23]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 21, 23]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [20, 22, 24]"
      }
     ]
    },
@@ -16473,7 +18292,12 @@ export const GUIAS = {
    "16. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "17. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
    "18. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
-   "19. SOUSA, R. M. Incorporação de substâncias bioativas da farinha da casca de jabuticaba na alimentação de kinguios (Carassius auratus). 2018. Dissertação (Mestrado em Zootecnia) - Universidade Federal da Grande Dourados, Dourados, 2018. Disponível em: https://files.ufgd.edu.br/arquivos/arquivos/78/MESTRADO-ZOOTECNIA/Egressos/Disserta%C3%A7%C3%B5es/Disserta%C3%A7%C3%A3o%20Rebeca%20Maria%20Sousa.pdf. Acesso em: 16 dez. 2026."
+   "19. SOUSA, R. M. Incorporação de substâncias bioativas da farinha da casca de jabuticaba na alimentação de kinguios (Carassius auratus). 2018. Dissertação (Mestrado em Zootecnia) - Universidade Federal da Grande Dourados, Dourados, 2018. Disponível em: https://files.ufgd.edu.br/arquivos/arquivos/78/MESTRADO-ZOOTECNIA/Egressos/Disserta%C3%A7%C3%B5es/Disserta%C3%A7%C3%A3o%20Rebeca%20Maria%20Sousa.pdf. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "21. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "22. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "23. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "24. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Kinguio"
  },
@@ -16503,7 +18327,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Doença por vírus grave e muito contagiosa da carpa, de notificação obrigatória para a Organização Mundial de Saúde Animal. A Universidade da Flórida cita mortes de 80 % a 100 % em peixes sensíveis, sobretudo na primavera e no outono, e informa que não existe remédio contra o vírus. Um peixe pode carregar o vírus sem mostrar sinal."
+        "x": "Doença por vírus grave e muito contagiosa da carpa, de notificação obrigatória para a Organização Mundial de Saúde Animal. No Brasil, a suspeita deve ser comunicada ao serviço veterinário oficial em até 24 horas (Portaria SDA/MAPA nº 1.623/2026). As mortes podem chegar a 80 % a 100 % em peixes sensíveis, sobretudo na primavera e no outono, e não existe remédio contra o vírus. Um peixe pode carregar o vírus sem mostrar sinal."
        },
        {
         "t": "rot",
@@ -16531,7 +18355,7 @@ export const GUIAS = {
        },
        {
         "t": "li",
-        "x": "Quarentena de toda koi nova por pelo menos 30 dias, em água a 24 °C, como sugere a Universidade da Flórida, com exame ao fim."
+        "x": "Quarentena de toda koi nova por pelo menos 30 dias, em água a 24 °C, com exame ao fim."
        },
        {
         "t": "li",
@@ -16539,7 +18363,7 @@ export const GUIAS = {
        },
        {
         "t": "p",
-        "x": "Fontes: [1, 2]"
+        "x": "Fontes: [1, 2, 19]"
        },
        {
         "t": "urg",
@@ -16554,7 +18378,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Outra doença por vírus da carpa, também de notificação obrigatória para a Organização Mundial de Saúde Animal. Os sinais são pouco específicos, e os peixes jovens são os mais sensíveis."
+        "x": "Outra doença por vírus da carpa, também de notificação obrigatória para a Organização Mundial de Saúde Animal. No Brasil, a suspeita deve ser comunicada ao serviço veterinário oficial em até 24 horas (Portaria SDA/MAPA nº 1.623/2026). Os sinais são pouco específicos, e os peixes jovens são os mais sensíveis."
        },
        {
         "t": "rot",
@@ -16586,7 +18410,7 @@ export const GUIAS = {
        },
        {
         "t": "p",
-        "x": "Fontes: [3]"
+        "x": "Fontes: [3, 19]"
        },
        {
         "t": "urg",
@@ -16637,6 +18461,88 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 20]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 19, 21]"
      }
     ]
    },
@@ -16955,7 +18861,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -17053,7 +18959,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -17109,7 +19015,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Não encontramos estudo aberto que defina quantas koi por lago ou com quais peixes elas podem viver. Converse com o veterinário."
+      "x": "Não encontramos fonte aberta que defina quantas koi por lago ou com quais peixes elas podem viver. Converse com o veterinário."
      },
      {
       "t": "p",
@@ -17209,7 +19115,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -17222,11 +19128,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -17251,6 +19157,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [2, 6, 7, 10, 13, 14, 15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 20, 21, 22]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 20, 22]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 21, 23]"
      }
     ]
    },
@@ -17294,7 +19295,12 @@ export const GUIAS = {
    "15. PARANÁ. Instituto Água e Terra. Para alertar a população, IAT lança questionário sobre espécies exóticas invasoras. Curitiba: IAT, 8 jun. 2022. Disponível em: https://www.iat.pr.gov.br/Noticia/Para-alertar-populacao-IAT-lanca-questionario-sobre-especies-exoticas-invasoras. Acesso em: 16 dez. 2026.",
    "16. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "17. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
-   "18. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026."
+   "18. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "20. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "21. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "22. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "23. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Carpa koi"
  },
@@ -17470,6 +19476,88 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 17]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 18, 19]"
+     }
+    ]
+   },
+   {
     "titulo": "Doenças comuns em aquário",
     "blocos": [
      {
@@ -17784,7 +19872,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -17882,7 +19970,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -17938,7 +20026,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Não encontramos estudo aberto que defina o número ideal de guppies por aquário ou a proporção de machos e fêmeas. Converse com o veterinário para planejar os filhotes."
+      "x": "Não encontramos fonte aberta que defina o número ideal de guppies por aquário ou a proporção de machos e fêmeas. Converse com o veterinário para planejar os filhotes."
      },
      {
       "t": "p",
@@ -18038,7 +20126,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -18051,11 +20139,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -18080,6 +20168,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [1, 4, 5, 8, 11, 12, 13]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 17, 18, 20]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 17, 20]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [18, 19, 21]"
      }
     ]
    },
@@ -18121,7 +20304,12 @@ export const GUIAS = {
    "13. PARANÁ. Instituto Água e Terra. Para alertar a população, IAT lança questionário sobre espécies exóticas invasoras. Curitiba: IAT, 8 jun. 2022. Disponível em: https://www.iat.pr.gov.br/Noticia/Para-alertar-populacao-IAT-lanca-questionario-sobre-especies-exoticas-invasoras. Acesso em: 16 dez. 2026.",
    "14. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "15. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
-   "16. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026."
+   "16. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
+   "17. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "18. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "20. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "21. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Guppy (lebiste)"
  },
@@ -18151,7 +20339,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A Embrapa cita um estudo brasileiro em que vermes de brânquia apareceram em 20 % a 100 % dos peixes do gênero do plati e do espada examinados, e outro em que esses vermes foram os parasitas mais comuns em peixes ornamentais, inclusive no plati."
+        "x": "A Embrapa cita vermes de brânquia em 20 % a 100 % dos peixes do gênero do plati e do espada examinados no Brasil, e esses vermes como os parasitas mais comuns em peixes ornamentais, inclusive no plati."
        },
        {
         "t": "rot",
@@ -18285,6 +20473,88 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 18]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 19, 20]"
+     }
+    ]
+   },
+   {
     "titulo": "Doenças comuns em aquário",
     "blocos": [
      {
@@ -18599,7 +20869,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -18697,7 +20967,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -18753,7 +21023,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Não encontramos estudo aberto que defina o grupo ideal ou a proporção de machos e fêmeas. Converse com o veterinário."
+      "x": "Não encontramos fonte aberta que defina o grupo ideal ou a proporção de machos e fêmeas. Converse com o veterinário."
      },
      {
       "t": "p",
@@ -18849,7 +21119,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -18862,11 +21132,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -18891,6 +21161,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [1, 4, 5, 8, 11, 12, 13]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 18, 19, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 18, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 20, 22]"
      }
     ]
    },
@@ -18933,7 +21298,12 @@ export const GUIAS = {
    "14. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "15. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
    "16. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
-   "17. SOUSA, R. M. Incorporação de substâncias bioativas da farinha da casca de jabuticaba na alimentação de kinguios (Carassius auratus). 2018. Dissertação (Mestrado em Zootecnia) - Universidade Federal da Grande Dourados, Dourados, 2018. Disponível em: https://files.ufgd.edu.br/arquivos/arquivos/78/MESTRADO-ZOOTECNIA/Egressos/Disserta%C3%A7%C3%B5es/Disserta%C3%A7%C3%A3o%20Rebeca%20Maria%20Sousa.pdf. Acesso em: 16 dez. 2026."
+   "17. SOUSA, R. M. Incorporação de substâncias bioativas da farinha da casca de jabuticaba na alimentação de kinguios (Carassius auratus). 2018. Dissertação (Mestrado em Zootecnia) - Universidade Federal da Grande Dourados, Dourados, 2018. Disponível em: https://files.ufgd.edu.br/arquivos/arquivos/78/MESTRADO-ZOOTECNIA/Egressos/Disserta%C3%A7%C3%B5es/Disserta%C3%A7%C3%A3o%20Rebeca%20Maria%20Sousa.pdf. Acesso em: 16 dez. 2026.",
+   "18. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "19. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "21. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "22. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Platy"
  },
@@ -18963,7 +21333,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "É causada por um parasita que ataca os músculos e recebeu esse nome por causa do neon, mas também atinge acará-bandeira, barbos e paulistinhas. Atenção: a Embrapa cita um estudo em que neons com sinais da doença do neon, na verdade, tinham columnariose. Só o exame confirma."
+        "x": "É causada por um parasita que ataca os músculos e recebeu esse nome por causa do neon, mas também atinge acará-bandeira, barbos e paulistinhas. Atenção: a Embrapa cita neons com sinais da doença do neon que, na verdade, tinham columnariose. Só o exame confirma."
        },
        {
         "t": "rot",
@@ -19054,6 +21424,88 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 18]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 19, 20]"
      }
     ]
    },
@@ -19372,7 +21824,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -19470,7 +21922,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -19618,7 +22070,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -19631,11 +22083,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -19660,6 +22112,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [2, 5, 6, 9, 12, 13, 14]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 18, 19, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 18, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 20, 22]"
      }
     ]
    },
@@ -19702,7 +22249,12 @@ export const GUIAS = {
    "14. PARANÁ. Instituto Água e Terra. Para alertar a população, IAT lança questionário sobre espécies exóticas invasoras. Curitiba: IAT, 8 jun. 2022. Disponível em: https://www.iat.pr.gov.br/Noticia/Para-alertar-populacao-IAT-lanca-questionario-sobre-especies-exoticas-invasoras. Acesso em: 16 dez. 2026.",
    "15. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "16. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
-   "17. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026."
+   "17. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
+   "18. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "19. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "21. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "22. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Tetra-neon"
  },
@@ -19732,7 +22284,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A Embrapa cita o acará-bandeira entre os peixes mais sensíveis ao Spironucleus, um parasita do intestino. A doença é chamada de \"buraco na cabeça\" pelo sinal mais visível; a ligação entre o parasita e o buraco ainda é discutida pelos pesquisadores. O Manual Merck liga o parasita a ambiente sujo ou com peixes demais."
+        "x": "A Embrapa cita o acará-bandeira entre os peixes mais sensíveis ao Spironucleus, um parasita do intestino. A doença é chamada de \"buraco na cabeça\" pelo sinal mais visível; a ligação entre o parasita e o buraco ainda não está confirmada. O Manual Merck liga o parasita a ambiente sujo ou com peixes demais."
        },
        {
         "t": "rot",
@@ -19858,6 +22410,88 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 18]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 19, 20]"
      }
     ]
    },
@@ -20176,7 +22810,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -20274,7 +22908,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -20330,7 +22964,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Não encontramos estudo aberto sobre com quais peixes menores ele pode viver junto. Converse com o veterinário antes de misturar espécies."
+      "x": "Não encontramos fonte aberta sobre com quais peixes menores ele pode viver junto. Converse com o veterinário antes de misturar espécies."
      },
      {
       "t": "p",
@@ -20426,7 +23060,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -20439,11 +23073,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -20468,6 +23102,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [1, 4, 6, 9, 12, 13, 14]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 18, 19, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7, 18, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 20, 22]"
      }
     ]
    },
@@ -20510,7 +23239,12 @@ export const GUIAS = {
    "14. PARANÁ. Instituto Água e Terra. Para alertar a população, IAT lança questionário sobre espécies exóticas invasoras. Curitiba: IAT, 8 jun. 2022. Disponível em: https://www.iat.pr.gov.br/Noticia/Para-alertar-populacao-IAT-lanca-questionario-sobre-especies-exoticas-invasoras. Acesso em: 16 dez. 2026.",
    "15. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "16. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
-   "17. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026."
+   "17. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
+   "18. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "19. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "21. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "22. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Acará-bandeira"
  },
@@ -20576,6 +23310,88 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais do aquário: valores normais da água",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No aquário, o que se mede em casa é a água. Valores gerais, sem faixa própria da espécie; um kit com teste de amônia, teste de pH e termômetro mostra o que o olho não vê."
+     },
+     {
+      "t": "li",
+      "x": "Amônia: num aquário saudável, deve ser sempre zero; qualquer amônia indica problema. A parte tóxica (não ionizada) acima de 0,05 miligrama por litro já pode ferir o peixe, e perto de 2 miligramas por litro os peixes sensíveis costumam morrer. Com água mais quente e pH mais alto, mais amônia fica na forma tóxica."
+     },
+     {
+      "t": "li",
+      "x": "Nitrito: tóxico a partir de 0,10 miligrama por litro."
+     },
+     {
+      "t": "li",
+      "x": "Nitrato: bem menos tóxico, mas se acumula quando a água quase não é trocada; trocas de água ajudam a baixar."
+     },
+     {
+      "t": "li",
+      "x": "Oxigênio: agir se cair abaixo de 5 miligramas por litro."
+     },
+     {
+      "t": "li",
+      "x": "Alcalinidade (como carbonato de cálcio): o Manual MSD indica que 50 miligramas por litro ou menos já atrapalham o filtro e sugere pelo menos 100. Abaixo de 20, as bactérias do filtro param de funcionar bem e o pH pode cair rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 18]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Procure o veterinário logo, de preferência um que atenda peixes:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe na superfície tentando engolir ar, respiração rápida e curta ou peixe pálido: podem ser problema nas brânquias ou parasitas."
+     },
+     {
+      "t": "li",
+      "x": "Sinal nervoso, nado estranho ou peixe parado e sem reação: teste amônia e pH na hora."
+     },
+     {
+      "t": "li",
+      "x": "Muitas mortes de repente: avise também o serviço veterinário oficial (veja Exigências legais e sanitárias)."
+     },
+     {
+      "t": "rot",
+      "x": "Faça já, enquanto espera:"
+     },
+     {
+      "t": "li",
+      "x": "Teste a água. Se houver amônia, diminua ou pare a comida por 1 a 3 dias (filhotes são exceção) e troque de 25 % a 50 % da água, se a água nova não tiver amônia."
+     },
+     {
+      "t": "li",
+      "x": "Remédio na água só com o veterinário: antibióticos podem prejudicar as bactérias do filtro."
+     },
+     {
+      "t": "rot",
+      "x": "Pode marcar consulta, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Peixe se esfregando nos objetos, emagrecendo, parado ou com fezes brancas em fio."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 19, 20]"
      }
     ]
    },
@@ -20894,7 +23710,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. A Universidade da Flórida indica que amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e que o excesso de comida é uma das grandes origens do problema."
+        "x": "A amônia sai das brânquias do peixe e da sobra de comida; não tem cor nem cheiro, então a água pode estar transparente e tóxica. O Manual Merck descreve a \"síndrome do aquário novo\": costuma aparecer nas primeiras 6 semanas, os peixes parecem bem e depois ficam parados, param de comer e podem morrer. Amônia mesmo baixa machuca as brânquias e deixa o peixe mais sujeito a infecções, e o excesso de comida é uma das grandes origens do problema."
        },
        {
         "t": "rot",
@@ -20992,7 +23808,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num trabalho de conclusão de curso da UniRV (2019), 38 de 120 peixes ornamentais de uma loja de Rio Verde (GO) tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita um estudo de Santa Catarina em que os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
+        "x": "Numa loja de Rio Verde (GO), 38 de 120 peixes ornamentais tinham parasitas, a maioria tricodina e vermes de brânquia. A Embrapa cita que, em Santa Catarina, os vermes de brânquia foram os parasitas mais comuns em peixes ornamentais, presentes em plati, betta e kinguio, entre outros; o Manual Merck indica que eles são comuns em kinguio e carpa koi."
        },
        {
         "t": "rot",
@@ -21069,7 +23885,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "A C. aeneus vive em fundo macio na natureza. Não encontramos estudo que prove que fundo áspero machuca os barbilhões, mas um fundo parecido com o natural é o mais próximo do habitat."
+      "x": "A C. aeneus vive em fundo macio na natureza. Não encontramos comprovação de que fundo áspero machuca os barbilhões, mas um fundo parecido com o natural é o mais próximo do habitat."
      },
      {
       "t": "p",
@@ -21148,7 +23964,7 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, e o manual da USP cita a micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
+      "x": "Lave bem as mãos depois de mexer na água, nos peixes ou nos objetos do aquário. Peixes podem carregar micobactérias, que causam micobacteriose de pele em pessoas que lidam com peixes ornamentais. Se aparecer na mão ou no braço uma ferida ou um caroço que demora a sarar, procure um médico e conte que tem aquário."
      },
      {
       "t": "p",
@@ -21161,11 +23977,11 @@ export const GUIAS = {
     "blocos": [
      {
       "t": "li",
-      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. O manual da USP cita de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas, como mostrou o TCC da UniRV."
+      "x": "Quarentena: o Manual Merck recomenda fortemente separar todo peixe novo por pelo menos 30 dias, num aquário à parte com filtro de esponja, bomba de ar e aquecedor, e material próprio. Há orientação de 15 a 90 dias, conforme a doença. Peixe de loja pode trazer parasitas."
      },
      {
       "t": "li",
-      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. O manual da USP sugere deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
+      "x": "Aclimatação: mudança brusca de temperatura estressa o peixe e pode levar a doença ou morte. É sugerido deixar o saco boiando no aquário por pelo menos 15 minutos quando a diferença de temperatura passa de 1,5 °C, e que a aclimatação inteira fique entre 15 e 60 minutos."
      },
      {
       "t": "li",
@@ -21190,6 +24006,101 @@ export const GUIAS = {
      {
       "t": "p",
       "x": "Fontes: [2, 4, 5, 8, 12, 13, 14]"
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Cloro e cloramina da água da torneira: tóxicos para peixes. Use condicionador em toda água nova que vai para o aquário."
+     },
+     {
+      "t": "li",
+      "x": "Amônia e nitrito: vêm do próprio peixe e da sobra de comida; dar comida demais é uma das maiores causas de amônia alta."
+     },
+     {
+      "t": "li",
+      "x": "Remédios na água, principalmente antibióticos, podem prejudicar as bactérias do filtro: teste amônia e nitrito com mais frequência depois de qualquer tratamento."
+     },
+     {
+      "t": "li",
+      "x": "Cobre: muito tóxico para invertebrados e plantas do aquário."
+     },
+     {
+      "t": "li",
+      "x": "Gás carbônico alto: o peixe fica parado e sem reação."
+     },
+     {
+      "t": "li",
+      "x": "Sabão, aerossol e produtos de limpeza: não achamos fonte aberta com o efeito na água. Na dúvida, mantenha longe do aquário e pergunte ao veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 18, 19, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pôr muitos peixes de uma vez no aquário novo: o melhor é 1, no máximo 2 por vez, para as bactérias do filtro acompanharem. A síndrome do aquário novo costuma aparecer nas primeiras 6 semanas."
+     },
+     {
+      "t": "li",
+      "x": "Dar comida demais: suja o aquário e faz mal à saúde."
+     },
+     {
+      "t": "li",
+      "x": "Trocas de água pequenas e raras: levam à síndrome do aquário velho. Para corrigir um aquário assim, o Manual MSD sugere trocas pequenas todos os dias, para evitar choque de pH, e depois trocas grandes e regulares."
+     },
+     {
+      "t": "li",
+      "x": "Aquário pequeno com as mesmas trocas de um grande: quanto menor o aquário, mais trocas; pode chegar a 50 % da água por semana."
+     },
+     {
+      "t": "li",
+      "x": "Água da torneira sem condicionador."
+     },
+     {
+      "t": "li",
+      "x": "Peixe novo sem quarentena: o Manual MSD recomenda fortemente pelo menos 30 dias."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 18, 21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Notificação obrigatória (Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026): qualquer cidadão deve comunicar a suspeita ou a ocorrência de doença da lista ao serviço veterinário oficial imediatamente, em até 24 horas depois de saber. Essa portaria revogou a Portaria MPA nº 19/2015."
+     },
+     {
+      "t": "li",
+      "x": "Na lista dos peixes estão, entre outras, a herpesvirose da carpa koi, a viremia primaveril da carpa e a síndrome ulcerativa epizoótica."
+     },
+     {
+      "t": "li",
+      "x": "Doença fora da lista também deve ser comunicada quando for exótica, quando for doença emergente com muitos doentes ou muitas mortes, ou quando afetar a saúde das pessoas."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doença que passa para pessoas: a micobactéria dos peixes pode causar infecção de pele em pessoas, que pode piorar. Quem tem imunidade baixa não deve mexer em aquário com micobactéria. Lave as mãos depois de mexer no aquário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 20, 22]"
      }
     ]
    },
@@ -21232,7 +24143,12 @@ export const GUIAS = {
    "14. PARANÁ. Instituto Água e Terra. Para alertar a população, IAT lança questionário sobre espécies exóticas invasoras. Curitiba: IAT, 8 jun. 2022. Disponível em: https://www.iat.pr.gov.br/Noticia/Para-alertar-populacao-IAT-lanca-questionario-sobre-especies-exoticas-invasoras. Acesso em: 16 dez. 2026.",
    "15. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Aquariofilia: listas e legislação. Brasília: Ibama. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/biodiversidade-aquatica/aquariofilia/aquariofilia. Acesso em: 16 dez. 2026.",
    "16. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 102, de 20 de setembro de 2022. Diário Oficial da União, Brasília, 2022. Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-102-de-20-de-setembro-de-2022-430816182. Acesso em: 16 dez. 2026.",
-   "17. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026."
+   "17. BRASIL. Ministério da Pesca e Aquicultura; Ministério do Meio Ambiente. Instrução Normativa Interministerial nº 1, de 3 de janeiro de 2012 (revogada pela Portaria Ibama nº 102/2022). Normas, critérios e padrões para a exploração de peixes nativos ou exóticos de águas continentais com finalidade ornamental ou de aquariofilia. Disponível em: https://www.icmbio.gov.br/cepsul/images/stories/legislacao/Instrucao_normativa/2012/in_inter_mpa_mma_01_2012_exploracaopeixesnativosexoticosaguascontinentais.pdf. Acesso em: 16 dez. 2026.",
+   "18. PETTY, B. D.; FRANCIS-FLOYD, R.; YANONG, R. P. E. Management of aquarium fish. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em jun. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish. Acesso em: 16 dez. 2026.",
+   "19. FRANCIS-FLOYD, R.; PETTY, B. D. Disorders and diseases of fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Ministério da Agricultura e Pecuária. Secretaria de Defesa Agropecuária. Portaria SDA/MAPA nº 1.623, de 12 de junho de 2026. Define a lista de Doenças de Notificação Obrigatória de Animais Aquáticos ao Serviço Veterinário Oficial. Diário Oficial da União, 16 jun. 2026. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/PORTARIASDA_MAPAN1.623DE12DEJUNHODE2026.pdf. Acesso em: 16 dez. 2026.",
+   "21. FRANCIS-FLOYD, R.; PETTY, B. D. Providing a home for fish. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., atualizado em abr. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/fish/providing-a-home-for-fish. Acesso em: 16 dez. 2026.",
+   "22. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Coridoras"
  },
@@ -21309,7 +24225,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num TCC da Universidade Federal de Uberlândia (2023), 4 dos 5 jabutis atendidos com suspeita de problema respiratório no hospital veterinário em 2022 eram jabutis-piranga. Alguns tinham ruído ao respirar e pálpebras inchadas, e o autor aponta erros de manejo e de alimentação como possíveis fatores. O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas e má alimentação."
+        "x": "Num hospital veterinário de Minas Gerais, 4 dos 5 jabutis atendidos em 2022 com suspeita de problema respiratório eram jabutis-piranga. Alguns tinham ruído ao respirar e pálpebras inchadas, e erros de manejo e de alimentação aparecem como possíveis fatores. O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas e má alimentação."
        },
        {
         "t": "rot",
@@ -21349,6 +24265,68 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "O corpo do réptil não tem temperatura fixa: ele acompanha o ambiente. Fora da faixa de temperatura certa da espécie, o corpo e até os remédios funcionam diferente (veja Ambiente, luz e calor)."
+     },
+     {
+      "t": "li",
+      "x": "Coração e respiração: o Manual MSD não traz números normais para répteis; o veterinário mede com aparelho."
+     },
+     {
+      "t": "li",
+      "x": "Peso: pese sempre na mesma balança e anote. Pesagens seguidas mostram o crescimento e se o manejo está certo, e o peso certo é a base de qualquer tratamento."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de animais silvestres na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Casco rachado ou quebrado, osso quebrado ou queimadura, principalmente depois de esmagamento ou queda."
+     },
+     {
+      "t": "li",
+      "x": "Fraqueza, dificuldade para respirar, convulsão ou manchas vermelhas na pele ou no casco: pode ser infecção no sangue, que pode matar rápido."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Órgão para fora da cloaca: o veterinário precisa identificar o órgão e recolocá-lo no lugar."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea que pode estar com ovos presos: eles podem ficar semanas ou meses no corpo até em animais normais, e só o exame mostra a diferença."
+     },
+     {
+      "t": "li",
+      "x": "Pele presa depois da troca: nunca puxe. Umidade certa e banho ajudam, e às vezes é preciso o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 16]"
      }
     ]
    },
@@ -21651,6 +24629,85 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Ivermectina: o Manual MSD diz que ela é contraindicada em quelônios (jabutis, cágados e tartarugas) e que essa família de vermífugos deve ser evitada neles, porque há opções mais seguras. Nunca dê vermífugo de cão, gato ou boi por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Produto contra ácaro e qualquer remédio: só com o veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida e aquecedor sem proteção: podem queimar."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para jabuti ou tigre-d'água. Na dúvida, pergunte ao veterinário antes de oferecer ou deixar no recinto."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 4, 15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dar ivermectina ou vermífugo de outro animal por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida ou aquecedor sem proteção."
+     },
+     {
+      "t": "li",
+      "x": "Substrato que pode ser engolido, como areia, cascalho pequeno, sabugo de milho e serragem de cedro ou pinho."
+     },
+     {
+      "t": "li",
+      "x": "Lâmpada UVB atrás de vidro ou plástico, ou usada depois do prazo do fabricante."
+     },
+     {
+      "t": "li",
+      "x": "Puxar pele presa ou escama solta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 4, 15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige a GTA para os animais de companhia que não são cães nem gatos (a página cita aves, coelhos, furões e iguanas), emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama (veja também a Origem legal)."
+     },
+     {
+      "t": "li",
+      "x": "Notificação: a lista do Ministério da Agricultura (IN 50/2013) não tem um grupo de répteis, mas doença exótica, doença emergente com muitos doentes ou muitas mortes, ou doença que afete a saúde das pessoas deve ser comunicada de imediato ao serviço veterinário oficial."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: é obrigação de qualquer cidadão, o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doenças que passam para pessoas: Salmonella (veja Cuidados a mais) e, raramente, Cryptosporidium (veja Parasitas)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [17, 18, 19]"
+     }
+    ]
+   },
+   {
     "titulo": "Origem legal",
     "blocos": [
      {
@@ -21690,18 +24747,23 @@ export const GUIAS = {
    "11. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Instrução Normativa nº 31, de 31 de dezembro de 2002. Suspensão de novos criadouros comerciais de répteis, anfíbios e invertebrados para animais de estimação. Disponível em: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/2002_ibama_in_31-2002_criadores%20comerciais%20repteis.pdf. Acesso em: 16 dez. 2026.",
    "12. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Consulta pública sobre norma que estabelecerá a lista de espécies silvestres nativas que poderão ser criadas como animais de estimação. Brasília: Ibama, 12 nov. 2026. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/notas/2026/consulta-publica-sobre-norma-que-estabelecera-a-lista-de-especie-silvestres-nativos-que-poderao-ser-criados-como-animais-de-estimacao. Acesso em: 16 dez. 2026.",
    "13. ESPÍRITO SANTO. Instituto Estadual de Meio Ambiente e Recursos Hídricos. Fauna: empreendimentos autorizados. Cariacica: Iema. Disponível em: https://iema.es.gov.br/fauna/empreendimentosautorizados_mapa_munic%C3%ADpios. Acesso em: 16 dez. 2026.",
-   "14. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026."
+   "14. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026.",
+   "15. DIVERS, S. J.; COMOLLI, J. R. Clinical procedures for reptiles. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em nov. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/reptiles/clinical-procedures-for-reptiles. Acesso em: 16 dez. 2026.",
+   "16. ANTINOFF, N. Emergencies of reptiles. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em nov. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/reptiles/emergencies-of-reptiles. Acesso em: 16 dez. 2026.",
+   "17. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "18. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Jabuti-piranga"
  },
  "jabuti-tinga": {
   "titulo": "Jabuti-tinga (Chelonoidis denticulatus)",
   "aviso": "RÉPTEIS COSTUMAM MOSTRAR SINAIS DE DOENÇA TARDE, E MUITOS SINAIS SÃO PARECIDOS ENTRE SI. RÉPTIL PARADO, SEM COMER, RESPIRANDO DE BOCA ABERTA OU COM FERIDA NA BOCA DEVE SER LEVADO IMEDIATAMENTE A UM VETERINÁRIO DE ANIMAIS SILVESTRES. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
-  "resumo": "Jabuti da Amazônia e de trechos do leste do Brasil, parente do jabuti-piranga. Tem poucos estudos de manejo: siga o veterinário.",
+  "resumo": "Jabuti da Amazônia e de trechos do leste do Brasil, parente do jabuti-piranga. Há pouca informação técnica de manejo: siga o veterinário.",
   "inicio": [
    {
     "t": "resumo",
-    "x": "Jabuti da Amazônia e de trechos do leste do Brasil, parente do jabuti-piranga. Tem poucos estudos de manejo: siga o veterinário."
+    "x": "Jabuti da Amazônia e de trechos do leste do Brasil, parente do jabuti-piranga. Há pouca informação técnica de manejo: siga o veterinário."
    },
    {
     "t": "img",
@@ -21720,7 +24782,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "Num TCC da Universidade Federal de Uberlândia (2023), um dos jabutis atendidos com suspeita de problema respiratório no hospital veterinário em 2022 era um jabuti-tinga. Alguns jabutis do estudo tinham ruído ao respirar e pálpebras inchadas, e o autor aponta erros de manejo e de alimentação como possíveis fatores."
+        "x": "Num hospital veterinário de Minas Gerais, um dos jabutis atendidos em 2022 com suspeita de problema respiratório era um jabuti-tinga. Alguns desses jabutis tinham ruído ao respirar e pálpebras inchadas, e erros de manejo e de alimentação aparecem como possíveis fatores."
        },
        {
         "t": "rot",
@@ -21760,6 +24822,68 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "O corpo do réptil não tem temperatura fixa: ele acompanha o ambiente. Fora da faixa de temperatura certa da espécie, o corpo e até os remédios funcionam diferente (veja Ambiente, luz e calor)."
+     },
+     {
+      "t": "li",
+      "x": "Coração e respiração: o Manual MSD não traz números normais para répteis; o veterinário mede com aparelho."
+     },
+     {
+      "t": "li",
+      "x": "Peso: pese sempre na mesma balança e anote. Pesagens seguidas mostram o crescimento e se o manejo está certo, e o peso certo é a base de qualquer tratamento."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de animais silvestres na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Casco rachado ou quebrado, osso quebrado ou queimadura, principalmente depois de esmagamento ou queda."
+     },
+     {
+      "t": "li",
+      "x": "Fraqueza, dificuldade para respirar, convulsão ou manchas vermelhas na pele ou no casco: pode ser infecção no sangue, que pode matar rápido."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Órgão para fora da cloaca: o veterinário precisa identificar o órgão e recolocá-lo no lugar."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea que pode estar com ovos presos: eles podem ficar semanas ou meses no corpo até em animais normais, e só o exame mostra a diferença."
+     },
+     {
+      "t": "li",
+      "x": "Pele presa depois da troca: nunca puxe. Umidade certa e banho ajudam, e às vezes é preciso o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 17]"
      }
     ]
    },
@@ -22000,11 +25124,15 @@ export const GUIAS = {
      },
      {
       "t": "li",
-      "x": "Não encontramos fonte aberta com tamanho, tempo de vida e rotina próprios da espécie em cativeiro."
+      "x": "Adulto costuma pesar de 7 a 9 kg e pode viver mais de 50 anos. A fêmea põe de 4 a 8 ovos por vez, que levam de 100 a 200 dias para chocar."
+     },
+     {
+      "t": "li",
+      "x": "Não encontramos fonte aberta com a rotina própria da espécie em cativeiro."
      },
      {
       "t": "p",
-      "x": "Fontes: [6]"
+      "x": "Fontes: [6, 18]"
      }
     ]
    },
@@ -22097,6 +25225,85 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Ivermectina: o Manual MSD diz que ela é contraindicada em quelônios (jabutis, cágados e tartarugas) e que essa família de vermífugos deve ser evitada neles, porque há opções mais seguras. Nunca dê vermífugo de cão, gato ou boi por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Produto contra ácaro e qualquer remédio: só com o veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida e aquecedor sem proteção: podem queimar."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para jabuti ou tigre-d'água. Na dúvida, pergunte ao veterinário antes de oferecer ou deixar no recinto."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 4, 16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dar ivermectina ou vermífugo de outro animal por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida ou aquecedor sem proteção."
+     },
+     {
+      "t": "li",
+      "x": "Substrato que pode ser engolido, como areia, cascalho pequeno, sabugo de milho e serragem de cedro ou pinho."
+     },
+     {
+      "t": "li",
+      "x": "Lâmpada UVB atrás de vidro ou plástico, ou usada depois do prazo do fabricante."
+     },
+     {
+      "t": "li",
+      "x": "Puxar pele presa ou escama solta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 4, 16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige a GTA para os animais de companhia que não são cães nem gatos (a página cita aves, coelhos, furões e iguanas), emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama (veja também a Origem legal)."
+     },
+     {
+      "t": "li",
+      "x": "Notificação: a lista do Ministério da Agricultura (IN 50/2013) não tem um grupo de répteis, mas doença exótica, doença emergente com muitos doentes ou muitas mortes, ou doença que afete a saúde das pessoas deve ser comunicada de imediato ao serviço veterinário oficial."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: é obrigação de qualquer cidadão, o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doenças que passam para pessoas: Salmonella (veja Cuidados a mais) e, raramente, Cryptosporidium (veja Parasitas)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 20, 21]"
+     }
+    ]
+   },
+   {
     "titulo": "Origem legal",
     "blocos": [
      {
@@ -22137,7 +25344,13 @@ export const GUIAS = {
    "12. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Instrução Normativa nº 31, de 31 de dezembro de 2002. Suspensão de novos criadouros comerciais de répteis, anfíbios e invertebrados para animais de estimação. Disponível em: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/2002_ibama_in_31-2002_criadores%20comerciais%20repteis.pdf. Acesso em: 16 dez. 2026.",
    "13. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Consulta pública sobre norma que estabelecerá a lista de espécies silvestres nativas que poderão ser criadas como animais de estimação. Brasília: Ibama, 12 nov. 2026. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/notas/2026/consulta-publica-sobre-norma-que-estabelecera-a-lista-de-especie-silvestres-nativos-que-poderao-ser-criados-como-animais-de-estimacao. Acesso em: 16 dez. 2026.",
    "14. ESPÍRITO SANTO. Instituto Estadual de Meio Ambiente e Recursos Hídricos. Fauna: empreendimentos autorizados. Cariacica: Iema. Disponível em: https://iema.es.gov.br/fauna/empreendimentosautorizados_mapa_munic%C3%ADpios. Acesso em: 16 dez. 2026.",
-   "15. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026."
+   "15. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026.",
+   "16. DIVERS, S. J.; COMOLLI, J. R. Clinical procedures for reptiles. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em nov. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/reptiles/clinical-procedures-for-reptiles. Acesso em: 16 dez. 2026.",
+   "17. ANTINOFF, N. Emergencies of reptiles. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em nov. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/reptiles/emergencies-of-reptiles. Acesso em: 16 dez. 2026.",
+   "18. NATIONAL AQUARIUM. South American yellow-footed tortoise. Baltimore: National Aquarium. Disponível em: https://aqua.org/explore/animals/south-american-yellow-footed-tortoise. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "21. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Jabuti-tinga"
  },
@@ -22242,6 +25455,68 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "O corpo do réptil não tem temperatura fixa: ele acompanha o ambiente. Fora da faixa de temperatura certa da espécie, o corpo e até os remédios funcionam diferente (veja Ambiente, luz e calor)."
+     },
+     {
+      "t": "li",
+      "x": "Coração e respiração: o Manual MSD não traz números normais para répteis; o veterinário mede com aparelho."
+     },
+     {
+      "t": "li",
+      "x": "Peso: pese sempre na mesma balança e anote. Pesagens seguidas mostram o crescimento e se o manejo está certo, e o peso certo é a base de qualquer tratamento."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [17]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de animais silvestres na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Casco rachado ou quebrado, osso quebrado ou queimadura, principalmente depois de esmagamento ou queda."
+     },
+     {
+      "t": "li",
+      "x": "Fraqueza, dificuldade para respirar, convulsão ou manchas vermelhas na pele ou no casco: pode ser infecção no sangue, que pode matar rápido."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Órgão para fora da cloaca: o veterinário precisa identificar o órgão e recolocá-lo no lugar."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea que pode estar com ovos presos: eles podem ficar semanas ou meses no corpo até em animais normais, e só o exame mostra a diferença."
+     },
+     {
+      "t": "li",
+      "x": "Pele presa depois da troca: nunca puxe. Umidade certa e banho ajudam, e às vezes é preciso o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 18]"
+     }
+    ]
+   },
+   {
     "titulo": "Doenças comuns em répteis",
     "blocos": [
      {
@@ -22336,7 +25611,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas, má alimentação e falta de vitamina A, que baixam a defesa do animal. Num TCC da Universidade Federal de Uberlândia (2023), entre os jabutis atendidos com suspeita de problema respiratório no hospital veterinário, alguns tinham ruído ao respirar e pálpebras inchadas, e o autor aponta erros de manejo e de alimentação como possíveis fatores."
+        "x": "O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas, má alimentação e falta de vitamina A, que baixam a defesa do animal. Em jabutis atendidos num hospital veterinário com suspeita de problema respiratório, alguns tinham ruído ao respirar e pálpebras inchadas, e erros de manejo e de alimentação aparecem como possíveis fatores."
        },
        {
         "t": "rot",
@@ -22622,6 +25897,85 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Ivermectina: o Manual MSD diz que ela é contraindicada em quelônios (jabutis, cágados e tartarugas) e que essa família de vermífugos deve ser evitada neles, porque há opções mais seguras. Nunca dê vermífugo de cão, gato ou boi por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Produto contra ácaro e qualquer remédio: só com o veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida e aquecedor sem proteção: podem queimar."
+     },
+     {
+      "t": "li",
+      "x": "Plantas: não achamos lista aberta de plantas tóxicas para jabuti ou tigre-d'água. Na dúvida, pergunte ao veterinário antes de oferecer ou deixar no recinto."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 17]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dar ivermectina ou vermífugo de outro animal por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida ou aquecedor sem proteção."
+     },
+     {
+      "t": "li",
+      "x": "Substrato que pode ser engolido, como areia, cascalho pequeno, sabugo de milho e serragem de cedro ou pinho."
+     },
+     {
+      "t": "li",
+      "x": "Lâmpada UVB atrás de vidro ou plástico, ou usada depois do prazo do fabricante."
+     },
+     {
+      "t": "li",
+      "x": "Puxar pele presa ou escama solta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 17]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige a GTA para os animais de companhia que não são cães nem gatos (a página cita aves, coelhos, furões e iguanas), emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama (veja também a Origem legal)."
+     },
+     {
+      "t": "li",
+      "x": "Notificação: a lista do Ministério da Agricultura (IN 50/2013) não tem um grupo de répteis, mas doença exótica, doença emergente com muitos doentes ou muitas mortes, ou doença que afete a saúde das pessoas deve ser comunicada de imediato ao serviço veterinário oficial."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: é obrigação de qualquer cidadão, o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doenças que passam para pessoas: Salmonella (veja Cuidados a mais) e, raramente, Cryptosporidium (veja Parasitas)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 20, 21]"
+     }
+    ]
+   },
+   {
     "titulo": "Origem legal",
     "blocos": [
      {
@@ -22663,7 +26017,12 @@ export const GUIAS = {
    "13. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Consulta pública sobre norma que estabelecerá a lista de espécies silvestres nativas que poderão ser criadas como animais de estimação. Brasília: Ibama, 12 nov. 2026. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/notas/2026/consulta-publica-sobre-norma-que-estabelecera-a-lista-de-especie-silvestres-nativos-que-poderao-ser-criados-como-animais-de-estimacao. Acesso em: 16 dez. 2026.",
    "14. ESPÍRITO SANTO. Instituto Estadual de Meio Ambiente e Recursos Hídricos. Fauna: empreendimentos autorizados. Cariacica: Iema. Disponível em: https://iema.es.gov.br/fauna/empreendimentosautorizados_mapa_munic%C3%ADpios. Acesso em: 16 dez. 2026.",
    "15. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026.",
-   "16. RIO GRANDE DO SUL. Secretaria do Ambiente e Desenvolvimento Sustentável. Portaria Sema nº 46, de 2015. Tartarugas de água doce do gênero Trachemys. Disponível em: https://www.sema.rs.gov.br/upload/arquivos/201612/23180039-portaria-sema-46-de-2015-tartarugas-de-agua-doce-genero-trachemys.pdf. Acesso em: 16 dez. 2026."
+   "16. RIO GRANDE DO SUL. Secretaria do Ambiente e Desenvolvimento Sustentável. Portaria Sema nº 46, de 2015. Tartarugas de água doce do gênero Trachemys. Disponível em: https://www.sema.rs.gov.br/upload/arquivos/201612/23180039-portaria-sema-46-de-2015-tartarugas-de-agua-doce-genero-trachemys.pdf. Acesso em: 16 dez. 2026.",
+   "17. DIVERS, S. J.; COMOLLI, J. R. Clinical procedures for reptiles. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em nov. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/reptiles/clinical-procedures-for-reptiles. Acesso em: 16 dez. 2026.",
+   "18. ANTINOFF, N. Emergencies of reptiles. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em nov. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/reptiles/emergencies-of-reptiles. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "21. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Tigre-d'água"
  },
@@ -22725,6 +26084,72 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "O corpo do réptil não tem temperatura fixa: ele acompanha o ambiente. Fora da faixa de temperatura certa da espécie, o corpo e até os remédios funcionam diferente (veja Ambiente, luz e calor)."
+     },
+     {
+      "t": "li",
+      "x": "Coração e respiração: o Manual MSD não traz números normais para répteis; o veterinário mede com aparelho."
+     },
+     {
+      "t": "li",
+      "x": "Peso: pese sempre na mesma balança e anote. Pesagens seguidas mostram o crescimento e se o manejo está certo, e o peso certo é a base de qualquer tratamento."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de animais silvestres na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Queimadura ou osso quebrado."
+     },
+     {
+      "t": "li",
+      "x": "Mordida de presa, mesmo pequena."
+     },
+     {
+      "t": "li",
+      "x": "Fraqueza, dificuldade para respirar, convulsão ou manchas vermelhas na pele: pode ser infecção no sangue, que pode matar rápido."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Órgão para fora da cloaca: o veterinário precisa identificar o órgão e recolocá-lo no lugar."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea que pode estar com ovos ou filhotes presos: eles podem ficar semanas ou meses no corpo até em animais normais, e só o exame mostra a diferença."
+     },
+     {
+      "t": "li",
+      "x": "Pele presa depois da troca: nunca puxe. Umidade certa e banho ajudam, e às vezes é preciso o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 17]"
      }
     ]
    },
@@ -22823,7 +26248,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas, má alimentação e falta de vitamina A, que baixam a defesa do animal. Num TCC da Universidade Federal de Uberlândia (2023), entre os jabutis atendidos com suspeita de problema respiratório no hospital veterinário, alguns tinham ruído ao respirar e pálpebras inchadas, e o autor aponta erros de manejo e de alimentação como possíveis fatores."
+        "x": "O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas, má alimentação e falta de vitamina A, que baixam a defesa do animal. Em jabutis atendidos num hospital veterinário com suspeita de problema respiratório, alguns tinham ruído ao respirar e pálpebras inchadas, e erros de manejo e de alimentação aparecem como possíveis fatores."
        },
        {
         "t": "rot",
@@ -23121,6 +26546,85 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Produto contra ácaro, vermífugo e qualquer remédio: só com o veterinário. O Manual MSD cita reações ruins à ivermectina em algumas serpentes e lagartos."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida e aquecedor sem proteção: podem queimar."
+     },
+     {
+      "t": "li",
+      "x": "Não achamos lista aberta de plantas ou produtos tóxicos próprios da jiboia."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 3, 16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dar presa viva: ela pode morder e ferir a serpente. Prefira presa recém-abatida ou congelada e descongelada."
+     },
+     {
+      "t": "li",
+      "x": "Deixar presa viva no recinto sem alguém olhando, ou deixar sobra de presa por mais de 24 horas."
+     },
+     {
+      "t": "li",
+      "x": "Mexer na serpente logo depois de comer: ela pode devolver a comida."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida ou aquecedor sem proteção."
+     },
+     {
+      "t": "li",
+      "x": "Substrato que pode ser engolido, como areia, cascalho pequeno, sabugo de milho e serragem de cedro ou pinho."
+     },
+     {
+      "t": "li",
+      "x": "Puxar pele presa da muda."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 3, 16, 17]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige a GTA para os animais de companhia que não são cães nem gatos (a página cita aves, coelhos, furões e iguanas), emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama (veja também a Origem legal)."
+     },
+     {
+      "t": "li",
+      "x": "Notificação: a lista do Ministério da Agricultura (IN 50/2013) não tem um grupo de répteis, mas doença exótica, doença emergente com muitos doentes ou muitas mortes, ou doença que afete a saúde das pessoas deve ser comunicada de imediato ao serviço veterinário oficial."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: é obrigação de qualquer cidadão, o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doenças que passam para pessoas: Salmonella (veja Cuidados a mais) e, raramente, Cryptosporidium (veja Parasitas)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [18, 19, 20]"
+     }
+    ]
+   },
+   {
     "titulo": "Origem legal",
     "blocos": [
      {
@@ -23161,7 +26665,12 @@ export const GUIAS = {
    "12. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Instrução Normativa nº 31, de 31 de dezembro de 2002. Suspensão de novos criadouros comerciais de répteis, anfíbios e invertebrados para animais de estimação. Disponível em: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/2002_ibama_in_31-2002_criadores%20comerciais%20repteis.pdf. Acesso em: 16 dez. 2026.",
    "13. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Consulta pública sobre norma que estabelecerá a lista de espécies silvestres nativas que poderão ser criadas como animais de estimação. Brasília: Ibama, 12 nov. 2026. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/notas/2026/consulta-publica-sobre-norma-que-estabelecera-a-lista-de-especie-silvestres-nativos-que-poderao-ser-criados-como-animais-de-estimacao. Acesso em: 16 dez. 2026.",
    "14. ESPÍRITO SANTO. Instituto Estadual de Meio Ambiente e Recursos Hídricos. Fauna: empreendimentos autorizados. Cariacica: Iema. Disponível em: https://iema.es.gov.br/fauna/empreendimentosautorizados_mapa_munic%C3%ADpios. Acesso em: 16 dez. 2026.",
-   "15. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026."
+   "15. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026.",
+   "16. DIVERS, S. J.; COMOLLI, J. R. Clinical procedures for reptiles. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em nov. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/reptiles/clinical-procedures-for-reptiles. Acesso em: 16 dez. 2026.",
+   "17. ANTINOFF, N. Emergencies of reptiles. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em nov. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/reptiles/emergencies-of-reptiles. Acesso em: 16 dez. 2026.",
+   "18. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Jiboia"
  },
@@ -23223,6 +26732,72 @@ export const GUIAS = {
         "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
        }
       ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "O corpo do réptil não tem temperatura fixa: ele acompanha o ambiente. Fora da faixa de temperatura certa da espécie, o corpo e até os remédios funcionam diferente (veja Ambiente, luz e calor)."
+     },
+     {
+      "t": "li",
+      "x": "Coração e respiração: o Manual MSD não traz números normais para répteis; o veterinário mede com aparelho."
+     },
+     {
+      "t": "li",
+      "x": "Peso: pese sempre na mesma balança e anote. Pesagens seguidas mostram o crescimento e se o manejo está certo, e o peso certo é a base de qualquer tratamento."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de animais silvestres na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Queimadura ou osso quebrado."
+     },
+     {
+      "t": "li",
+      "x": "Mordida de presa, mesmo pequena."
+     },
+     {
+      "t": "li",
+      "x": "Fraqueza, dificuldade para respirar, convulsão ou manchas vermelhas na pele: pode ser infecção no sangue, que pode matar rápido."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário logo, sem deixar passar:"
+     },
+     {
+      "t": "li",
+      "x": "Órgão para fora da cloaca: o veterinário precisa identificar o órgão e recolocá-lo no lugar."
+     },
+     {
+      "t": "li",
+      "x": "Fêmea que pode estar com ovos ou filhotes presos: eles podem ficar semanas ou meses no corpo até em animais normais, e só o exame mostra a diferença."
+     },
+     {
+      "t": "li",
+      "x": "Pele presa depois da troca: nunca puxe. Umidade certa e banho ajudam, e às vezes é preciso o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 16]"
      }
     ]
    },
@@ -23321,7 +26896,7 @@ export const GUIAS = {
       "blocos": [
        {
         "t": "p",
-        "x": "O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas, má alimentação e falta de vitamina A, que baixam a defesa do animal. Num TCC da Universidade Federal de Uberlândia (2023), entre os jabutis atendidos com suspeita de problema respiratório no hospital veterinário, alguns tinham ruído ao respirar e pálpebras inchadas, e o autor aponta erros de manejo e de alimentação como possíveis fatores."
+        "x": "O Manual MSD liga essas infecções a temperatura errada, sujeira, parasitas, má alimentação e falta de vitamina A, que baixam a defesa do animal. Em jabutis atendidos num hospital veterinário com suspeita de problema respiratório, alguns tinham ruído ao respirar e pálpebras inchadas, e erros de manejo e de alimentação aparecem como possíveis fatores."
        },
        {
         "t": "rot",
@@ -23513,8 +27088,12 @@ export const GUIAS = {
       "x": "Pergunte na compra qual é a espécie: os cuidados podem mudar."
      },
      {
+      "t": "li",
+      "x": "A Epicrates cenchria mede de 1,2 m a 1,8 m e pode viver até 20 anos sob cuidado humano. A gestação dura cerca de 5 meses, e uma ninhada típica tem de 12 a 25 filhotes."
+     },
+     {
       "t": "p",
-      "x": "Fontes: [6, 7]"
+      "x": "Fontes: [6, 7, 17]"
      }
     ]
    },
@@ -23611,6 +27190,85 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Produto contra ácaro, vermífugo e qualquer remédio: só com o veterinário. O Manual MSD cita reações ruins à ivermectina em algumas serpentes e lagartos."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida e aquecedor sem proteção: podem queimar."
+     },
+     {
+      "t": "li",
+      "x": "Não achamos lista aberta de plantas ou produtos tóxicos próprios da jiboia."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 3, 15]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dar presa viva: ela pode morder e ferir a serpente. Prefira presa recém-abatida ou congelada e descongelada."
+     },
+     {
+      "t": "li",
+      "x": "Deixar presa viva no recinto sem alguém olhando, ou deixar sobra de presa por mais de 24 horas."
+     },
+     {
+      "t": "li",
+      "x": "Mexer na serpente logo depois de comer: ela pode devolver a comida."
+     },
+     {
+      "t": "li",
+      "x": "Pedra aquecida ou aquecedor sem proteção."
+     },
+     {
+      "t": "li",
+      "x": "Substrato que pode ser engolido, como areia, cascalho pequeno, sabugo de milho e serragem de cedro ou pinho."
+     },
+     {
+      "t": "li",
+      "x": "Puxar pele presa da muda."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 3, 15, 16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige a GTA para os animais de companhia que não são cães nem gatos (a página cita aves, coelhos, furões e iguanas), emitida por veterinário habilitado pelo Ministério ou pelo órgão de defesa sanitária do estado. Espécie silvestre precisa também de autorização do Ibama (veja também a Origem legal)."
+     },
+     {
+      "t": "li",
+      "x": "Notificação: a lista do Ministério da Agricultura (IN 50/2013) não tem um grupo de répteis, mas doença exótica, doença emergente com muitos doentes ou muitas mortes, ou doença que afete a saúde das pessoas deve ser comunicada de imediato ao serviço veterinário oficial."
+     },
+     {
+      "t": "li",
+      "x": "Como comunicar: é obrigação de qualquer cidadão, o serviço é gratuito e não precisa de diagnóstico confirmado, pelo sistema SISBRAVET, na unidade veterinária local ou por telefone com o serviço veterinário oficial do estado."
+     },
+     {
+      "t": "li",
+      "x": "Doenças que passam para pessoas: Salmonella (veja Cuidados a mais) e, raramente, Cryptosporidium (veja Parasitas)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [18, 19, 20]"
+     }
+    ]
+   },
+   {
     "titulo": "Origem legal",
     "blocos": [
      {
@@ -23650,7 +27308,13 @@ export const GUIAS = {
    "11. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Portaria nº 93, de 7 de julho de 1998 (texto com alterações). Importação e exportação de fauna silvestre. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/fauna-silvestre/arquivos/fauna_exotica/2024_Portaria_Ibama_93_1998_Importacao_Exportacao_Fauna_Silvestre.pdf. Acesso em: 16 dez. 2026.",
    "12. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Instrução Normativa nº 31, de 31 de dezembro de 2002. Suspensão de novos criadouros comerciais de répteis, anfíbios e invertebrados para animais de estimação. Disponível em: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/2002_ibama_in_31-2002_criadores%20comerciais%20repteis.pdf. Acesso em: 16 dez. 2026.",
    "13. BRASIL. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. Consulta pública sobre norma que estabelecerá a lista de espécies silvestres nativas que poderão ser criadas como animais de estimação. Brasília: Ibama, 12 nov. 2026. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/notas/2026/consulta-publica-sobre-norma-que-estabelecera-a-lista-de-especie-silvestres-nativos-que-poderao-ser-criados-como-animais-de-estimacao. Acesso em: 16 dez. 2026.",
-   "14. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026."
+   "14. ESPÍRITO SANTO. Secretaria de Estado de Meio Ambiente e Recursos Hídricos; Instituto Estadual de Meio Ambiente e Recursos Hídricos. Portaria Conjunta Seama/Iema nº 015-R, de 5 de novembro de 2024. Lista dos táxons da fauna silvestre que poderão ser criados e comercializados como animais de estimação no Espírito Santo. Diário Oficial do Espírito Santo, 7 nov. 2024. Disponível em: https://iema.es.gov.br/Media/iema/FAUNA/Portaria%20conjunta%2015-R_2024%20-%20lista%20pet.pdf. Acesso em: 16 dez. 2026.",
+   "15. DIVERS, S. J.; COMOLLI, J. R. Clinical procedures for reptiles. In: MSD Veterinary Manual, versão profissional. Rahway: Merck & Co., atualizado em nov. 2026. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/reptiles/clinical-procedures-for-reptiles. Acesso em: 16 dez. 2026.",
+   "16. ANTINOFF, N. Emergencies of reptiles. In: MSD Veterinary Manual, versão para tutores. Rahway: Merck & Co., revisado em nov. 2026. Disponível em: https://www.msdvetmanual.com/all-other-pets/reptiles/emergencies-of-reptiles. Acesso em: 16 dez. 2026.",
+   "17. SMITHSONIAN'S NATIONAL ZOO & CONSERVATION BIOLOGY INSTITUTE. Brazilian rainbow boa. Washington. Disponível em: https://nationalzoo.si.edu/animals/brazilian-rainbow-boa. Acesso em: 16 dez. 2026.",
+   "18. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Brasília: MAPA, atualizado em 10 jul. 2017. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 50, de 24 de setembro de 2013. Lista de doenças de notificação obrigatória ao Serviço Veterinário Oficial. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "20. BRASIL. Notificar suspeita de doenças em animais. Portal gov.br, modificado em 17 nov. 2026. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Jiboia-arco-íris"
  },
