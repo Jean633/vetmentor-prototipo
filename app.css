@@ -371,6 +371,7 @@ body[data-tela="ia"] #tela, body[data-tela="mensagens"] #tela { padding-bottom: 
 .g-resumo { font-size: var(--text-md); line-height: 1.5; color: var(--color-ink); }
 .g-fig { margin: 0; }
 .g-fig img { display: block; width: 100%; max-height: 22rem; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-sm); background: var(--color-cinza); }
+.g-raca .g-fig img { object-position: 50% 15%; } /* só raças de cão e gato (master 17/12 09:40): o corte 4:3 pelo centro tirava orelha e cabeça */
 .g-fig figcaption { margin-top: 6px; color: var(--color-ink-2); font-size: var(--text-xs); line-height: 1.4; }
 .g-fig figcaption small { display: block; margin-top: 2px; font-size: inherit; opacity: 0.85; }
 .g-refs h2 { font-size: var(--text-lg); margin-bottom: var(--space-sm); }

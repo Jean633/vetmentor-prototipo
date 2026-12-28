@@ -24,8 +24,8 @@ export const ESPECIES = [
 // "Conscientização por espécie" da tela inicial dela: 9 grupos que abrem (anfíbios saíram: Lara 16/12 13:29) a lista de animais.
 // As raças de Cães são as dela; as dos outros grupos são exemplo nosso (a captura dela só abriu Cães).
 export const GRUPOS = [
-  { id: 'caes', nome: 'Cães', emoji: '🐕', foto: '1633722715463-d30f4f325e24', itens: ['Cães (geral)', 'Golden Retriever', 'Pastor Alemão', 'Labrador', 'Shih Tzu', 'Vira-lata (SRD)'] },
-  { id: 'gatos', nome: 'Gatos', emoji: '🐈', foto: '1514888286974-6c03e2ca1dba', itens: ['Gatos (geral)', 'Siamês', 'Persa', 'Maine Coon', 'Sem raça definida (SRD)'] },
+  { id: 'caes', nome: 'Cães', emoji: '🐕', foto: '1633722715463-d30f4f325e24', itens: ['Cães (geral)', 'Vira-lata (SRD)', 'Caramelo', 'Shih Tzu', 'Lhasa Apso', 'Maltês', 'Yorkshire', 'Poodle (toy e miniatura)', 'Lulu da Pomerânia (Spitz Alemão Anão)', 'Pinscher miniatura', 'Dachshund (salsicha)', 'Buldogue Francês', 'Pug', 'Golden Retriever', 'Labrador', 'Pastor Alemão', 'Rottweiler', 'Border Collie', 'Pit Bull'] }, // raças: tarefa 17/12 07:22 (as 5 dela + as do rascunho de raças)
+  { id: 'gatos', nome: 'Gatos', emoji: '🐈', foto: '1514888286974-6c03e2ca1dba', itens: ['Gatos (geral)', 'Sem raça definida (SRD)', 'Siamês', 'Persa e Exótico', 'Maine Coon', 'Angorá Turco', 'Ragdoll', 'Sphynx', 'British Shorthair', 'Bengal', 'Scottish Fold'] },
   { id: 'roedores', nome: 'Roedores', emoji: '🐹', foto: '1425082661705-1834bfd09dca', itens: ['Hamster', 'Porquinho-da-índia', 'Chinchila', 'Gerbil', 'Coelho'] }, // Coelho: a Lara pôs no nicho de roedores (14/12)
   { id: 'aves', nome: 'Aves', emoji: '🦜', foto: '1552728089-57bdde30beb3', itens: ['Periquito', 'Calopsita', 'Ring neck', 'Papagaio', 'Cacatua', 'Canário', 'Galinha'] }, // aves da Lara (15/12) + canário-do-reino, doméstico pelo IBAMA, + galinha (Lara 15/12 16:13)
   { id: 'peixes', nome: 'Peixes', emoji: '🐠', foto: '1522069169874-c58ec4b76be5', itens: ['Betta', 'Kinguio', 'Carpa koi', 'Guppy (lebiste)', 'Platy', 'Tetra-neon', 'Acará-bandeira', 'Coridoras'] }, // Lara 16/12: espécies permitidas como pet

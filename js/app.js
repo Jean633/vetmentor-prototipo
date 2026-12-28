@@ -205,7 +205,7 @@ function telaGuia(id) {
   if (!g) return cabeca('Guia de saúde', '', { voltar: '#inicio' }) + '<p class="vazio">Guia não encontrado.</p>';
   return cabeca('Guia de saúde', esc(g.titulo), { voltar: telaDeCima(`#guia/${id}`, D.GRUPOS, GUIAS) }) // volta à tela do grupo
     + `<aside class="g-aviso" role="note">${ic('triangle-alert')}<div><p class="g-aviso-tit">Nota de aviso</p><p>${esc(g.aviso)}</p></div></aside>
-    <section class="cartao g-inicio">${blocosGuia(g.inicio)}</section>
+    <section class="cartao g-inicio${/^(cao|gato)-/.test(id) ? ' g-raca' : ''}">${blocosGuia(g.inicio)}</section>
     ${g.secoes.map(s => `<details class="cartao g-secao"><summary><span class="g-titulo">${esc(s.titulo)}</span>${ic('chevron-down', 'seta')}</summary><div class="g-corpo">${blocosGuia(s.blocos)}</div></details>`).join('')}
     ${g.referencias.length ? `<section class="cartao g-refs"><h2>Referências</h2><ul>${g.referencias.map(r => { const m = r.match(/^\[?(\d+)\]?\.?\s+(.*)$/); // "1. ..." ou "[1] ...": o número bate com o "Fontes: [n]" do texto
       return m ? `<li><b>[${m[1]}]</b> ${linkar(m[2])}</li>` : `<li>${linkar(r)}</li>`; }).join('')}</ul></section>` : ''}

@@ -143,6 +143,100 @@ export const GUIAS = {
   ],
   "secoes": [
    {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Conte com o animal calmo, antes de pegar nele. Segurar acelera o coração e a respiração."
+     },
+     {
+      "t": "li",
+      "x": "Coração em repouso: de 300 a 600 batimentos por minuto. Outra tabela do mesmo manual, para o hamster dourado, dá de 280 a 410."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura média do corpo no hamster dourado: 37 °C."
+     },
+     {
+      "t": "li",
+      "x": "Peso adulto: macho de 85 a 140 g, fêmea de 95 a 120 g. A tabela não separa as espécies, e os anões são menores."
+     },
+     {
+      "t": "li",
+      "x": "Tempo de vida: de 1 a 2 anos. Outra tabela, do hamster dourado, dá de 2 a 3 anos."
+     },
+     {
+      "t": "li",
+      "x": "Gestação: 16 dias, com média de 6 a 10 filhotes."
+     },
+     {
+      "t": "li",
+      "x": "Água por dia: cerca de 30 mililitros no hamster dourado, com comida seca."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [15, 16, 17]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de silvestres e exóticos na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Parou de comer, ou não faz fezes."
+     },
+     {
+      "t": "li",
+      "x": "Falta de ar."
+     },
+     {
+      "t": "li",
+      "x": "Convulsão."
+     },
+     {
+      "t": "li",
+      "x": "Diarreia com sangue ou que não para."
+     },
+     {
+      "t": "li",
+      "x": "Olho saltado ou machucado."
+     },
+     {
+      "t": "li",
+      "x": "Osso quebrado, queda ou mordida de cão ou gato."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva ou língua azulada ou branca, ou fraqueza extrema."
+     },
+     {
+      "t": "rot",
+      "x": "Próprio da espécie:"
+     },
+     {
+      "t": "li",
+      "x": "Olho para fora do lugar é emergência, e a rapidez decide se o olho é salvo."
+     },
+     {
+      "t": "rot",
+      "x": "Marque consulta para as próximas 24 horas:"
+     },
+     {
+      "t": "li",
+      "x": "Coceira moderada, caroço que não dói, espirros seguidos ou mudança de comportamento, com o animal comendo e fazendo fezes normalmente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [18, 19]"
+     }
+    ]
+   },
+   {
     "titulo": "Enfermidades Comuns",
     "blocos": [
      {
@@ -1411,6 +1505,90 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antibiótico por conta própria: alguns que servem para cão e gato destroem as bactérias boas do intestino e podem matar hamster, porquinho-da-índia e coelho."
+     },
+     {
+      "t": "li",
+      "x": "Cama de cedro e de pinho sem tratamento: o óleo da madeira irrita o pulmão. No hamster, evite cedro e qualquer pinho. Papel é a escolha mais segura."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19, 20]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Roda de arame: prende a pata e quebra o osso. Use roda de piso liso e fechado."
+     },
+     {
+      "t": "li",
+      "x": "Algodão no ninho: enrosca nos dedos. Use lenço de papel sem perfume ou papel-toalha sem tinta."
+     },
+     {
+      "t": "li",
+      "x": "Dois adultos na mesma gaiola: podem brigar mesmo que tenham crescido juntos."
+     },
+     {
+      "t": "li",
+      "x": "Deixar na bola de exercício sem ninguém olhando, ou por muito tempo."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [20]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige para as espécies de companhia que não são cão nem gato. A página cita coelhos pelo nome e não cita roedores: confirme no órgão de defesa agropecuária do seu estado."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [21]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados com as pessoas da casa",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pequenos mamíferos podem transmitir salmonela, micose, sarna, leptospirose, febre da mordida do rato e coriomeningite (LCMV), mesmo parecendo saudáveis."
+     },
+     {
+      "t": "li",
+      "x": "Gestante não deve mexer em roedor, sempre que possível, por causa da LCMV. Crianças menores de 5 anos, idosos e pessoas com defesa baixa correm mais risco."
+     },
+     {
+      "t": "li",
+      "x": "Lave as mãos com água e sabão depois de tocar no animal, na gaiola ou na comida dele."
+     },
+     {
+      "t": "li",
+      "x": "Lave a gaiola fora de casa ou no tanque, nunca na pia da cozinha."
+     },
+     {
+      "t": "li",
+      "x": "Mordida que furou a pele: lave na hora com água morna e sabão. Procure o médico, principalmente se a ferida for séria, se infeccionar ou se o animal parecer doente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [22]"
+     }
+    ]
+   },
+   {
     "titulo": "Espécies com Predisposições",
     "blocos": [
      {
@@ -1540,7 +1718,15 @@ export const GUIAS = {
    "11. RSPCA (Royal Society for the Prevention of Cruelty to Animals). Keeping hamsters together. Disponível em: https://education.rspca.org.uk/en/web/rspca/adviceandwelfare/pets/rodents/hamsters/company. Acesso em: 14 dez. 2026.",
    "12. RSPCA (Royal Society for the Prevention of Cruelty to Animals). Hamster environment (material de ninho seguro e materiais a evitar). Disponível em: https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters/environment. Acesso em: 14 dez. 2026.",
    "13. WOODGREEN PETS CHARITY. Hamster hibernation and torpor. Disponível em: https://woodgreen.org.uk/pet-advice/hamster/do-hamsters-hibernate-and-what-is-torpor/. Acesso em: 14 dez. 2026.",
-   "14. CHILDREE, A. (LVT); revisão de WITHERELL, M. (DVM). Do Hamsters Hibernate? PetMD, atualizado em 5 abr. 2024. Disponível em: https://www.petmd.com/exotic/do-hamsters-hibernate. Acesso em: 14 dez. 2026."
+   "14. CHILDREE, A. (LVT); revisão de WITHERELL, M. (DVM). Do Hamsters Hibernate? PetMD, atualizado em 5 abr. 2024. Disponível em: https://www.petmd.com/exotic/do-hamsters-hibernate. Acesso em: 14 dez. 2026.",
+   "15. MSD VETERINARY MANUAL. Resting heart rates (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/resting-heart-rates. Acesso em: 16 dez. 2026.",
+   "16. MSD VETERINARY MANUAL. Select physiological data for laboratory animals (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/select-physiological-data-for-laboratory-animals. Acesso em: 16 dez. 2026.",
+   "17. MSD VETERINARY MANUAL. Biological data of pet rodents (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/biological-data-of-pet-rodents. Acesso em: 16 dez. 2026.",
+   "18. MSD VETERINARY MANUAL. When to see a veterinarian (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/when-to-see-a-veterinarian. Acesso em: 16 dez. 2026.",
+   "19. MSD VETERINARY MANUAL. Disorders and diseases of hamsters. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/hamsters/disorders-and-diseases-of-hamsters. Acesso em: 16 dez. 2026.",
+   "20. MSD VETERINARY MANUAL. Providing a home for a hamster. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster. Acesso em: 16 dez. 2026.",
+   "21. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "22. CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC). Small mammals. Disponível em: https://www.cdc.gov/healthy-pets/about/small-mammals.html. Acesso em: 16 dez. 2026."
   ],
   "nome": "Hamster"
  },
@@ -1583,6 +1769,104 @@ export const GUIAS = {
    }
   ],
   "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Conte com o animal calmo, antes de pegar nele. Segurar acelera o coração e a respiração."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo: de 38 °C a 39,5 °C."
+     },
+     {
+      "t": "li",
+      "x": "Coração: de 200 a 350 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração: de 40 a 100 por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Peso médio: fêmea de 700 a 900 g, macho de 900 a 1.200 g."
+     },
+     {
+      "t": "li",
+      "x": "Tempo de vida: de 5 a 8 anos."
+     },
+     {
+      "t": "li",
+      "x": "Gestação: de 59 a 72 dias, com média de 68. Ninhada média de 2 a 4 filhotes."
+     },
+     {
+      "t": "li",
+      "x": "Água por dia: cerca de 100 mililitros por quilo de peso."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [22, 23]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de silvestres e exóticos na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Parou de comer, ou não faz fezes."
+     },
+     {
+      "t": "li",
+      "x": "Falta de ar."
+     },
+     {
+      "t": "li",
+      "x": "Convulsão."
+     },
+     {
+      "t": "li",
+      "x": "Diarreia com sangue ou que não para."
+     },
+     {
+      "t": "li",
+      "x": "Olho saltado ou machucado."
+     },
+     {
+      "t": "li",
+      "x": "Osso quebrado, queda ou mordida de cão ou gato."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva ou língua azulada ou branca, ou fraqueza extrema."
+     },
+     {
+      "t": "rot",
+      "x": "Próprio da espécie:"
+     },
+     {
+      "t": "li",
+      "x": "Fêmea prenha com dificuldade no parto. A cartilagem da bacia endurece com a idade, e a cesárea tem pouca sobrevivência da mãe."
+     },
+     {
+      "t": "rot",
+      "x": "Marque consulta para as próximas 24 horas:"
+     },
+     {
+      "t": "li",
+      "x": "Coceira moderada, caroço que não dói, espirros seguidos ou mudança de comportamento, com o animal comendo e fazendo fezes normalmente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [24, 25]"
+     }
+    ]
+   },
    {
     "titulo": "Enfermidades Comuns",
     "blocos": [
@@ -2999,6 +3283,94 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antibiótico por conta própria: alguns que servem para cão e gato destroem as bactérias boas do intestino e podem matar hamster, porquinho-da-índia e coelho."
+     },
+     {
+      "t": "li",
+      "x": "Cama de cedro e de pinho sem tratamento: o óleo da madeira irrita o pulmão. No hamster, evite cedro e qualquer pinho. Papel é a escolha mais segura."
+     },
+     {
+      "t": "li",
+      "x": "Abacate: a espécie está na lista das sensíveis."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [25, 26, 27]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Juntar com coelho. O coelho costuma carregar uma bactéria (Bordetella) que causa pneumonia grave no porquinho."
+     },
+     {
+      "t": "li",
+      "x": "Pôr roda de exercício: pode machucar. Melhor túnel, rampa e tempo solto com alguém olhando."
+     },
+     {
+      "t": "li",
+      "x": "Piso de grade: fere as patas."
+     },
+     {
+      "t": "li",
+      "x": "Pouco feno e muita ração: causam gases, diarreia e falta de apetite."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [27, 28]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige para as espécies de companhia que não são cão nem gato. A página cita coelhos pelo nome e não cita roedores: confirme no órgão de defesa agropecuária do seu estado."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [29]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados com as pessoas da casa",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pequenos mamíferos podem transmitir salmonela, micose, sarna, leptospirose, febre da mordida do rato e coriomeningite (LCMV), mesmo parecendo saudáveis."
+     },
+     {
+      "t": "li",
+      "x": "Gestante não deve mexer em roedor, sempre que possível, por causa da LCMV. Crianças menores de 5 anos, idosos e pessoas com defesa baixa correm mais risco."
+     },
+     {
+      "t": "li",
+      "x": "Lave as mãos com água e sabão depois de tocar no animal, na gaiola ou na comida dele."
+     },
+     {
+      "t": "li",
+      "x": "Lave a gaiola fora de casa ou no tanque, nunca na pia da cozinha."
+     },
+     {
+      "t": "li",
+      "x": "Mordida que furou a pele: lave na hora com água morna e sabão. Procure o médico, principalmente se a ferida for séria, se infeccionar ou se o animal parecer doente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [30]"
+     }
+    ]
+   },
+   {
     "titulo": "Variedades com Predisposições",
     "blocos": [
      {
@@ -3102,7 +3474,16 @@ export const GUIAS = {
    "[18] RITZMAN, T. K. Corneal Ulceration in the Guinea Pig. Clinician's Brief, set. 2015. Disponível em: https://www.cliniciansbrief.com/article/corneal-ulceration-guinea-pig",
    "[19] RSPCA AUSTRALIA. Will my guinea pigs be affected by heat? RSPCA Knowledgebase. Disponível em: https://kb.rspca.org.au/knowledge-base/will-my-guinea-pigs-be-affected-by-heat/",
    "[20] GALLEGO, M. Case Report of a Satin Guinea Pig with Fibrous Osteodystrophy That Resembles Human Pseudohypoparathyroidism. Case Reports in Veterinary Medicine, v. 2017, 1321656, 2017. DOI: 10.1155/2017/1321656. Disponível em: https://pubmed.ncbi.nlm.nih.gov/29955426/ e https://pmc.ncbi.nlm.nih.gov/articles/PMC6005281",
-   "[21] RSPCA (Reino Unido). Keeping Guinea Pigs Together. Disponível em: https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/company"
+   "[21] RSPCA (Reino Unido). Keeping Guinea Pigs Together. Disponível em: https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/company",
+   "[22] MSD VETERINARY MANUAL. Physiological data for guinea pigs (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs. Acesso em: 16 dez. 2026.",
+   "[23] MSD VETERINARY MANUAL. Biological data of pet rodents (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/biological-data-of-pet-rodents. Acesso em: 16 dez. 2026.",
+   "[24] MSD VETERINARY MANUAL. When to see a veterinarian (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/when-to-see-a-veterinarian. Acesso em: 16 dez. 2026.",
+   "[25] MSD VETERINARY MANUAL. Common health problems of guinea pigs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/guinea-pigs/common-health-problems-of-guinea-pigs. Acesso em: 16 dez. 2026.",
+   "[26] MSD VETERINARY MANUAL. Food hazards. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/special-pet-topics/poisoning/food-hazards. Acesso em: 16 dez. 2026.",
+   "[27] MSD VETERINARY MANUAL. Providing a home for a guinea pig. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/guinea-pigs/providing-a-home-for-a-guinea-pig. Acesso em: 16 dez. 2026.",
+   "[28] MSD VETERINARY MANUAL. Bacterial and mycotic diseases of rabbits. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/rabbits/bacterial-and-mycotic-diseases-of-rabbits. Acesso em: 16 dez. 2026.",
+   "[29] BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "[30] CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC). Small mammals. Disponível em: https://www.cdc.gov/healthy-pets/about/small-mammals.html. Acesso em: 16 dez. 2026."
   ],
   "nome": "Porquinho-da-índia"
  },
@@ -3145,6 +3526,96 @@ export const GUIAS = {
    }
   ],
   "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Conte com o animal calmo, antes de pegar nele. Segurar acelera o coração e a respiração."
+     },
+     {
+      "t": "li",
+      "x": "Peso adulto: macho de 400 a 500 g, fêmea de 400 a 600 g."
+     },
+     {
+      "t": "li",
+      "x": "Tempo de vida: de 4 a 15 anos."
+     },
+     {
+      "t": "li",
+      "x": "Gestação: 111 dias, com média de 2 filhotes."
+     },
+     {
+      "t": "li",
+      "x": "Coração, respiração e temperatura do corpo: não encontramos em fonte técnica aberta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [9, 10]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de silvestres e exóticos na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Parou de comer, ou não faz fezes."
+     },
+     {
+      "t": "li",
+      "x": "Falta de ar."
+     },
+     {
+      "t": "li",
+      "x": "Convulsão."
+     },
+     {
+      "t": "li",
+      "x": "Diarreia com sangue ou que não para."
+     },
+     {
+      "t": "li",
+      "x": "Olho saltado ou machucado."
+     },
+     {
+      "t": "li",
+      "x": "Osso quebrado, queda ou mordida de cão ou gato."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva ou língua azulada ou branca, ou fraqueza extrema."
+     },
+     {
+      "t": "rot",
+      "x": "Próprio da espécie:"
+     },
+     {
+      "t": "li",
+      "x": "Macho com anel de pelo no pênis. Dói e pode impedir a urina de sair."
+     },
+     {
+      "t": "li",
+      "x": "Prostrada em dia quente, porque pode ser golpe de calor."
+     },
+     {
+      "t": "rot",
+      "x": "Marque consulta para as próximas 24 horas:"
+     },
+     {
+      "t": "li",
+      "x": "Coceira moderada, caroço que não dói, espirros seguidos ou mudança de comportamento, com o animal comendo e fazendo fezes normalmente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [10, 11]"
+     }
+    ]
+   },
    {
     "titulo": "Enfermidades Comuns",
     "blocos": [
@@ -4153,6 +4624,94 @@ export const GUIAS = {
       ]
      }
     ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antibiótico por conta própria: alguns que servem para cão e gato destroem as bactérias boas do intestino e podem matar hamster, porquinho-da-índia e coelho."
+     },
+     {
+      "t": "li",
+      "x": "Cama de cedro e de pinho sem tratamento: o óleo da madeira irrita o pulmão. No hamster, evite cedro e qualquer pinho. Papel é a escolha mais segura."
+     },
+     {
+      "t": "li",
+      "x": "Madeira que não pode ir na gaiola: cedro, cerejeira, ameixeira, laranjeira, limoeiro, espirradeira, pinho fresco e madeira tratada."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [12]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Bola de plástico de exercício: é pequena para ela e causa acidente."
+     },
+     {
+      "t": "li",
+      "x": "Grade de piso larga: prende a pata e quebra a tíbia."
+     },
+     {
+      "t": "li",
+      "x": "Banho de pó demais: irrita os olhos. O pó fica cerca de 10 minutos por dia e depois sai da gaiola."
+     },
+     {
+      "t": "li",
+      "x": "Não olhar o pênis do macho: confira se há anel de pelo pelo menos 4 vezes por ano."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [10, 12]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige para as espécies de companhia que não são cão nem gato. A página cita coelhos pelo nome e não cita roedores: confirme no órgão de defesa agropecuária do seu estado."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [13]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados com as pessoas da casa",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pequenos mamíferos podem transmitir salmonela, micose, sarna, leptospirose, febre da mordida do rato e coriomeningite (LCMV), mesmo parecendo saudáveis."
+     },
+     {
+      "t": "li",
+      "x": "Gestante não deve mexer em roedor, sempre que possível, por causa da LCMV. Crianças menores de 5 anos, idosos e pessoas com defesa baixa correm mais risco."
+     },
+     {
+      "t": "li",
+      "x": "Lave as mãos com água e sabão depois de tocar no animal, na gaiola ou na comida dele."
+     },
+     {
+      "t": "li",
+      "x": "Lave a gaiola fora de casa ou no tanque, nunca na pia da cozinha."
+     },
+     {
+      "t": "li",
+      "x": "Mordida que furou a pele: lave na hora com água morna e sabão. Procure o médico, principalmente se a ferida for séria, se infeccionar ou se o animal parecer doente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [14]"
+     }
+    ]
    }
   ],
   "referencias": [
@@ -4163,7 +4722,13 @@ export const GUIAS = {
    "[5] LUCENA, R. B. et al. Conjuntivite bacteriana secundária à doença dentária em chinchilas (Chinchilla lanigera). Ciência Rural, v. 42, n. 11, 2012. Universidade Federal de Santa Maria (UFSM). DOI: 10.1590/S0103-84782012001100020. Disponível em: https://www.scielo.br/j/cr/a/MgPcJpHzWTFZQcHnDKDZpcR/abstract/?lang=en. Acesso em: 14/12/2026.",
    "[6] GHERMAN, C. M. et al. Occurrence of Giardia duodenalis assemblages in farmed long-tailed chinchillas Chinchilla lanigera (Rodentia) from Romania. Parasites & Vectors, v. 11, art. 86, 2018. Faculdade de Medicina Veterinária, Universidade de Ciências Agrárias e Medicina Veterinária de Cluj-Napoca. DOI: 10.1186/s13071-018-2652-8. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC5804011/. Acesso em: 14/12/2026.",
    "[7] CROSSLEY, D. A. Dental disease in chinchillas in the UK. Journal of Small Animal Practice, 2001. DOI: 10.1111/j.1748-5827.2001.tb01977.x. Resumo disponível em: https://agris.fao.org/search/en/records/65e0050a0f3e94b9e5de76d8. Acesso em: 14/12/2026.",
-   "[8] PONZIO, M. F. et al. A survey assessment of the incidence of fur-chewing in commercial chinchilla (Chinchilla lanigera) farms. Animal Welfare, v. 16, n. 4, p. 471-479, 2007. Instituto de Fisiología, Facultad de Ciencias Médicas, Universidad Nacional de Córdoba. DOI: 10.1017/S0962728600027408. Disponível em: https://cambridge.org/core/journals/animal-welfare/article/survey-assessment-of-the-incidence-of-furchewing-in-commercial-chinchilla-chinchilla-lanigera-farms/1BE2FF7E88873B23DB48A0024EC90DAF. Acesso em: 14/12/2026."
+   "[8] PONZIO, M. F. et al. A survey assessment of the incidence of fur-chewing in commercial chinchilla (Chinchilla lanigera) farms. Animal Welfare, v. 16, n. 4, p. 471-479, 2007. Instituto de Fisiología, Facultad de Ciencias Médicas, Universidad Nacional de Córdoba. DOI: 10.1017/S0962728600027408. Disponível em: https://cambridge.org/core/journals/animal-welfare/article/survey-assessment-of-the-incidence-of-furchewing-in-commercial-chinchilla-chinchilla-lanigera-farms/1BE2FF7E88873B23DB48A0024EC90DAF. Acesso em: 14/12/2026.",
+   "[9] MSD VETERINARY MANUAL. Biological data of pet rodents (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/biological-data-of-pet-rodents. Acesso em: 16 dez. 2026.",
+   "[10] MSD VETERINARY MANUAL. Chinchillas. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/rodents/chinchillas. Acesso em: 16 dez. 2026.",
+   "[11] MSD VETERINARY MANUAL. When to see a veterinarian (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/when-to-see-a-veterinarian. Acesso em: 16 dez. 2026.",
+   "[12] MSD VETERINARY MANUAL. Providing a home for a chinchilla. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/chinchillas/providing-a-home-for-a-chinchilla. Acesso em: 16 dez. 2026.",
+   "[13] BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "[14] CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC). Small mammals. Disponível em: https://www.cdc.gov/healthy-pets/about/small-mammals.html. Acesso em: 16 dez. 2026."
   ],
   "nome": "Chinchila"
  },
@@ -4198,6 +4763,100 @@ export const GUIAS = {
    }
   ],
   "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Conte com o animal calmo, antes de pegar nele. Segurar acelera o coração e a respiração."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura do corpo: de 37 °C a 39 °C."
+     },
+     {
+      "t": "li",
+      "x": "Coração: de 250 a 600 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Peso adulto: macho de 80 a 130 g, fêmea de 70 a 100 g."
+     },
+     {
+      "t": "li",
+      "x": "Tempo de vida: de 2,5 a 4 anos."
+     },
+     {
+      "t": "li",
+      "x": "Gestação: de 24 a 26 dias."
+     },
+     {
+      "t": "li",
+      "x": "Água por dia: cerca de 4 mililitros. Ele bebe pouco mesmo, mas a água tem de estar sempre disponível."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 14, 15, 16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de silvestres e exóticos na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Parou de comer, ou não faz fezes."
+     },
+     {
+      "t": "li",
+      "x": "Falta de ar."
+     },
+     {
+      "t": "li",
+      "x": "Convulsão."
+     },
+     {
+      "t": "li",
+      "x": "Diarreia com sangue ou que não para."
+     },
+     {
+      "t": "li",
+      "x": "Olho saltado ou machucado."
+     },
+     {
+      "t": "li",
+      "x": "Osso quebrado, queda ou mordida de cão ou gato."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva ou língua azulada ou branca, ou fraqueza extrema."
+     },
+     {
+      "t": "rot",
+      "x": "Próprio da espécie:"
+     },
+     {
+      "t": "li",
+      "x": "Pele da cauda solta. A parte exposta morre, e a cirurgia deve ser feita o quanto antes para evitar infecção."
+     },
+     {
+      "t": "rot",
+      "x": "Marque consulta para as próximas 24 horas:"
+     },
+     {
+      "t": "li",
+      "x": "Coceira moderada, caroço que não dói, espirros seguidos ou mudança de comportamento, com o animal comendo e fazendo fezes normalmente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 17]"
+     }
+    ]
+   },
    {
     "titulo": "Enfermidades Comuns",
     "blocos": [
@@ -5369,6 +6028,102 @@ export const GUIAS = {
       ]
      }
     ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antibiótico por conta própria: alguns que servem para cão e gato destroem as bactérias boas do intestino e podem matar hamster, porquinho-da-índia e coelho."
+     },
+     {
+      "t": "li",
+      "x": "Cama de cedro e de pinho sem tratamento: o óleo da madeira irrita o pulmão. No hamster, evite cedro e qualquer pinho. Papel é a escolha mais segura."
+     },
+     {
+      "t": "li",
+      "x": "Chumbo: cano, tinta velha e gaiola pintada. Ele rói tudo e a urina concentrada piora o quadro. Sinais: perda de peso, falta de coordenação, diarreia."
+     },
+     {
+      "t": "li",
+      "x": "Estreptomicina e di-hidroestreptomicina: podem matar ou causar convulsão."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 16, 18]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pegar pela cauda: a pele sai."
+     },
+     {
+      "t": "li",
+      "x": "Umidade acima de 50 %: causa ferida no focinho e pelo feio."
+     },
+     {
+      "t": "li",
+      "x": "Roda de ripas: prende pata e cauda."
+     },
+     {
+      "t": "li",
+      "x": "Viver sozinho: pode causar estresse. Uma dupla do mesmo sexo e da mesma ninhada é o indicado."
+     },
+     {
+      "t": "li",
+      "x": "Mistura de sementes: ele escolhe a semente e deixa a ração."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [16]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige para as espécies de companhia que não são cão nem gato. A página cita coelhos pelo nome e não cita roedores: confirme no órgão de defesa agropecuária do seu estado."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [19]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados com as pessoas da casa",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pequenos mamíferos podem transmitir salmonela, micose, sarna, leptospirose, febre da mordida do rato e coriomeningite (LCMV), mesmo parecendo saudáveis."
+     },
+     {
+      "t": "li",
+      "x": "Gestante não deve mexer em roedor, sempre que possível, por causa da LCMV. Crianças menores de 5 anos, idosos e pessoas com defesa baixa correm mais risco."
+     },
+     {
+      "t": "li",
+      "x": "Lave as mãos com água e sabão depois de tocar no animal, na gaiola ou na comida dele."
+     },
+     {
+      "t": "li",
+      "x": "Lave a gaiola fora de casa ou no tanque, nunca na pia da cozinha."
+     },
+     {
+      "t": "li",
+      "x": "Mordida que furou a pele: lave na hora com água morna e sabão. Procure o médico, principalmente se a ferida for séria, se infeccionar ou se o animal parecer doente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [20]"
+     }
+    ]
    }
   ],
   "referencias": [
@@ -5384,7 +6139,14 @@ export const GUIAS = {
    "10. UNIVERSITY OF MISSOURI, College of Veterinary Medicine. Diseases of Research Animals (DORA), Gerbils: Cystic Ovarian Disease. Disponível em: https://cvm.missouri.edu/diseases-of-research-animals-dora/gerbils/cystic-ovarian-disease/. Acesso em: 14 dez. 2026.",
    "11. BATCHELDER, M.; KELLER, L. S.; SAUER, M. B.; WEST, W. L. (Iowa State University e Bristol-Myers Squibb). Gerbils. In: SUCKOW, M. A.; STEVENS, K. A.; WILSON, R. P. (ed.). The Laboratory Rabbit, Guinea Pig, Hamster, and Other Rodents. Elsevier, 2012, cap. 52. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7158315/. Acesso em: 14 dez. 2026.",
    "12. CLARO, A. J. T.; SILVA, G. B. C.; MAIA, S. R.; MORAES, R. S.; AZEVEDO, M. G. P.; GERALDES, S. S.; MELCHERT, A.; GUIMARÃES-OKAMOTO, P. T. C. (Universidade Estadual Paulista, UNESP). Ovarian papillary carcinoma in a Mongolian gerbil (Meriones unguiculatus). Brazilian Journal of Veterinary Pathology, v. 16, n. 2, p. 122-125, 2023. Disponível em: https://repositorio.unesp.br/entities/publication/191b742c-801a-4236-a3c4-a415e2c0ec7b. Acesso em: 14 dez. 2026.",
-   "13. FREISLEBEN, P.; FERREIRA, C. E.; GONÇALVES, G. F. (Universidade Federal da Fronteira Sul, UFFS); FREITAS, G. C. (Universidade Federal de Santa Maria, UFSM). Abordagem anestésica e cirúrgica para excisão de nódulo cutâneo em gerbil: relato de caso. Anais do III Simpósio da Pós-Graduação do Sul do Brasil (SIMPÓS-SUL), UFFS, v. 3, n. 3, 2023, publicado em fev. 2024. Disponível em: https://portaleventos.uffs.edu.br/index.php/simpos-sul/article/view/18694. Acesso em: 14 dez. 2026."
+   "13. FREISLEBEN, P.; FERREIRA, C. E.; GONÇALVES, G. F. (Universidade Federal da Fronteira Sul, UFFS); FREITAS, G. C. (Universidade Federal de Santa Maria, UFSM). Abordagem anestésica e cirúrgica para excisão de nódulo cutâneo em gerbil: relato de caso. Anais do III Simpósio da Pós-Graduação do Sul do Brasil (SIMPÓS-SUL), UFFS, v. 3, n. 3, 2023, publicado em fev. 2024. Disponível em: https://portaleventos.uffs.edu.br/index.php/simpos-sul/article/view/18694. Acesso em: 14 dez. 2026.",
+   "14. MSD VETERINARY MANUAL. Select physiological data for laboratory animals (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/select-physiological-data-for-laboratory-animals. Acesso em: 16 dez. 2026.",
+   "15. MSD VETERINARY MANUAL. Biological data of pet rodents (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/biological-data-of-pet-rodents. Acesso em: 16 dez. 2026.",
+   "16. MSD VETERINARY MANUAL. Providing a home for a gerbil. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/gerbils/providing-a-home-for-a-gerbil. Acesso em: 16 dez. 2026.",
+   "17. MSD VETERINARY MANUAL. When to see a veterinarian (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/when-to-see-a-veterinarian. Acesso em: 16 dez. 2026.",
+   "18. MSD VETERINARY MANUAL. Disorders and diseases of gerbils. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/gerbils/disorders-and-diseases-of-gerbils. Acesso em: 16 dez. 2026.",
+   "19. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "20. CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC). Small mammals. Disponível em: https://www.cdc.gov/healthy-pets/about/small-mammals.html. Acesso em: 16 dez. 2026."
   ],
   "nome": "Gerbil"
  },
@@ -5423,6 +6185,104 @@ export const GUIAS = {
    }
   ],
   "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Conte com o animal calmo, antes de pegar nele. Segurar acelera o coração e a respiração."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura retal: de 38,6 °C a 40,1 °C."
+     },
+     {
+      "t": "li",
+      "x": "Coração em repouso: de 180 a 350 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Tempo de vida: com boa dieta e bom ambiente, de 10 a 12 anos ou mais."
+     },
+     {
+      "t": "li",
+      "x": "Gestação: de 30 a 32 dias."
+     },
+     {
+      "t": "li",
+      "x": "Maturidade: raças pequenas, de 3,5 a 4 meses; médias, de 4 a 4,5; gigantes, de 6 a 9."
+     },
+     {
+      "t": "li",
+      "x": "Água por dia: de 300 a 700 mililitros, com comida seca."
+     },
+     {
+      "t": "li",
+      "x": "Respiração: não encontramos em fonte técnica aberta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário de silvestres e exóticos na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Parou de comer, ou não faz fezes."
+     },
+     {
+      "t": "li",
+      "x": "Falta de ar."
+     },
+     {
+      "t": "li",
+      "x": "Convulsão."
+     },
+     {
+      "t": "li",
+      "x": "Diarreia com sangue ou que não para."
+     },
+     {
+      "t": "li",
+      "x": "Olho saltado ou machucado."
+     },
+     {
+      "t": "li",
+      "x": "Osso quebrado, queda ou mordida de cão ou gato."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva ou língua azulada ou branca, ou fraqueza extrema."
+     },
+     {
+      "t": "rot",
+      "x": "Próprio da espécie:"
+     },
+     {
+      "t": "li",
+      "x": "Mais de 12 horas sem fezes, temperatura abaixo de 38 °C ou acima de 40,6 °C, urina vermelho-escura, ou encolhido e rangendo os dentes."
+     },
+     {
+      "t": "rot",
+      "x": "Marque consulta para as próximas 24 horas:"
+     },
+     {
+      "t": "li",
+      "x": "Coceira moderada, caroço que não dói, espirros seguidos ou mudança de comportamento, com o animal comendo e fazendo fezes normalmente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 6]"
+     }
+    ]
+   },
    {
     "titulo": "Enfermidades Comuns",
     "blocos": [
@@ -8951,6 +9811,131 @@ export const GUIAS = {
     ]
    },
    {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antibiótico por conta própria: alguns que servem para cão e gato destroem as bactérias boas do intestino e podem matar hamster, porquinho-da-índia e coelho."
+     },
+     {
+      "t": "li",
+      "x": "Cama de cedro e de pinho sem tratamento: o óleo da madeira irrita o pulmão. No hamster, evite cedro e qualquer pinho. Papel é a escolha mais segura."
+     },
+     {
+      "t": "li",
+      "x": "Antibióticos dados pela boca: clindamicina, lincomicina, eritromicina, ampicilina, amoxicilina com clavulanato e cefalosporinas não devem ser usados no coelho por essa via."
+     },
+     {
+      "t": "li",
+      "x": "Abacate: todas as partes podem intoxicar, e a folha é a pior. Pode ferir o músculo do coração."
+     },
+     {
+      "t": "li",
+      "x": "Kalanchoe (flor-da-fortuna): respiração rápida, falta de coordenação, espasmo e paralisia."
+     },
+     {
+      "t": "li",
+      "x": "Fedegoso (Cassia occidentalis): diarreia, urina cor de café e degeneração dos músculos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 7, 8, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Levantar pelas orelhas ou sem apoiar as patas de trás. O coice solto pode quebrar a própria coluna."
+     },
+     {
+      "t": "li",
+      "x": "Deixar em lugar quente e abafado. Muito tempo acima de 27 °C já faz mal, e abaixo de 10 °C também."
+     },
+     {
+      "t": "li",
+      "x": "Usar serragem, areia de gato ou granulado que empelota na caixa: se ele comer, pode entupir o intestino."
+     },
+     {
+      "t": "li",
+      "x": "Deixar em jejum longo antes de cirurgia, como se faz com cão e gato. O coelho não vomita e precisa continuar comendo. Siga a orientação do veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "GTA (Guia de Trânsito Animal): o Ministério da Agricultura exige para coelho e para as demais espécies de companhia que não são cão nem gato."
+     },
+     {
+      "t": "li",
+      "x": "Doença hemorrágica do coelho: está na lista das doenças erradicadas ou nunca registradas no País. Avise imediatamente, já na suspeita."
+     },
+     {
+      "t": "li",
+      "x": "Mixomatose: aviso imediato quando o caso é confirmado."
+     },
+     {
+      "t": "li",
+      "x": "Quem avisa: qualquer cidadão, pela internet (SISBRAVET), na unidade veterinária local ou por telefone. É grátis e não precisa de diagnóstico."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [10, 11, 12]"
+     }
+    ]
+   },
+   {
+    "titulo": "Vacinas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Em outros países há vacina contra mixomatose e doença hemorrágica. Pergunte ao veterinário como está hoje no Brasil."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados com as pessoas da casa",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pequenos mamíferos podem transmitir salmonela, micose, sarna, leptospirose, febre da mordida do rato e coriomeningite (LCMV), mesmo parecendo saudáveis."
+     },
+     {
+      "t": "li",
+      "x": "Gestante não deve mexer em roedor, sempre que possível, por causa da LCMV. Crianças menores de 5 anos, idosos e pessoas com defesa baixa correm mais risco."
+     },
+     {
+      "t": "li",
+      "x": "Lave as mãos com água e sabão depois de tocar no animal, na gaiola ou na comida dele."
+     },
+     {
+      "t": "li",
+      "x": "Lave a gaiola fora de casa ou no tanque, nunca na pia da cozinha."
+     },
+     {
+      "t": "li",
+      "x": "Mordida que furou a pele: lave na hora com água morna e sabão. Procure o médico, principalmente se a ferida for séria, se infeccionar ou se o animal parecer doente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [13]"
+     }
+    ]
+   },
+   {
     "titulo": "Raças com Predisposições",
     "blocos": [
      {
@@ -9412,7 +10397,21 @@ export const GUIAS = {
     ]
    }
   ],
-  "referencias": [],
+  "referencias": [
+   "1. MSD VETERINARY MANUAL. Normal rectal temperature ranges (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/normal-rectal-temperature-ranges. Acesso em: 16 dez. 2026.",
+   "2. MSD VETERINARY MANUAL. Resting heart rates (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/resting-heart-rates. Acesso em: 16 dez. 2026.",
+   "3. MSD VETERINARY MANUAL. Illness of rabbits. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/rabbits/illness-of-rabbits. Acesso em: 16 dez. 2026.",
+   "4. MSD VETERINARY MANUAL. Management of rabbits. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/exotic-and-laboratory-animals/rabbits/management-of-rabbits. Acesso em: 16 dez. 2026.",
+   "5. MSD VETERINARY MANUAL. Select physiological data for laboratory animals (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/select-physiological-data-for-laboratory-animals. Acesso em: 16 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. When to see a veterinarian (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/when-to-see-a-veterinarian. Acesso em: 16 dez. 2026.",
+   "7. MSD VETERINARY MANUAL. Food hazards. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/special-pet-topics/poisoning/food-hazards. Acesso em: 16 dez. 2026.",
+   "8. MSD VETERINARY MANUAL. Plants poisonous to animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals. Acesso em: 16 dez. 2026.",
+   "9. MSD VETERINARY MANUAL. Providing a home for a rabbit. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/all-other-pets/rabbits/providing-a-home-for-a-rabbit. Acesso em: 16 dez. 2026.",
+   "10. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "11. BRASIL. Ministério da Agricultura e Pecuária. Instrução Normativa nº 50, de 24 de setembro de 2013. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "12. BRASIL. Portal gov.br. Notificar suspeita de doenças em animais. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026.",
+   "13. CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC). Small mammals. Disponível em: https://www.cdc.gov/healthy-pets/about/small-mammals.html. Acesso em: 16 dez. 2026."
+  ],
   "nome": "Coelho"
  },
  "periquito": {
@@ -88058,5 +89057,8821 @@ export const GUIAS = {
    "39. BRASIL. Ministério da Agricultura e Pecuária. Notificar suspeita de doenças em animais. Portal gov.br. Disponível em: https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais. Acesso em: 16 dez. 2026."
   ],
   "nome": "Mini pig"
+ },
+ "caes-geral": {
+  "titulo": "Cães (geral)",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Guia geral do cão: sinais vitais, urgências, filhote, adulto e idoso, doenças mais comuns, tóxicos, vacinas e leis.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Guia geral do cão: sinais vitais, urgências, filhote, adulto e idoso, doenças mais comuns, tóxicos, vacinas e leis."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Vira-lata_Social-anal%C3%B3gico_%283084200705%29.jpg/960px-Vira-lata_Social-anal%C3%B3gico_%283084200705%29.jpg",
+    "x": "Cão sem raça definida (vira-lata).",
+    "credito": "Foto: Alessandro Martins, CC BY-SA 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Temperatura retal: de 37,5 °C a 39,2 °C."
+     },
+     {
+      "t": "li",
+      "x": "Coração em repouso: de 70 a 120 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso: de 15 a 30 por minuto. Acima de 35, procure o veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Maturidade: cadela de 6 a 24 meses, mais cedo nas raças pequenas."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva: rosa. Branca ou pálida pode ser anemia ou choque; azulada, falta de oxigênio; amarela, problema no fígado ou no sangue."
+     },
+     {
+      "t": "li",
+      "x": "Enchimento capilar: aperte a gengiva e solte. A cor volta em 1 a 2 segundos. Mais que 2 indica circulação ruim."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Falta de ar, engasgo, gengiva azulada ou branca."
+     },
+     {
+      "t": "li",
+      "x": "Convulsão, desmaio, fraqueza extrema ou andar cambaleando."
+     },
+     {
+      "t": "li",
+      "x": "Atropelamento, queda, osso quebrado, mordida, queimadura, sangramento forte."
+     },
+     {
+      "t": "li",
+      "x": "Faz força e não consegue urinar ou defecar. No gato, sobretudo no macho, a uretra entupida é emergência absoluta."
+     },
+     {
+      "t": "li",
+      "x": "Cão de peito fundo com a barriga inchada, tentando vomitar sem sair nada: pode ser o estômago torcido, que ameaça a vida."
+     },
+     {
+      "t": "li",
+      "x": "Urina com sangue, ou dor para urinar."
+     },
+     {
+      "t": "li",
+      "x": "Mancar de repente e com muita dor."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura acima de 40,5 °C."
+     },
+     {
+      "t": "li",
+      "x": "Diarreia com sangue, com cheiro muito forte ou que não para; fezes pretas."
+     },
+     {
+      "t": "li",
+      "x": "Filhote com vômito e diarreia com sangue: pode ser parvovirose."
+     },
+     {
+      "t": "li",
+      "x": "24 horas sem comer ou beber."
+     },
+     {
+      "t": "li",
+      "x": "Comeu algo da lista de tóxicos, mesmo sem sinal nenhum."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário em até 24 horas:"
+     },
+     {
+      "t": "li",
+      "x": "Vômito ou diarreia há mais de 24 horas, mancar há mais de 24 horas, olho fechado ou turvo, muita sede, coceira, caroço que não dói, perda ou ganho brusco de peso."
+     },
+     {
+      "t": "p",
+      "x": "Pode marcar com calma, se o animal está bem: vacina, controle de vermes e consulta de rotina."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 7, 8, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Filhotes",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Recém-nascido: calor, peso e mamada",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Até 4 semanas de vida, o filhote não consegue controlar a própria temperatura."
+       },
+       {
+        "t": "li",
+        "x": "Temperatura do lugar onde ele fica: de 29 °C a 32 °C na 1ª semana, perto de 27 °C na 2ª e na 3ª, e de 21 °C a 24 °C na 4ª."
+       },
+       {
+        "t": "li",
+        "x": "Temperatura do corpo: de 35 °C a 37,2 °C na 1ª semana, de 36,1 °C a 37,8 °C na 2ª e na 3ª, e de 37,2 °C a 38,3 °C na 4ª."
+       },
+       {
+        "t": "li",
+        "x": "Prefira calor vindo de cima, como uma lâmpada própria a uma distância segura. Almofada térmica pode queimar, porque o recém-nascido não consegue sair de perto."
+       },
+       {
+        "t": "li",
+        "x": "Colostro: é o primeiro leite da mãe e leva a defesa contra doenças. Ele precisa mamar logo depois de nascer, porque até 24 horas depois o intestino em geral deixa de aproveitar essa defesa."
+       },
+       {
+        "t": "li",
+        "x": "Peso: pese todo dia nas 2 primeiras semanas e depois a cada 3 dias, até 1 mês. O normal é ganhar de 5 % a 10 % do peso por dia. No 1º dia ele pode perder um pouco, até 10 %."
+       },
+       {
+        "t": "li",
+        "x": "Filhote bem alimentado fica quieto e dorme entre as mamadas."
+       },
+       {
+        "t": "li",
+        "x": "Os olhos e os ouvidos abrem entre 10 e 14 dias."
+       },
+       {
+        "t": "li",
+        "x": "Recém-nascido gelado não deve ser alimentado antes de aquecer, e o aquecimento tem de ser devagar. Leve ao veterinário na hora."
+       },
+       {
+        "t": "li",
+        "x": "Vá ao veterinário na hora se ele não mama, está gelado, chora sem parar, não ganha peso, vomita, tem diarreia que não passa, barriga inchada ou dificuldade para respirar. Nessa idade a piora é rápida."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [10, 11]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Filhote sem mãe",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Procure um veterinário já no primeiro dia: ele define a quantidade e ensina a alimentar e a estimular o xixi e o cocô."
+       },
+       {
+        "t": "li",
+        "x": "Use leite substituto próprio para filhote de cão. Não dê leite de vaca nem de soja."
+       },
+       {
+        "t": "li",
+        "x": "Na 1ª semana ele mama a cada 2 horas. A cada semana, some 1 hora ao intervalo."
+       },
+       {
+        "t": "li",
+        "x": "Alimente com a barriga para baixo, nunca deitado de costas."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [10, 11]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Desmame e hora de sair da mãe",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Ele começa a provar comida úmida com 3 a 4 semanas. A maioria desmama entre 7 e 10 semanas."
+       },
+       {
+        "t": "li",
+        "x": "Espere pelo menos 8 semanas para levar para casa. Raças muito pequenas costumam ficar com a mãe até 12 semanas."
+       },
+       {
+        "t": "li",
+        "x": "Quem sai cedo demais tem mais chance de ficar medroso, ansioso ou agressivo e de morder forte na brincadeira."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [11, 12]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Primeiras vacinas",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Essenciais: cinomose, parvovirose e hepatite infecciosa (adenovírus). A de leptospirose também é essencial onde a doença é comum e há vacina adequada."
+       },
+       {
+        "t": "li",
+        "x": "Parvovirose: protege contra a diarreia com sangue que mata filhotes. Cinomose: protege contra o vírus que ataca pulmão, intestino e cérebro. Leptospirose: protege contra a bactéria da urina do rato, que também pega em pessoas."
+       },
+       {
+        "t": "li",
+        "x": "Cinomose, parvovirose e hepatite: as aplicações se repetem a cada 2 a 4 semanas, e a última deve ser com 16 semanas ou mais. Antes disso, a defesa que veio da mãe pode atrapalhar a vacina. A de leptospirose tem calendário próprio."
+       },
+       {
+        "t": "li",
+        "x": "Há mais uma aplicação a partir das 26 semanas (6 meses), para os poucos que ainda não ficaram protegidos. Um exame de sangue que confirme a proteção pode dispensar essa aplicação."
+       },
+       {
+        "t": "li",
+        "x": "Raiva: a partir dos 3 meses, de graça pelo SUS. A raiva não tem cura e passa para pessoas."
+       },
+       {
+        "t": "li",
+        "x": "O calendário de cada filhote quem define é o veterinário."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [9, 13, 14, 15, 16, 17, 18]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Vermífugo",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Vermes são muito comuns em filhotes, porque passam da mãe para eles."
+       },
+       {
+        "t": "li",
+        "x": "O controle pode começar já com 2 semanas de vida e se repete a cada 2 semanas, até entrar no controle mensal. Produto escolhido e dose definida pelo veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Leve as fezes para exame nas consultas. Alguns vermes também pegam em pessoas: recolha o cocô e lave as mãos."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [15, 19, 20]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Alimentação do filhote",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Ração completa de filhote, até o fim do crescimento. Ele pode terminar entre 8 e 12 meses nos portes pequeno e médio, e só entre 10 e 16 meses nos grandes e gigantes. O veterinário diz a hora de trocar."
+       },
+       {
+        "t": "li",
+        "x": "Do desmame aos 6 meses: 3 refeições por dia. De 6 a 12 meses: 2 por dia. Filhote de raça pequena pode precisar de mais refeições."
+       },
+       {
+        "t": "li",
+        "x": "Porte grande: use ração de filhote de raça grande. Não encha de comida e não dê cálcio nem vitamina D por conta própria. Crescer rápido demais piora a displasia do quadril em quem já tem tendência."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [21, 22]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Convivência e educação",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "A fase mais importante para se acostumar com o mundo vai de cerca de 5 a 14 semanas. Apresente pessoas, sons e lugares com calma e sempre com algo bom junto."
+       },
+       {
+        "t": "li",
+        "x": "Não é preciso esperar a última vacina para começar, mas ele só deve ficar perto de cães saudáveis e vacinados, em lugar limpo. Evite locais com cães desconhecidos."
+       },
+       {
+        "t": "li",
+        "x": "Xixi no lugar certo: leve várias vezes por dia e elogie quando acertar. Costuma levar algumas semanas."
+       },
+       {
+        "t": "li",
+        "x": "Ensine com recompensa. Grito, tranco e castigo físico devem ficar de fora."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [12, 15, 19, 23]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Dentes",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Os de leite começam a nascer entre 3 e 5 semanas. Os definitivos começam com 4 a 5 meses e estão todos na boca aos 7 meses."
+       },
+       {
+        "t": "li",
+        "x": "Comece cedo a escovar, para ele se acostumar: primeiro o gosto da pasta no dedo, depois a dedeira, depois a escova. O ideal é todo dia. Só pasta própria para animais."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [24, 25]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Castração: quando e por quê",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "A melhor idade depende do sexo, do porte e da raça. Converse com o veterinário antes do primeiro cio, que na raça pequena pode vir já aos 4 meses."
+       },
+       {
+        "t": "li",
+        "x": "Porte pequeno e médio (até cerca de 20 kg quando adulto): a fêmea por volta de 5 a 6 meses, antes do primeiro cio, e o macho por volta de 6 meses."
+       },
+       {
+        "t": "li",
+        "x": "Porte grande: o macho depois que para de crescer, entre 9 e 15 meses. Na fêmea as fontes divergem: uma fala de 5 a 15 meses, outra de 12 a 24 meses. É decisão caso a caso."
+       },
+       {
+        "t": "li",
+        "x": "Tumor de mama: o risco é de 0,5 % na cadela castrada antes do primeiro cio, 8 % depois do primeiro e 26 % depois do segundo."
+       },
+       {
+        "t": "li",
+        "x": "Também previne a infecção do útero (piometra) e a ninhada não planejada. No macho, ajuda a diminuir a marcação com xixi."
+       },
+       {
+        "t": "li",
+        "x": "O outro lado: castrar cedo pode aumentar o risco de problema nas articulações em cães grandes e de perda de urina em fêmeas. Cão castrado engorda mais fácil: ajuste a comida."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 20, 26, 27]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Casa segura",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Filhote rói tudo. Guarde produto de limpeza, remédio e veneno, prenda os fios e tire as plantas tóxicas do alcance."
+       },
+       {
+        "t": "li",
+        "x": "Ofereça brinquedos próprios para morder."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [15, 20]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Adultos",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "A partir de que idade",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "A maioria fica adulta entre 9 e 12 meses. Os de raça grande e gigante podem levar quase 2 anos."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [15]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Consultas e vacinas",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Pelo menos uma consulta completa por ano, mesmo sem sinal de doença."
+       },
+       {
+        "t": "li",
+        "x": "Cinomose, parvovirose e hepatite: depois do esquema de filhote completo, com a aplicação dos 6 meses, o reforço da vacina de vírus vivo não precisa ser mais de uma vez a cada 3 anos. Pergunte ao veterinário qual foi o tipo usado."
+       },
+       {
+        "t": "li",
+        "x": "Leptospirose: reforço todo ano. As outras dependem do risco do seu cão e da bula."
+       },
+       {
+        "t": "li",
+        "x": "Raiva: vacine sempre. Siga a campanha da sua cidade e o calendário do veterinário."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [13, 20]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Parasitas: como perceber",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Pulga: coceira e pontinhos pretos no pelo, que são as fezes dela."
+       },
+       {
+        "t": "li",
+        "x": "Carrapato: passe a mão no corpo todo depois do passeio e olhe entre os dedos e nas orelhas."
+       },
+       {
+        "t": "li",
+        "x": "Verme: diarreia, emagrecimento e pelo sem brilho. Pedacinhos de verme podem aparecer nas fezes ou grudados em volta do ânus. Muitos cães não mostram sinal nenhum."
+       },
+       {
+        "t": "li",
+        "x": "O controle de pulga, carrapato, verme do intestino e verme do coração é para o ano todo. Faça exame de fezes pelo menos uma vez por ano."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 20, 28, 29, 30]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Casinha, calor e higiene",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Sombra e água sempre. Cão que fica fora sem isso pode ter insolação, que mata."
+       },
+       {
+        "t": "li",
+        "x": "Nunca deixe o cão sozinho no carro. Evite exercício na hora quente, ainda mais se ele tem focinho curto, é idoso ou está acima do peso."
+       },
+       {
+        "t": "li",
+        "x": "Ofegou demais, babou, vomitou, ficou fraco ou caiu no calor: molhe com água fresca e vá ao veterinário na hora, com o ar do carro ligado."
+       },
+       {
+        "t": "li",
+        "x": "Banho cerca de uma vez por mês, com xampu de cão, ou quando ele estiver sujo. Escove sempre, principalmente o pelo longo. Não corte nó com tesoura."
+       },
+       {
+        "t": "li",
+        "x": "Escove os dentes todo dia, com pasta própria para animais."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [20, 25, 31]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Alimentação: ração ou natural",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Duas refeições medidas por dia funcionam para a maioria. Comida à vontade pode engordar."
+       },
+       {
+        "t": "li",
+        "x": "Petisco e extras: no máximo 10 % das calorias do dia. O resto tem de ser alimento completo."
+       },
+       {
+        "t": "li",
+        "x": "Comida natural pode ser uma boa escolha, mas só com receita de um veterinário nutrólogo. Uma revisão brasileira estima que cerca de 80 % das dietas caseiras sem acompanhamento têm falta de nutrientes, sobretudo cálcio, ferro e zinco."
+       },
+       {
+        "t": "li",
+        "x": "Siga a receita à risca. Trocar ou tirar ingrediente pode desequilibrar a dieta. Reveja com o profissional todo ano."
+       },
+       {
+        "t": "li",
+        "x": "Não dê carne crua: ela pode levar Salmonella para o cão e para as pessoas da casa, e o cão pode passar a bactéria sem parecer doente."
+       },
+       {
+        "t": "li",
+        "x": "Osso pode quebrar dente e soltar lasca que machuca a garganta. Comida gordurosa pode causar pancreatite."
+       },
+       {
+        "t": "li",
+        "x": "Nada temperado com cebola ou alho. Veja a lista de tóxicos."
+       },
+       {
+        "t": "li",
+        "x": "Troca de ração: 3 dias misturando (25 %, 50 % e 75 % da nova) antes de dar só a nova. Estômago sensível pede mais tempo."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [21, 32, 33, 34, 35]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Peso",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "De cima, dá para ver a cintura; passando a mão, dá para sentir as costelas. Peça ao veterinário para mostrar o peso ideal."
+       },
+       {
+        "t": "li",
+        "x": "Labradores que ficaram no peso ideal a vida toda viveram em média 15 % mais."
+       },
+       {
+        "t": "li",
+        "x": "Excesso de peso piora a artrose e aumenta o risco de várias doenças."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 22, 36]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Tristeza e luto",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "O cão pode reagir à perda de um companheiro e também às mudanças na rotina e no humor da casa. Ele pode se isolar, ficar ansioso, pedir mais atenção ou mudar o jeito de comer, brincar e dormir."
+       },
+       {
+        "t": "li",
+        "x": "Não conclua sozinho que é tristeza. Dor também faz o cão ficar parado, se isolar, rosnar ou dormir mais."
+       },
+       {
+        "t": "li",
+        "x": "Mudança que não passa: leve ao veterinário. Mudou o xixi ou o cocô, ou está comendo pouco: vá logo. Ficou 24 horas sem comer ou sem beber: vá na hora."
+       },
+       {
+        "t": "li",
+        "x": "O que ajuda: rotina, calma, passeio e as atividades de que ele gosta. Pode levar semanas ou meses."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [37, 38]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Ansiedade",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Sinais: choro, latido, andar de um lado para o outro, xixi fora do lugar e coisas destruídas quando fica sozinho; medo de barulho; rosnar para defender comida ou lugar."
+       },
+       {
+        "t": "li",
+        "x": "Previsibilidade ajuda: comida, passeio, brincadeira e descanso em horários parecidos."
+       },
+       {
+        "t": "li",
+        "x": "Para ficar sozinho: saia do cômodo, volte logo e vá aumentando o tempo aos poucos."
+       },
+       {
+        "t": "li",
+        "x": "Não castigue. Se o cão ou a família estão sofrendo, procure o veterinário. Não dê calmante por conta própria."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [39]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Brincar, passear e gastar energia",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Todo cão precisa de exercício e de algo para fazer. A quantidade depende da idade, da raça e da saúde: combine com o veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Ideias: brinquedo que solta comida, brinquedo de morder, buscar a bolinha, esconde-esconde e treino com recompensa."
+       },
+       {
+        "t": "li",
+        "x": "Cão parado há muito tempo volta aos poucos."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 40, 41]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Coleira de pescoço ou peitoral",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Prefira o peitoral para passear. Quando o cão puxa, a coleira aperta o pescoço."
+       },
+       {
+        "t": "li",
+        "x": "Em 26 cães testados, a força que eles fazem ao puxar aumentou a pressão dentro dos olhos quando aplicada pela coleira. Pelo peitoral, não houve aumento significativo."
+       },
+       {
+        "t": "li",
+        "x": "O peitoral é o indicado para cão com glaucoma ou córnea fina ou fraca, e para cão com colapso de traqueia, comum em raças pequenas como Yorkshire, Spitz e Poodle Toy. A pressão no pescoço piora a tosse."
+       },
+       {
+        "t": "li",
+        "x": "Cão de focinho curto também deve usar peitoral."
+       },
+       {
+        "t": "li",
+        "x": "Não use enforcador, coleira de pinos nem coleira de choque."
+       },
+       {
+        "t": "li",
+        "x": "Tosse seca que parece um grasnado: marque o veterinário. Dificuldade para respirar, língua ou gengiva azulada ou desmaio: vá na hora."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [23, 42, 43, 44]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Seniors (idosos)",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "A partir de que idade",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Em geral, acima de 7 a 8 anos. O que conta é a última quarta parte da vida esperada para a raça e o porte: cão grande envelhece antes."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 20]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Consultas",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Pelo menos 2 por ano, com exames de rotina a cada 6 a 12 meses, mesmo no cão que parece bem. Muita doença do idoso começa sem sinal."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 20]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Não é só velhice",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Estes sinais podem ser dor ou doença. Conte ao veterinário:"
+       },
+       {
+        "t": "li",
+        "x": "Dificuldade para levantar, sentar ou subir escada; mancar; andar mais devagar."
+       },
+       {
+        "t": "li",
+        "x": "Irritação, rosnar ao ser tocado, se isolar ou ficar grudado demais."
+       },
+       {
+        "t": "li",
+        "x": "Lamber sempre o mesmo lugar, dormir mais ou não achar posição."
+       },
+       {
+        "t": "li",
+        "x": "Xixi ou cocô dentro de casa sem costume."
+       },
+       {
+        "t": "li",
+        "x": "Andar e ofegar à noite, ou parecer perdido: pode ser a disfunção cognitiva do idoso."
+       },
+       {
+        "t": "li",
+        "x": "Filme em casa para mostrar na consulta."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [38, 39]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Alimentação",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Cão idoso pode precisar de mais proteína, e não de menos. Não corte proteína por conta própria."
+       },
+       {
+        "t": "li",
+        "x": "Uns engordam e outros emagrecem: pese sempre e ajuste a comida com o veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Tem doença do rim, do coração ou diabetes? Pergunte ao veterinário se a comida precisa mudar."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [21]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Casa e movimento",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Ponha tapete antiderrapante e rampa para a cama, o sofá e o carro."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha caminhadas leves e natação, se o veterinário liberar, e o peso em dia. Isso ajuda a manter os músculos. Cão parado há muito tempo volta aos poucos."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [36, 41]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "O que evitar",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Calor forte: o idoso tem mais risco de insolação."
+       },
+       {
+        "t": "li",
+        "x": "Remédio de gente por conta própria. Muitos são tóxicos para o cão."
+       },
+       {
+        "t": "li",
+        "x": "Atividade repetida de muito impacto, como saltar sem parar."
+       },
+       {
+        "t": "li",
+        "x": "Achar que não há o que fazer: artrose não tem cura, mas tem controle, e quanto mais cedo, melhor."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [31, 36, 45]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Doenças transmissíveis",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Parvovirose",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um vírus muito contagioso que destrói o revestimento do intestino e enfraquece a defesa do corpo. Atinge mais filhotes de 6 semanas a 6 meses, mas pega cão de qualquer idade sem vacina. A maioria não sobrevive sem tratamento, e começar cedo aumenta a chance de recuperação. O vírus pode durar meses no ambiente."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Desânimo e falta de apetite, que são os primeiros sinais."
+       },
+       {
+        "t": "li",
+        "x": "Vômito."
+       },
+       {
+        "t": "li",
+        "x": "Diarreia com mau cheiro, muitas vezes com sangue e muco."
+       },
+       {
+        "t": "li",
+        "x": "Fraqueza, febre, dor na barriga e desidratação."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vacine e complete todas as vacinas do filhote."
+       },
+       {
+        "t": "li",
+        "x": "Até terminar as vacinas, evite parques, pet shops e lugares com muitos cães."
+       },
+       {
+        "t": "li",
+        "x": "Separe o cão doente dos outros e pergunte ao veterinário como desinfetar a casa: a maioria dos produtos de limpeza comuns não mata esse vírus."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [9]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Cinomose",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um vírus muito contagioso, que passa pelo ar e pelo contato, e pode atingir o pulmão, o intestino, a pele e o cérebro. Não há remédio que mate o vírus: o tratamento controla os sinais. Alguns cães não resistem, e outros ficam com espasmos ou convulsões."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Febre, que pode sumir e voltar."
+       },
+       {
+        "t": "li",
+        "x": "Secreção nos olhos e no nariz, e tosse."
+       },
+       {
+        "t": "li",
+        "x": "Vômito, diarreia e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Nariz e almofadas das patas grossos ou com crosta."
+       },
+       {
+        "t": "li",
+        "x": "Andar sem coordenação, espasmos no rosto, convulsão ou paralisia."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vacine: é a melhor proteção."
+       },
+       {
+        "t": "li",
+        "x": "Não leve o filhote a lugares com muitos cães antes de terminar as vacinas."
+       },
+       {
+        "t": "li",
+        "x": "Separe o cão doente e lave bem as mãos, as roupas e o ambiente."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [16, 46]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Leptospirose",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É uma bactéria que passa pela urina de ratos e de outros animais, principalmente em água parada. Ataca o fígado e os rins e pode ameaçar a vida. Também passa para as pessoas."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Febre, falta de apetite e fraqueza."
+       },
+       {
+        "t": "li",
+        "x": "Vômito e diarreia."
+       },
+       {
+        "t": "li",
+        "x": "Mais sede e mais urina."
+       },
+       {
+        "t": "li",
+        "x": "Corpo rígido e dolorido."
+       },
+       {
+        "t": "li",
+        "x": "Olhos ou gengivas amarelados."
+       },
+       {
+        "t": "li",
+        "x": "Nos casos graves, dificuldade para respirar."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vacine e faça o reforço uma vez por ano, como o veterinário orientar."
+       },
+       {
+        "t": "li",
+        "x": "Não deixe o cão beber ou brincar em água parada e poça."
+       },
+       {
+        "t": "li",
+        "x": "Controle os ratos da casa e do quintal."
+       },
+       {
+        "t": "li",
+        "x": "Use luva para limpar a urina de um cão suspeito e lave as mãos."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [17]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Leishmaniose visceral",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É causada por um parasita que entra pela picada do mosquito-palha. Não passa direto de um cão para outro nem do cão para a pessoa: precisa do mosquito. Muitos cães infectados ficam muito tempo sem sinal. O tratamento costuma melhorar os sinais, mas não elimina de vez o parasita."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Desânimo e emagrecimento aos poucos."
+       },
+       {
+        "t": "li",
+        "x": "Feridas no focinho, nas orelhas e nas articulações que demoram a fechar."
+       },
+       {
+        "t": "li",
+        "x": "Descamação e queda de pelo, que podem começar em volta dos olhos e nas orelhas."
+       },
+       {
+        "t": "li",
+        "x": "Unhas que crescem demais."
+       },
+       {
+        "t": "li",
+        "x": "Olhos irritados e sangramento pelo nariz."
+       },
+       {
+        "t": "li",
+        "x": "Fraqueza nas patas de trás."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Converse com o veterinário sobre a coleira repelente de insetos."
+       },
+       {
+        "t": "li",
+        "x": "Do entardecer ao amanhecer, deixe o cão em lugar com tela de malha fina."
+       },
+       {
+        "t": "li",
+        "x": "Recolha folhas, fezes e restos do quintal: o mosquito se cria em matéria orgânica úmida."
+       },
+       {
+        "t": "li",
+        "x": "Faça o exame quando o veterinário indicar."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [47, 48, 49]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Doença do carrapato (erliquiose e babesiose)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "São infecções do sangue que chegam pela picada do carrapato. A erliquiose pode começar de repente, parecer curada e virar depois uma doença longa, e o Pastor Alemão tem mais chance de desenvolver essa forma. A babesiose destrói as células vermelhas e vai de leve a muito grave."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Febre e desânimo."
+       },
+       {
+        "t": "li",
+        "x": "Emagrecimento forte."
+       },
+       {
+        "t": "li",
+        "x": "Sangramento pelo nariz, manchas roxas na pele ou na gengiva, sangue na urina ou nas fezes."
+       },
+       {
+        "t": "li",
+        "x": "Urina avermelhada e gengiva amarelada, na babesiose."
+       },
+       {
+        "t": "li",
+        "x": "Andar sem coordenação ou fraqueza, quando atinge os nervos."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Use o produto contra carrapato indicado pelo veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Procure carrapatos no corpo do cão depois dos passeios."
+       },
+       {
+        "t": "li",
+        "x": "Retire logo o carrapato, com pinça fina, segurando rente à pele e puxando reto."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [29, 50]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Raiva",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um vírus que ataca o cérebro e passa pela saliva, quase sempre pela mordida. Também mata pessoas. Depois que os sinais aparecem, não tem cura."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Mudança de comportamento de repente: agressivo, medroso ou manso demais."
+       },
+       {
+        "t": "li",
+        "x": "Muita saliva, queixo caído e dificuldade para engolir."
+       },
+       {
+        "t": "li",
+        "x": "Falta de coordenação, convulsão e paralisia que piora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vacine a partir dos 3 meses e siga a campanha da sua cidade. É de graça pelo SUS."
+       },
+       {
+        "t": "li",
+        "x": "Não deixe o cão ter contato com morcego nem com animal silvestre."
+       },
+       {
+        "t": "li",
+        "x": "Na suspeita, não toque na boca do animal, isole-o e avise na hora o serviço de zoonoses."
+       },
+       {
+        "t": "li",
+        "x": "Pessoa mordida: lave com água e sabão e vá ao serviço de saúde o mais rápido possível."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [18]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Tosse dos canis",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um grupo de infecções da garganta e dos brônquios que se espalha onde há muitos cães juntos, como hotel, banho e tosa e parque. Em geral melhora em até duas semanas, mas pode virar pneumonia."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Tosse seca e forte, parecida com um grasnado."
+       },
+       {
+        "t": "li",
+        "x": "Cansaço e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Secreção no nariz."
+       },
+       {
+        "t": "li",
+        "x": "Sinais de pneumonia: respiração difícil, tosse com catarro e febre alta. Nesse caso, vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Pergunte ao veterinário sobre a vacina se o seu cão frequenta hotel, banho e tosa ou parque. Ela diminui a gravidade, mas não impede toda infecção."
+       },
+       {
+        "t": "li",
+        "x": "Não leve o cão com tosse para perto de outros cães."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [51]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Verme do coração (dirofilariose)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O verme é transmitido pela picada de mosquito e vive nos vasos do coração e do pulmão. Nos casos avançados, entra no coração. Pode matar, mas dá para prevenir. Alguns cães têm o verme e mostram poucos sinais ou nenhum."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Tosse."
+       },
+       {
+        "t": "li",
+        "x": "Cansaço no passeio ou na brincadeira."
+       },
+       {
+        "t": "li",
+        "x": "Respiração difícil."
+       },
+       {
+        "t": "li",
+        "x": "Desmaio, barriga inchada de líquido ou gengiva azulada, nos casos graves."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Use o preventivo receitado pelo veterinário, na data certa."
+       },
+       {
+        "t": "li",
+        "x": "Com 7 meses ou mais, o cão faz um teste antes de começar e outro de 6 a 7 meses depois, como o veterinário orientar."
+       },
+       {
+        "t": "li",
+        "x": "Diminua a exposição a mosquitos."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [52]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Vermes do intestino e giárdia",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Lombriga, ancilóstomo, tênia e giárdia são os mais comuns. O filhote pode nascer com lombriga ou pegar vermes pelo leite da mãe. Muitos cães não mostram sinal. No filhote, o ancilóstomo pode causar anemia que mata."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Diarreia, com ou sem muco e mau cheiro."
+       },
+       {
+        "t": "li",
+        "x": "Barriga inchada e crescimento fraco no filhote."
+       },
+       {
+        "t": "li",
+        "x": "Verme nas fezes ou no vômito."
+       },
+       {
+        "t": "li",
+        "x": "Pedacinhos claros nas fezes ou em volta do ânus, na tênia."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva pálida ou fezes pretas: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vermifugue o filhote e a mãe no calendário do veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Recolha as fezes logo e lave as mãos: alguns vermes passam para as pessoas."
+       },
+       {
+        "t": "li",
+        "x": "Controle as pulgas, que transmitem tênia."
+       },
+       {
+        "t": "li",
+        "x": "Não deixe o cão comer caça nem beber água suja."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [30, 53]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Pele e ouvido",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Alergia à picada de pulga",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O cão é alérgico à saliva da pulga. Por isso, a ausência de pulga visível não descarta a alergia."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Coceira e mordidas no fim das costas, na base da cauda e atrás das coxas. Procure o veterinário em até 24 horas."
+       },
+       {
+        "t": "li",
+        "x": "Falhas no pelo, bolinhas e crostas nessas áreas."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Trate contra pulgas o cão, todos os outros animais da casa e o ambiente, com orientação do veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha o controle o ano inteiro: no calor, a pulga não dá trégua."
+       },
+       {
+        "t": "urg",
+        "nivel": "ATENÇAO",
+        "x": "Leve a um veterinário,o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [28]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Dermatite atópica",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É uma alergia a coisas do ambiente, como pólen, mofo e ácaro da poeira. Dura a vida toda, mas dá para controlar. Costuma começar entre 6 meses e 3 anos de idade e pode atingir Labrador, Golden Retriever, Bulldog, Shih Tzu, Boxer e também cães sem raça definida."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Coceira que vai e volta, às vezes só em uma época do ano."
+       },
+       {
+        "t": "li",
+        "x": "Lamber e morder as patas, esfregar o rosto."
+       },
+       {
+        "t": "li",
+        "x": "Pelo manchado de marrom onde ele lambe."
+       },
+       {
+        "t": "li",
+        "x": "Pele vermelha, escura ou grossa."
+       },
+       {
+        "t": "li",
+        "x": "Infecções de pele e de ouvido que se repetem."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Mantenha o controle de pulgas em dia: o cão com essa alergia também pode ser alérgico à pulga."
+       },
+       {
+        "t": "li",
+        "x": "Anote a época e o lugar das crises para contar ao veterinário."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [54]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Sarna sarcóptica (escabiose)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É causada por um ácaro que cava a pele. Passa com muita facilidade para outros cães e também para as pessoas."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Coceira muito forte, que começa de repente."
+       },
+       {
+        "t": "li",
+        "x": "Bolinhas e crostas grossas na barriga, no peito, nas orelhas, nos cotovelos e nas patas."
+       },
+       {
+        "t": "li",
+        "x": "Nos casos longos, pele enrugada e emagrecimento."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Evite contato com cães que estejam se coçando muito."
+       },
+       {
+        "t": "li",
+        "x": "Leve todos os animais que convivem com ele: o tratamento é de todos."
+       },
+       {
+        "t": "li",
+        "x": "Pergunte ao veterinário como proteger as pessoas da casa."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [55]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Sarna demodécica localizada",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O ácaro já vive na pele de todo cão. A doença aparece quando ele se multiplica demais. A forma localizada é mais comum antes de 1 ano de idade e muitas vezes some sozinha, mas alguns casos se espalham."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "De 1 a 5 falhas pequenas no pelo, vermelhas e com casquinha, com pouca ou nenhuma coceira."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Acompanhe as falhas com o veterinário: se elas aumentarem ou se espalharem, vá na hora."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [55]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Sarna demodécica espalhada pelo corpo",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É a forma grave da sarna demodécica. No cão jovem vem de uma falha de defesa herdada. No adulto, muitas vezes há outra doença por trás. O tratamento pode levar meses."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Queda de pelo em várias partes do corpo."
+       },
+       {
+        "t": "li",
+        "x": "Pele vermelha, inchada e escura, com caroços e crostas."
+       },
+       {
+        "t": "li",
+        "x": "Patas inflamadas."
+       },
+       {
+        "t": "li",
+        "x": "Febre, pus ou desânimo."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Não cruze cães que tiveram essa sarna, porque ela pode ser herdada."
+       },
+       {
+        "t": "li",
+        "x": "No cão adulto, investigue com o veterinário se há outra doença por trás."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [55]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Micose (dermatofitose)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um fungo que ataca pele, pelo e unha. Passa pelo contato com animais e objetos, como escovas e móveis, e pega em pessoas."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Falhas no pelo com descamação e pelos quebrados."
+       },
+       {
+        "t": "li",
+        "x": "Bolinhas parecidas com espinha."
+       },
+       {
+        "t": "li",
+        "x": "Aparece mais no rosto, na ponta das orelhas, na cauda e nas patas."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Não divida escovas e caminhas entre os animais."
+       },
+       {
+        "t": "li",
+        "x": "Lave as mãos depois de mexer no cão e limpe o ambiente como o veterinário orientar."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [56]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Inflamação do ouvido (otite externa)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É a inflamação do canal do ouvido. Pode vir de alergia, ácaro, bactéria, fungo ou objeto preso. Se a causa não for tratada, ela volta."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Sacudir a cabeça e coçar a orelha."
+       },
+       {
+        "t": "li",
+        "x": "Mau cheiro."
+       },
+       {
+        "t": "li",
+        "x": "Vermelhidão, inchaço ou secreção."
+       },
+       {
+        "t": "li",
+        "x": "Dor quando alguém toca."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Olhe as orelhas com frequência e procure o veterinário assim que notar mudança."
+       },
+       {
+        "t": "li",
+        "x": "Só limpe com o produto que ele indicar, e nunca com cotonete."
+       },
+       {
+        "t": "li",
+        "x": "Não use receita caseira, como vinagre: pode piorar."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [57]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Digestório e boca",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Estômago torcido (dilatação e torção gástrica)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O estômago enche de gás, incha e gira. O sangue deixa de circular direito e o cão entra em choque. Sem atendimento, ele morre. É mais comum em cães grandes de peito fundo, como Dogue Alemão, São Bernardo, Weimaraner e Dobermann, mas pode acontecer com qualquer um."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Tenta vomitar e não sai nada."
+       },
+       {
+        "t": "li",
+        "x": "Barriga inchada e dolorida."
+       },
+       {
+        "t": "li",
+        "x": "Muita saliva, ofegante, sem conseguir parar quieto."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva pálida, fraqueza ou desmaio."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Divida a comida em duas ou mais refeições por dia."
+       },
+       {
+        "t": "li",
+        "x": "Evite exercício logo depois de comer, comida muito depressa e comedouro alto."
+       },
+       {
+        "t": "li",
+        "x": "Em raça de risco, pergunte ao veterinário sobre a cirurgia que prende o estômago, que pode ser feita junto com a castração."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [58]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Pancreatite",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É a inflamação do pâncreas, o órgão que ajuda a digerir a comida. Muitas vezes a causa não é encontrada, mas acredita-se que comer lixo ou muita sobra de mesa aumente o risco. Schnauzer Miniatura, Yorkshire, Cocker, Dachshund e Poodle têm mais casos."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Vômito e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Dor na barriga."
+       },
+       {
+        "t": "li",
+        "x": "Fraqueza, diarreia e desidratação."
+       },
+       {
+        "t": "li",
+        "x": "Nos casos leves, pode não haver sinal, ou só desânimo, pouco apetite e diarreia."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Evite sobra de mesa."
+       },
+       {
+        "t": "li",
+        "x": "Deixe o lixo fechado."
+       },
+       {
+        "t": "li",
+        "x": "Procure ajuda cedo: isso evita complicações."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [59]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Doença da gengiva (periodontal)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A placa de bactérias inflama a gengiva e, com os anos, destrói o osso que segura o dente. No começo dá para reverter; depois, não. É o principal motivo de perda de dentes no cão, e os de raça pequena sofrem mais."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Mau hálito."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva vermelha ou roxa, inchada, que sangra ao toque."
+       },
+       {
+        "t": "li",
+        "x": "Dente mole ou que caiu."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Escove os dentes todos os dias, com pasta própria para cães. Pasta de gente não pode."
+       },
+       {
+        "t": "li",
+        "x": "Se ele não aceitar a escova, passe uma gaze nos dentes pelo menos a cada 2 ou 3 dias."
+       },
+       {
+        "t": "li",
+        "x": "Leve para avaliar os dentes nas consultas de rotina."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [60]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Hormônios e peso",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Diabetes",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O corpo não produz insulina suficiente ou não responde a ela, e o açúcar do sangue sobe. Atinge mais cães de meia-idade, e as fêmeas têm o dobro de casos. Pancreatite, obesidade e os hormônios do cio atrapalham a ação da insulina e favorecem a doença."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Bebe e urina mais."
+       },
+       {
+        "t": "li",
+        "x": "Come mais e mesmo assim emagrece."
+       },
+       {
+        "t": "li",
+        "x": "Infecções que se repetem."
+       },
+       {
+        "t": "li",
+        "x": "Olho esbranquiçado (catarata), quando o diabetes não está controlado."
+       },
+       {
+        "t": "li",
+        "x": "Cão que já toma insulina e fica fraco, sem coordenação ou tem convulsão: ligue para o veterinário e vá na hora. Pode ser açúcar baixo."
+       },
+       {
+        "t": "li",
+        "x": "Cão diabético desanimado, sem comer ou com respiração difícil: vá na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Mantenha o peso ideal, com comida medida e exercício."
+       },
+       {
+        "t": "li",
+        "x": "Evite sobra de mesa e petisco em excesso."
+       },
+       {
+        "t": "li",
+        "x": "Converse com o veterinário sobre a castração da fêmea."
+       },
+       {
+        "t": "li",
+        "x": "Nunca mude a insulina ou a dieta por conta própria."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [61]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Tireoide lenta (hipotireoidismo)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A tireoide produz menos hormônio do que deveria, e o corpo todo fica mais lento. Costuma aparecer entre 4 e 10 anos. Golden Retriever, Beagle, Boxer e Cocker estão entre as raças com mais casos. Com tratamento, a maioria vai bem."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Desânimo e menos atividade."
+       },
+       {
+        "t": "li",
+        "x": "Ganha peso."
+       },
+       {
+        "t": "li",
+        "x": "Sente muito frio."
+       },
+       {
+        "t": "li",
+        "x": "Queda de pelo sem coceira no tronco, na base da cauda e no focinho."
+       },
+       {
+        "t": "li",
+        "x": "Pele escura e infecções de pele ou de ouvido que voltam."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Leve às consultas de rotina e conte se o cão engordou sem motivo: um exame de sangue ajuda a descobrir."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [62]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Síndrome de Cushing",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É o excesso de cortisol, um hormônio do corpo. Na maioria dos casos vem de um tumor pequeno e benigno na hipófise, uma glândula na base do cérebro. O uso longo de corticoide também pode causar. Atinge cães de meia-idade e idosos, com mais risco em Poodle Miniatura, Dachshund, Boxer, Boston Terrier e Beagle."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Bebe, urina e come mais."
+       },
+       {
+        "t": "li",
+        "x": "Barriga caída e redonda."
+       },
+       {
+        "t": "li",
+        "x": "Ofega muito e não suporta calor."
+       },
+       {
+        "t": "li",
+        "x": "Pele fina, manchas roxas e queda de pelo."
+       },
+       {
+        "t": "li",
+        "x": "Fraqueza."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Nunca dê corticoide sem receita: siga o veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Leve o cão idoso às consultas de rotina."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [63, 64]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Obesidade",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O excesso de peso encurta a vida, piora as articulações e aumenta o risco na anestesia. As causas mais comuns são comida à vontade, petisco demais e pouco exercício."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Você não sente as costelas ao passar a mão."
+       },
+       {
+        "t": "li",
+        "x": "Visto de cima, ele não tem cintura."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Meça a comida de cada refeição, na quantidade que o veterinário calcular."
+       },
+       {
+        "t": "li",
+        "x": "Petisco deve ser no máximo cerca de 10 % das calorias do dia."
+       },
+       {
+        "t": "li",
+        "x": "Faça caminhadas leves e aumente aos poucos."
+       },
+       {
+        "t": "li",
+        "x": "Não corte a comida por conta própria: a perda segura é de 1 a 2 % do peso por semana."
+       },
+       {
+        "t": "urg",
+        "nivel": "ATENÇAO",
+        "x": "Leve a um veterinário,o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [41]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Rins e aparelho reprodutor",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Doença renal crônica",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Os rins perdem aos poucos a capacidade de filtrar o sangue. É mais comum no cão idoso. A maioria só mostra sinal claro quando a doença já avançou."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Bebe e urina mais, que costuma ser o primeiro sinal."
+       },
+       {
+        "t": "li",
+        "x": "Vômito, cansaço e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Emagrecimento."
+       },
+       {
+        "t": "li",
+        "x": "Feridas na boca e diarreia."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Faça exames de sangue e de urina de rotina no cão idoso."
+       },
+       {
+        "t": "li",
+        "x": "Deixe água fresca sempre à vontade."
+       },
+       {
+        "t": "li",
+        "x": "Não dê remédio de gente."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [65]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Infecção do útero (piometra)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O útero se enche de pus. Acontece em fêmea não castrada, muitas vezes de 1 a 2 meses depois do cio, e mais nas de meia-idade e idosas. É raro, mas pode ocorrer na castrada em que sobrou tecido do ovário. É emergência: sem tratamento, pode matar."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Secreção pela vulva, com pus ou sangue. Pode não haver secreção, e aí costuma ser mais grave."
+       },
+       {
+        "t": "li",
+        "x": "Falta de apetite, desânimo e vômito."
+       },
+       {
+        "t": "li",
+        "x": "Mais sede e mais urina."
+       },
+       {
+        "t": "li",
+        "x": "Barriga inchada ou dolorida, gengiva pálida, desmaio."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "A castração previne."
+       },
+       {
+        "t": "li",
+        "x": "Na fêmea não castrada, anote a data do cio e observe bem os 2 meses seguintes."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [27]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Tumor de mama",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É o tumor mais comum da cadela, e cerca de metade é maligno. Os hormônios do cio aumentam o risco: ele é de 0,5 % na cadela castrada antes do primeiro cio, 8 % depois do primeiro e 26 % depois do segundo. No macho é muito raro."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Caroço em qualquer mama, mesmo pequeno e sem dor."
+       },
+       {
+        "t": "li",
+        "x": "Mama inchada, com secreção ou ferida."
+       },
+       {
+        "t": "li",
+        "x": "Emagrecimento, nos casos avançados."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Converse com o veterinário sobre a melhor idade para castrar."
+       },
+       {
+        "t": "li",
+        "x": "Evite a obesidade, principalmente na cadela jovem."
+       },
+       {
+        "t": "li",
+        "x": "Passe a mão nas mamas com frequência. Achou um caroço, leve ao veterinário em até 24 horas: quanto menor, melhor a chance."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [26, 66]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Coração, ossos e nervos",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Doença da válvula do coração (mitral)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É a doença do coração mais comum no cão. A válvula se desgasta com a idade. Atinge mais os de raça pequena, principalmente o Cavalier King Charles Spaniel."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Tosse."
+       },
+       {
+        "t": "li",
+        "x": "Cansaço no exercício e fraqueza."
+       },
+       {
+        "t": "li",
+        "x": "Respiração acima de 35 vezes por minuto em repouso: procure o veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Respiração difícil, gengiva azulada ou desmaio: emergência."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Leve o cão pequeno e idoso às consultas de rotina, para ouvir o coração."
+       },
+       {
+        "t": "li",
+        "x": "Aprenda a contar a respiração dele em repouso."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [3]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Displasia do quadril (coxofemoral)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O quadril se forma frouxo, desgasta e dói. É herdada e comum em raças médias e grandes, como Labrador, Pastor Alemão, Rottweiler e Bulldog. Comida demais e crescimento rápido no filhote pioram."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Dificuldade para levantar."
+       },
+       {
+        "t": "li",
+        "x": "Corre com as duas patas de trás juntas, como coelho."
+       },
+       {
+        "t": "li",
+        "x": "Manca ou fica rígido, mais depois do exercício."
+       },
+       {
+        "t": "li",
+        "x": "Não quer pular nem subir."
+       },
+       {
+        "t": "li",
+        "x": "Rebola ao andar e perde músculo nas coxas."
+       },
+       {
+        "t": "li",
+        "x": "Manca de repente e com muita dor: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Não dê comida demais ao filhote de raça grande: siga a quantidade do veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha o cão magro a vida toda."
+       },
+       {
+        "t": "li",
+        "x": "Prefira caminhada e natação, e evite exercício em piso duro."
+       },
+       {
+        "t": "li",
+        "x": "Em casa com piso liso, ponha tapetes antiderrapantes e rampa para o sofá ou o carro."
+       },
+       {
+        "t": "li",
+        "x": "Não cruze cães com displasia."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [22, 36, 67]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Ligamento do joelho rompido (cruzado)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O ligamento que firma o joelho rasga, por inteiro ou em parte. É muito comum no cão e acontece mais quando a articulação já estava enfraquecida."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Manca de uma pata de trás."
+       },
+       {
+        "t": "li",
+        "x": "Joelho inchado e dolorido."
+       },
+       {
+        "t": "li",
+        "x": "Dobra pouco a pata, às vezes com um estalo."
+       },
+       {
+        "t": "li",
+        "x": "Manca de repente e com muita dor: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Controle o peso."
+       },
+       {
+        "t": "li",
+        "x": "Se ele mancar, deixe em repouso e leve para avaliar: o joelho solto pode ferir a cartilagem."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [68]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Artrose",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A cartilagem da articulação se desgasta, e o osso passa a doer. Não é só de cão idoso: peso demais, displasia e lesões antigas adiantam o problema. Não tem cura, mas dá para controlar a dor e atrasar a piora."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Rígido ao levantar."
+       },
+       {
+        "t": "li",
+        "x": "Manca ou anda menos."
+       },
+       {
+        "t": "li",
+        "x": "Dificuldade em escada e para subir no sofá."
+       },
+       {
+        "t": "li",
+        "x": "Perde músculo."
+       },
+       {
+        "t": "li",
+        "x": "Fica irritado ou agressivo, de uma hora para outra."
+       },
+       {
+        "t": "li",
+        "x": "Manca de repente e com muita dor: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Controle o peso."
+       },
+       {
+        "t": "li",
+        "x": "Faça passeios leves, na guia, e natação."
+       },
+       {
+        "t": "li",
+        "x": "Use tapetes antiderrapantes e rampas."
+       },
+       {
+        "t": "li",
+        "x": "Nunca dê anti-inflamatório de gente."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [36, 69]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Convulsão e epilepsia",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A epilepsia sem causa aparente costuma começar entre 6 meses e 6 anos de idade. É mais comum em cães de raça, como Beagle, Border Collie, Boxer, Labrador e Golden Retriever. Convulsão também pode ser intoxicação ou outra doença, e só o veterinário descobre."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Cai, fica duro e mexe as patas como se pedalasse."
+       },
+       {
+        "t": "li",
+        "x": "Perde a consciência, baba, urina ou faz fezes."
+       },
+       {
+        "t": "li",
+        "x": "Movimentos repetidos só em uma parte do corpo, ou morder o ar."
+       },
+       {
+        "t": "li",
+        "x": "Depois, fica confuso e cansado."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Toda convulsão é caso de veterinário na hora, mesmo que passe sozinha."
+       },
+       {
+        "t": "li",
+        "x": "Durante a crise, afaste móveis, não ponha a mão na boca dele e marque o tempo."
+       },
+       {
+        "t": "li",
+        "x": "Crise com mais de 5 minutos, ou mais de uma em 24 horas, pode ameaçar a vida: vá ao pronto-socorro veterinário mais próximo."
+       },
+       {
+        "t": "li",
+        "x": "Se ele já toma remédio, não pare por conta própria."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [70]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Comportamento",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Ansiedade de separação",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O cão entra em pânico quando fica sozinho. Não é birra nem vingança. O pior costuma ser nos primeiros 15 a 30 minutos."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Late, uiva ou chora depois que você sai."
+       },
+       {
+        "t": "li",
+        "x": "Destrói portas, paredes ou a caixa de transporte."
+       },
+       {
+        "t": "li",
+        "x": "Faz xixi ou fezes dentro de casa depois que você sai."
+       },
+       {
+        "t": "li",
+        "x": "Fica agitado quando você se arruma para sair."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Acostume aos poucos: saia do cômodo, volte logo e vá aumentando o tempo."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha uma rotina previsível."
+       },
+       {
+        "t": "li",
+        "x": "Use treino com recompensa. Gritar, bater ou usar coleira de choque não resolve."
+       },
+       {
+        "t": "li",
+        "x": "Procure o veterinário: há tratamento, e outra doença pode causar sinais parecidos."
+       },
+       {
+        "t": "urg",
+        "nivel": "ATENÇAO",
+        "x": "Leve a um veterinário,o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [39, 71]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Disfunção cognitiva do cão idoso",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um envelhecimento do cérebro, parecido com o Alzheimer das pessoas. Estímulo e tratamento podem atrasar a piora, mas não desfazem o que já mudou."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Parece perdido dentro de casa."
+       },
+       {
+        "t": "li",
+        "x": "Troca o dia pela noite, anda e ofega à noite."
+       },
+       {
+        "t": "li",
+        "x": "Procura menos a família."
+       },
+       {
+        "t": "li",
+        "x": "Faz xixi ou fezes no lugar errado, quando antes acertava."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Mantenha passeios, brincadeiras e treinos leves na velhice."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha a rotina."
+       },
+       {
+        "t": "li",
+        "x": "Leve para avaliar: outras doenças podem parecer só velhice."
+       },
+       {
+        "t": "urg",
+        "nivel": "ATENÇAO",
+        "x": "Leve a um veterinário,o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [39, 71]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Chocolate: quanto mais escuro, pior; cacau em pó é o mais forte. Vômito, agitação, coração acelerado, tremor e convulsão, em geral de 6 a 12 horas depois."
+     },
+     {
+      "t": "li",
+      "x": "Uva e uva-passa: vômito em 6 a 12 horas e rins que podem parar em 1 a 3 dias, às vezes já nas primeiras 24 horas. A quantidade que faz mal varia muito."
+     },
+     {
+      "t": "li",
+      "x": "Xilitol (adoçante de chiclete, bala, pasta de amendoim e creme dental): o açúcar do sangue pode cair em 30 minutos, ou só de 12 a 18 horas depois, com fraqueza e convulsão. O fígado pode falhar depois."
+     },
+     {
+      "t": "li",
+      "x": "Macadâmia: vômito, fraqueza e tremor em até 12 horas."
+     },
+     {
+      "t": "li",
+      "x": "Massa de pão crua: cresce no estômago e produz álcool."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [72, 73, 74, 75]"
+     },
+     {
+      "t": "li",
+      "x": "Cebola e alho, crus, cozidos ou em pó: destroem as células vermelhas do sangue. Os sinais aparecem dias depois. O gato é o mais sensível. Sopa pronta e tempero em pó contam."
+     },
+     {
+      "t": "li",
+      "x": "Veneno de rato anticoagulante: o sangramento costuma aparecer só de 3 a 7 dias depois. Não espere o sinal para procurar ajuda."
+     },
+     {
+      "t": "li",
+      "x": "Comigo-ninguém-pode, jiboia (a planta), costela-de-adão, antúrio e copo-de-leite: dor e queimação na boca, com inchaço."
+     },
+     {
+      "t": "p",
+      "x": "Não provoque vômito em casa. Leve a embalagem ou uma foto da planta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [75, 76, 77, 78]"
+     }
+    ]
+   },
+   {
+    "titulo": "Vacinas e prevenção",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Essenciais no cão: cinomose, adenovírus (hepatite infecciosa) e parvovirose. A de leptospirose também é essencial onde a doença é comum e há vacina adequada."
+     },
+     {
+      "t": "li",
+      "x": "Filhote: as aplicações se repetem a cada 2 a 4 semanas, e a última deve ser com 16 semanas de idade ou mais. Antes disso, os anticorpos da mãe podem atrapalhar a vacina."
+     },
+     {
+      "t": "li",
+      "x": "Reforço a partir de 26 semanas de idade, sem esperar completar 1 ano."
+     },
+     {
+      "t": "li",
+      "x": "Raiva: o Ministério da Saúde manda vacinar cães e gatos a partir dos 3 meses. É grátis pelo SUS."
+     },
+     {
+      "t": "li",
+      "x": "Leishmaniose visceral: a coleira com inseticida faz parte da prevenção. Escolha com o veterinário, porque há produto de cão que faz mal a gato."
+     },
+     {
+      "t": "p",
+      "x": "O calendário de cada animal quem define é o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [13, 14, 79]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dar remédio de gente por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Usar no gato da casa o antipulgas do cão."
+     },
+     {
+      "t": "li",
+      "x": "Coleira no pescoço de cão de focinho curto, como o Shih Tzu: prefira peitoral, e evite calor, umidade e esforço."
+     },
+     {
+      "t": "li",
+      "x": "Uma refeição grande por dia, comida depressa, em cão grande de peito fundo: são fatores de risco para o estômago torcido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 44, 45, 80]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Viagem dentro do Brasil: cão e gato não precisam de GTA. É obrigatório levar atestado de saúde assinado por veterinário com CRMV. Confira também o que a empresa de transporte pede."
+     },
+     {
+      "t": "li",
+      "x": "Maus-tratos a cão ou gato: reclusão de 2 a 5 anos, multa e proibição da guarda (Lei 9.605/1998, art. 32, § 1º-A, incluído pela Lei 14.064/2020)."
+     },
+     {
+      "t": "li",
+      "x": "Cirurgias proibidas na prática veterinária: cortar cauda, orelha ou cordas vocais de cães e arrancar as unhas de gatos (Resolução CFMV 1.027/2013). Aparar a ponta da unha pode."
+     },
+     {
+      "t": "li",
+      "x": "Raiva no animal: aviso imediato ao serviço veterinário oficial, já na suspeita. Qualquer cidadão deve avisar (IN MAPA 50/2013)."
+     },
+     {
+      "t": "li",
+      "x": "Leishmaniose, leptospirose e toxoplasmose no animal: a IN 50/2013 prevê aviso mensal dos casos confirmados."
+     },
+     {
+      "t": "li",
+      "x": "Na pessoa: raiva é de notificação imediata; leishmaniose visceral, leptospirose e esporotricose também são de notificação obrigatória. Quem notifica é o serviço de saúde."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [81, 82, 83, 84, 85]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados com as pessoas da casa",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Mordida ou arranhão: lave na hora com bastante água e sabão e procure o serviço de saúde o mais rápido possível, por causa da raiva."
+     },
+     {
+      "t": "li",
+      "x": "Gato com ferida que não fecha: pode ser esporotricose. Separe o animal em lugar seguro, use luva e leve ao veterinário. Tem tratamento, e abandonar espalha o fungo."
+     },
+     {
+      "t": "li",
+      "x": "Gestante e toxoplasmose: peça a outra pessoa para trocar a areia do gato; se não der, use luva descartável e lave as mãos. Mantenha o gato dentro de casa e não dê carne crua."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [86, 87, 88]"
+     }
+    ]
+   },
+   {
+    "titulo": "Raças com predisposição",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pastor Alemão: entre as raças mais atingidas pelo estômago torcido; risco maior de parvovirose; falha de fechamento de um osso do cotovelo."
+     },
+     {
+      "t": "li",
+      "x": "Labrador e Golden Retriever: displasia do cotovelo, que aparece no cão jovem. A displasia do quadril é comum em cães grandes."
+     },
+     {
+      "t": "li",
+      "x": "Shih Tzu: síndrome do focinho curto (vias aéreas estreitas)."
+     },
+     {
+      "t": "li",
+      "x": "Vira-lata (SRD): não achamos fonte com doença própria. Valem as doenças dos outros subnichos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8, 9, 44, 89, 90]"
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. MSD VETERINARY MANUAL. Normal rectal temperature ranges (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/normal-rectal-temperature-ranges. Acesso em: 16 dez. 2026.",
+   "2. MSD VETERINARY MANUAL. Resting heart rates (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/resting-heart-rates. Acesso em: 16 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Pets Get Heart Disease Too. Disponível em: https://www.vet.cornell.edu/pets-get-heart-disease-too. Acesso em: 17 dez. 2026.",
+   "4. MSD VETERINARY MANUAL. Features of the reproductive cycle (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/features-of-the-reproductive-cycle. Acesso em: 16 dez. 2026.",
+   "5. MSD VETERINARY MANUAL. Initial triage and resuscitation of small animal emergency patients. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/emergency-medicine-and-critical-care/evaluation-and-initial-treatment-of-small-animal-emergency-patients/initial-triage-and-resuscitation-of-small-animal-emergency-patients. Acesso em: 16 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. When to see a veterinarian (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/when-to-see-a-veterinarian. Acesso em: 16 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Lower Urinary Tract Disease. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease. Acesso em: 17 dez. 2026.",
+   "8. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026.",
+   "9. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Parvovirus: Transmission to treatment. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/parvovirus-transmission-treatment. Acesso em: 17 dez. 2026.",
+   "10. MSD VETERINARY MANUAL. Management of the Neonate in Dogs and Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/management-of-the-neonate/management-of-the-neonate-in-dogs-and-cats. Acesso em: 17 dez. 2026.",
+   "11. NC STATE VETERINARY HOSPITAL. How to feed and support a stray puppy. Disponível em: https://hospital.cvm.ncsu.edu/services/small-animals/nutrition/how-to-feed-and-support-a-stray-puppy/. Acesso em: 17 dez. 2026.",
+   "12. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. How long should puppies stay with their mother? Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/how-long-should-puppies-stay-their-mother. Acesso em: 17 dez. 2026.",
+   "13. SQUIRES, R. A. et al. 2024 guidelines for the vaccination of dogs and cats. World Small Animal Veterinary Association (WSAVA). Journal of Small Animal Practice, 2024. Disponível em: https://wsava.org/wp-content/uploads/2024/04/WSAVA-Vaccination-guidelines-2024.pdf. Acesso em: 16 dez. 2026.",
+   "14. BRASIL. Ministério da Saúde. Campanha Nacional de Vacinação contra a Raiva 2025 (cartaz). Disponível em: https://www.gov.br/saude/pt-br/campanhas-da-saude/2025/vacina-contra-a-raiva/acesse-as-pecas/cartaz-horizontal-campanha-nacional-da-vacina-contra-a-raiva-64cmx46cm.pdf. Acesso em: 16 dez. 2026.",
+   "15. MSD VETERINARY MANUAL. Puppy Care. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/routine-care-of-dogs/puppy-care. Acesso em: 17 dez. 2026.",
+   "16. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Canine distemper virus. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/canine-distemper-virus. Acesso em: 17 dez. 2026.",
+   "17. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Canine leptospirosis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/canine-leptospirosis. Acesso em: 17 dez. 2026.",
+   "18. MSD VETERINARY MANUAL. Rabies in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/brain-spinal-cord-and-nerve-disorders-of-dogs/rabies-in-dogs. Acesso em: 17 dez. 2026.",
+   "19. CREEVY, K. E. et al. 2019 AAHA canine life stage guidelines. American Animal Hospital Association. Disponível em: https://www.aaha.org/wp-content/uploads/2019/10/2019-aaha-canine-life-stage-guidelines-final.pdf. Acesso em: 17 dez. 2026.",
+   "20. MSD VETERINARY MANUAL. Routine Health Care of Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/routine-care-and-breeding-of-dogs/routine-health-care-of-dogs. Acesso em: 17 dez. 2026.",
+   "21. MSD VETERINARY MANUAL. Feeding Practices in Small Animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/feeding-practices-in-small-animals. Acesso em: 17 dez. 2026.",
+   "22. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Canine hip dysplasia (CHD). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/canine-hip-dysplasia-chd. Acesso em: 17 dez. 2026.",
+   "23. AMERICAN VETERINARY SOCIETY OF ANIMAL BEHAVIOR (AVSAB). Position statement on humane dog training, 2021. Disponível em: https://indoorpet.osu.edu/sites/default/files/imce/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf. Acesso em: 17 dez. 2026.",
+   "24. MSD VETERINARY MANUAL. Dental Development of Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/en/dog-owners/digestive-disorders-of-dogs/dental-development-of-dogs. Acesso em: 17 dez. 2026.",
+   "25. UNIVERSITY OF ILLINOIS COLLEGE OF VETERINARY MEDICINE. Brushing is best for pet dental health. Disponível em: https://vetmed.illinois.edu/pet-health-columns/brushing-is-best-for-pet-dental-health/. Acesso em: 17 dez. 2026.",
+   "26. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Mammary cancer. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/mammary-cancer. Acesso em: 17 dez. 2026.",
+   "27. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Pyometra. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/pyometra. Acesso em: 17 dez. 2026.",
+   "28. MSD VETERINARY MANUAL. Flea Allergy Dermatitis in Dogs and Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/flea-allergy-dermatitis-in-dogs-and-cats. Acesso em: 17 dez. 2026.",
+   "29. MSD VETERINARY MANUAL. Blood Parasites of Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/blood-disorders-of-dogs/blood-parasites-of-dogs. Acesso em: 17 dez. 2026.",
+   "30. MSD VETERINARY MANUAL. Gastrointestinal Parasites of Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/gastrointestinal-parasites-of-dogs. Acesso em: 17 dez. 2026.",
+   "31. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Heatstroke: A medical emergency. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/heatstroke-medical-emergency. Acesso em: 17 dez. 2026.",
+   "32. CLINE, M. G. et al. 2021 AAHA nutrition and weight management guidelines for dogs and cats. American Animal Hospital Association. Disponível em: https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/new-2021-aaha-nutrition-and-weight-management-guidelines-with-ref.pdf. Acesso em: 17 dez. 2026.",
+   "33. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Re-evaluating your dog’s diet. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/re-evaluating-your-dogs-diet. Acesso em: 17 dez. 2026.",
+   "34. ABREU, A. P. M.; ROIER, E. C. R.; SANTOS FILHO, M. (org.). Anais da III Mostra de Trabalhos Científicos do Encontro Acadêmico da Medicina Veterinária. Vassouras: Editora da Universidade de Vassouras, 2026. Disponível em: https://editora.univassouras.edu.br/index.php/PT/pt_BR/issue/download/457/34#page=47. Acesso em: 17 dez. 2026.",
+   "35. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Raw foods for dogs: Evidence-based advice from the Riney Canine Health Center. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/raw-foods-dogs-evidence-based-advice-riney-canine-health-center. Acesso em: 17 dez. 2026.",
+   "36. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Osteoarthritis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/osteoarthritis. Acesso em: 17 dez. 2026.",
+   "37. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Pet Loss Resources and Support. Disponível em: https://www.vet.cornell.edu/impact/community-impact/pet-loss-resources-and-support. Acesso em: 17 dez. 2026.",
+   "38. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Recognizing pain in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/recognizing-pain-dogs. Acesso em: 17 dez. 2026.",
+   "39. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Anxious behavior: How to help your dog cope with unsettling situations. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/anxious-behavior-how-help-your-dog-cope-unsettling-situations. Acesso em: 17 dez. 2026.",
+   "40. MSD VETERINARY MANUAL. Normal Social Behavior in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs. Acesso em: 17 dez. 2026.",
+   "41. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Obesity and weight loss in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/obesity-and-weight-loss-dogs. Acesso em: 17 dez. 2026.",
+   "42. PAULI, A. M. et al. Effects of the application of neck pressure by a collar or harness on intraocular pressure in dogs. Journal of the American Animal Hospital Association. Disponível em: https://banshockcollars.ca/pdf/EFFECTS-OF-THE-APPLICATION-OF-NECK-PRESSURE-BY-A-COLLAR-OR-HARNESS-ON-INTRAOCULAR-PRESSURE-IN-DOGS.pdf. Acesso em: 17 dez. 2026.",
+   "43. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Tracheal collapse. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/tracheal-collapse. Acesso em: 17 dez. 2026.",
+   "44. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Brachycephalic Obstructive Airway Syndrome (BOAS). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/brachycephalic-obstructive-airway-syndrome-boas. Acesso em: 17 dez. 2026.",
+   "45. MSD VETERINARY MANUAL. Toxicoses from human analgesics in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals. Acesso em: 16 dez. 2026.",
+   "46. MSD VETERINARY MANUAL. Canine Distemper (Hardpad Disease). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/canine-distemper-hardpad-disease. Acesso em: 17 dez. 2026.",
+   "47. SANTA CATARINA. Diretoria de Vigilância Epidemiológica. Leishmaniose visceral canina. Disponível em: https://dive.saude.sc.gov.br/index.php/doencas-e-agravos/leishmaniose-visceral-canina. Acesso em: 17 dez. 2026.",
+   "48. SÃO PAULO (Município). Secretaria Municipal da Saúde. Leishmaniose visceral. Disponível em: https://prefeitura.sp.gov.br/web/saude/w/vigilancia_em_saude/controle_de_zoonoses/programa_saude_animal/258198. Acesso em: 17 dez. 2026.",
+   "49. MSD VETERINARY MANUAL. Leishmaniosis (Visceral Leishmaniasis) in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/leishmaniosis-visceral-leishmaniasis-in-dogs. Acesso em: 17 dez. 2026.",
+   "50. MSD VETERINARY MANUAL. Ehrlichiosis and Related Infections in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/ehrlichiosis-and-related-infections-in-dogs. Acesso em: 17 dez. 2026.",
+   "51. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. The risks of kennel cough. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/risks-kennel-cough. Acesso em: 17 dez. 2026.",
+   "52. MSD VETERINARY MANUAL. Heartworm Disease in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/heart-and-blood-vessel-disorders-of-dogs/heartworm-disease-in-dogs. Acesso em: 17 dez. 2026.",
+   "53. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Giardia in dogs: Infection, treatment and prevention. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/giardia-dogs-infection-treatment-and-prevention. Acesso em: 17 dez. 2026.",
+   "54. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Atopic dermatitis (atopy). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/atopic-dermatitis-atopy. Acesso em: 17 dez. 2026.",
+   "55. MSD VETERINARY MANUAL. Mite Infestation (Mange, Acariasis, Scabies) in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/mite-infestation-mange-acariasis-scabies-in-dogs. Acesso em: 17 dez. 2026.",
+   "56. MSD VETERINARY MANUAL. Ringworm (Dermatophytosis) in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/ringworm-dermatophytosis-in-dogs. Acesso em: 17 dez. 2026.",
+   "57. MSD VETERINARY MANUAL. Ear Infections and Otitis Externa in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/ear-disorders-of-dogs/ear-infections-and-otitis-externa-in-dogs. Acesso em: 17 dez. 2026.",
+   "58. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Gastric dilatation volvulus (GDV) or “bloat”. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat. Acesso em: 17 dez. 2026.",
+   "59. MSD VETERINARY MANUAL. Pancreatitis and Other Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/en/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "60. MSD VETERINARY MANUAL. Dental Disorders of Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/dental-disorders-of-dogs. Acesso em: 17 dez. 2026.",
+   "61. MSD VETERINARY MANUAL. Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "62. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypothyroidism. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hypothyroidism. Acesso em: 17 dez. 2026.",
+   "63. MSD VETERINARY MANUAL. Disorders of the Pituitary Gland in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pituitary-gland-in-dogs. Acesso em: 17 dez. 2026.",
+   "64. MSD VETERINARY MANUAL. Disorders of the Adrenal Glands in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-adrenal-glands-in-dogs. Acesso em: 17 dez. 2026.",
+   "65. MSD VETERINARY MANUAL. Chronic Kidney Disease in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/kidney-and-urinary-tract-disorders-of-dogs/chronic-kidney-disease-in-dogs. Acesso em: 17 dez. 2026.",
+   "66. MSD VETERINARY MANUAL. Mammary (Breast) Tumors in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/reproductive-disorders-of-dogs/mammary-breast-tumors-in-dogs. Acesso em: 17 dez. 2026.",
+   "67. MSD VETERINARY MANUAL. Hip Dysplasia. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/hip-dysplasia. Acesso em: 17 dez. 2026.",
+   "68. MSD VETERINARY MANUAL. Other Joint Disorders in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/other-joint-disorders-in-dogs. Acesso em: 17 dez. 2026.",
+   "69. MSD VETERINARY MANUAL. Osteoarthritis (Degenerative Joint Disease). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/osteoarthritis-degenerative-joint-disease. Acesso em: 17 dez. 2026.",
+   "70. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Idiopathic epilepsy in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/idiopathic-epilepsy-dogs. Acesso em: 17 dez. 2026.",
+   "71. MSD VETERINARY MANUAL. Behavior Problems in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs. Acesso em: 17 dez. 2026.",
+   "72. MSD VETERINARY MANUAL. Food hazards. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/special-pet-topics/poisoning/food-hazards. Acesso em: 16 dez. 2026.",
+   "73. MSD VETERINARY MANUAL. Chocolate toxicosis in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals. Acesso em: 16 dez. 2026.",
+   "74. MSD VETERINARY MANUAL. Grape, raisin, and tamarind toxicosis in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs. Acesso em: 16 dez. 2026.",
+   "75. MSD VETERINARY MANUAL. Xylitol toxicosis in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs. Acesso em: 16 dez. 2026.",
+   "76. MSD VETERINARY MANUAL. Garlic and onion (Allium spp) toxicosis in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals. Acesso em: 16 dez. 2026.",
+   "77. MSD VETERINARY MANUAL. Anticoagulant rodenticide poisoning in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/rodenticide-poisoning/anticoagulant-rodenticide-poisoning-in-animals. Acesso em: 16 dez. 2026.",
+   "78. MSD VETERINARY MANUAL. Houseplants and ornamentals toxic to animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals. Acesso em: 16 dez. 2026.",
+   "79. BRASIL. Ministério da Saúde. Zoonoses. Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/z/zoonoses. Acesso em: 16 dez. 2026.",
+   "80. MSD VETERINARY MANUAL. Plant-derived insecticide toxicosis in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/plant-derived-insecticide-toxicosis-in-animals. Acesso em: 16 dez. 2026.",
+   "81. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "82. BRASIL. Presidência da República. Lei nº 14.064, de 29 de setembro de 2020. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14064.htm. Acesso em: 16 dez. 2026.",
+   "83. CONSELHO FEDERAL DE MEDICINA VETERINÁRIA (CFMV). Resolução CFMV nº 1.027, de 10 de maio de 2013. Disponível em: https://manual.cfmv.gov.br/arquivos/resolucao/1027.pdf. Acesso em: 16 dez. 2026.",
+   "84. BRASIL. Ministério da Agricultura e Pecuária. Instrução Normativa nº 50, de 24 de setembro de 2013. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "85. BRASIL. Ministério da Saúde. Portaria GM/MS nº 10.175, de 26 de janeiro de 2026 (lista de notificação compulsória). Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10175_26_01_2026.html. Acesso em: 16 dez. 2026.",
+   "86. BRASIL. Ministério da Saúde. Raiva. Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/r/raiva. Acesso em: 16 dez. 2026.",
+   "87. BRASIL. Ministério da Saúde. Esporotricose humana: perguntas frequentes. Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esporotricose-humana/faq/faq. Acesso em: 16 dez. 2026.",
+   "88. CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC). People at increased risk for toxoplasmosis. Disponível em: https://www.cdc.gov/toxoplasmosis/risk-factors/. Acesso em: 16 dez. 2026.",
+   "89. MSD VETERINARY MANUAL. Elbow dysplasia in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/musculoskeletal-system/arthropathies-and-related-disorders-in-small-animals/elbow-dysplasia-in-dogs. Acesso em: 16 dez. 2026.",
+   "90. MSD VETERINARY MANUAL. Hip dysplasia in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/musculoskeletal-system/arthropathies-and-related-disorders-in-small-animals/hip-dysplasia-in-dogs. Acesso em: 16 dez. 2026."
+  ],
+  "nome": "Cães (geral)"
+ },
+ "gatos-geral": {
+  "titulo": "Gatos (geral)",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Guia geral do gato: sinais vitais, urgências, filhote, adulto e idoso, doenças mais comuns, tóxicos, vacinas e leis.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Guia geral do gato: sinais vitais, urgências, filhote, adulto e idoso, doenças mais comuns, tóxicos, vacinas e leis."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cat_March_2010-1a.jpg/960px-Cat_March_2010-1a.jpg",
+    "x": "Gato jovem rajado.",
+    "credito": "Foto: Alvesgaspar, CC BY-SA 3.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sinais vitais normais",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Temperatura retal: de 38,1 °C a 39,2 °C."
+     },
+     {
+      "t": "li",
+      "x": "Coração em repouso: de 120 a 140 batimentos por minuto."
+     },
+     {
+      "t": "li",
+      "x": "Respiração em repouso: de 15 a 30 por minuto. Acima de 35, procure o veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Maturidade: gata de 4 a 12 meses."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva: rosa. Branca ou pálida pode ser anemia ou choque; azulada, falta de oxigênio; amarela, problema no fígado ou no sangue."
+     },
+     {
+      "t": "li",
+      "x": "Enchimento capilar: aperte a gengiva e solte. A cor volta em 1 a 2 segundos. Mais que 2 indica circulação ruim."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Urgente ou pode esperar",
+    "blocos": [
+     {
+      "t": "rot",
+      "x": "Leve ao veterinário na hora:"
+     },
+     {
+      "t": "li",
+      "x": "Falta de ar, engasgo, gengiva azulada ou branca."
+     },
+     {
+      "t": "li",
+      "x": "Convulsão, desmaio, fraqueza extrema ou andar cambaleando."
+     },
+     {
+      "t": "li",
+      "x": "Atropelamento, queda, osso quebrado, mordida, queimadura, sangramento forte."
+     },
+     {
+      "t": "li",
+      "x": "Faz força e não consegue urinar ou defecar. No gato, sobretudo no macho, a uretra entupida é emergência absoluta."
+     },
+     {
+      "t": "li",
+      "x": "Urina com sangue, ou dor para urinar."
+     },
+     {
+      "t": "li",
+      "x": "Mancar de repente e com muita dor."
+     },
+     {
+      "t": "li",
+      "x": "Temperatura acima de 40,5 °C."
+     },
+     {
+      "t": "li",
+      "x": "Diarreia com sangue, com cheiro muito forte ou que não para; fezes pretas."
+     },
+     {
+      "t": "li",
+      "x": "24 horas sem comer ou beber."
+     },
+     {
+      "t": "li",
+      "x": "Comeu algo da lista de tóxicos, mesmo sem sinal nenhum."
+     },
+     {
+      "t": "rot",
+      "x": "Procure o veterinário em até 24 horas:"
+     },
+     {
+      "t": "li",
+      "x": "Vômito ou diarreia há mais de 24 horas, mancar há mais de 24 horas, olho fechado ou turvo, muita sede, coceira, caroço que não dói, perda ou ganho brusco de peso."
+     },
+     {
+      "t": "p",
+      "x": "Pode marcar com calma, se o animal está bem: vacina, controle de vermes e consulta de rotina."
+     },
+     {
+      "t": "p",
+      "x": "Na dúvida, ligue para o veterinário: só ele avalia se dá para esperar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Filhotes",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Recém-nascido: calor, peso e mamada",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Até 4 semanas de vida, o gatinho não consegue controlar a própria temperatura."
+       },
+       {
+        "t": "li",
+        "x": "Temperatura do lugar onde ele fica: de 29 °C a 32 °C na 1ª semana, perto de 27 °C na 2ª e na 3ª, e de 21 °C a 24 °C na 4ª."
+       },
+       {
+        "t": "li",
+        "x": "Temperatura do corpo: de 35 °C a 37,2 °C na 1ª semana, de 36,1 °C a 37,8 °C na 2ª e na 3ª, e de 37,2 °C a 38,3 °C na 4ª."
+       },
+       {
+        "t": "li",
+        "x": "Prefira calor vindo de cima, como uma lâmpada própria a uma distância segura. Almofada térmica pode queimar, porque o recém-nascido não consegue sair de perto."
+       },
+       {
+        "t": "li",
+        "x": "Colostro: é o primeiro leite da mãe e leva a defesa contra doenças. Ele precisa mamar nas primeiras horas, porque em até 24 horas o intestino deixa de aproveitar essa defesa."
+       },
+       {
+        "t": "li",
+        "x": "Peso: nasce com 90 a 100 gramas e ganha de 50 a 100 gramas por semana. No 1º dia ele pode perder um pouco, até 10 %. Pese todo dia nas 2 primeiras semanas e depois a cada 3 dias, até 1 mês."
+       },
+       {
+        "t": "li",
+        "x": "Os olhos abrem entre 7 e 10 dias."
+       },
+       {
+        "t": "li",
+        "x": "Recém-nascido gelado não deve ser alimentado antes de aquecer, e o aquecimento tem de ser devagar. Leve ao veterinário na hora."
+       },
+       {
+        "t": "li",
+        "x": "Vá ao veterinário na hora se ele não mama, está gelado, chora sem parar, não ganha peso, vomita, tem diarreia que não passa, barriga inchada ou dificuldade para respirar. Nessa idade a piora é rápida."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [8, 9, 10]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Gatinho sem mãe",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Procure um veterinário já no primeiro dia: ele define a quantidade e ensina a alimentar."
+       },
+       {
+        "t": "li",
+        "x": "Use leite substituto próprio para gatinho. O industrializado é melhor do que a receita caseira."
+       },
+       {
+        "t": "li",
+        "x": "No começo é a mãe que estimula o gatinho a fazer xixi e cocô. Sem ela, alguém precisa fazer isso: peça ao veterinário para mostrar. A partir de 2 semanas ele começa a fazer sozinho."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [8, 10]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Desmame e hora de sair da mãe",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "O desmame acontece entre 5 e 8 semanas."
+       },
+       {
+        "t": "li",
+        "x": "A melhor época para ir para a casa nova é entre 8 e 14 semanas. Brincando com os irmãos ele aprende a conviver."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [10]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Primeiras vacinas",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Essenciais: panleucopenia, herpesvírus e calicivírus, que costumam vir na mesma vacina."
+       },
+       {
+        "t": "li",
+        "x": "Panleucopenia: protege contra um vírus que mata filhotes. Herpesvírus e calicivírus: diminuem a gravidade da gripe do gato."
+       },
+       {
+        "t": "li",
+        "x": "Começam entre 6 e 8 semanas e se repetem a cada 3 a 4 semanas. A última deve ser com 16 semanas ou mais, e há um reforço a partir das 26 semanas (6 meses). O calendário é do veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Raiva: a partir dos 3 meses, de graça pelo SUS."
+       },
+       {
+        "t": "li",
+        "x": "Leucemia felina: onde a doença é comum, a vacina é considerada essencial para o gato com menos de 1 ano. Antes, faça o teste. Pergunte ao veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Até completar as vacinas, deixe longe de gato sem vacina."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [11, 12, 13, 14]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Vermífugo e pulga",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Vermes são tão comuns em gatinhos, pela placenta e pelo leite da mãe, que muitos veterinários tratam todos. Produto escolhido e dose definida pelo veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Leve as fezes para exame nas consultas."
+       },
+       {
+        "t": "li",
+        "x": "Contra pulga e carrapato, só produto liberado para gatinho. Antipulgas de cão pode matar o gato."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [14, 15]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Alimentação do filhote",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Ração completa de filhote até a fase adulta, entre 9 e 12 meses."
+       },
+       {
+        "t": "li",
+        "x": "Depois do desmame e até 6 meses, em geral 3 refeições por dia. De 6 meses a 1 ano, 2 por dia. Antes do desmame ele mama muitas vezes ao dia e não pode ficar em jejum."
+       },
+       {
+        "t": "li",
+        "x": "Ofereça sabores e texturas diferentes desde cedo, para ele não ficar enjoado quando adulto."
+       },
+       {
+        "t": "li",
+        "x": "Não dê leite de vaca: muitos gatos não digerem e têm diarreia."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [14, 16, 17, 18]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Convivência",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "A fase mais importante vai de 2 a 7 semanas. Gatinho que tem contato bom com pessoas nessa idade costuma ser mais sociável."
+       },
+       {
+        "t": "li",
+        "x": "Ele precisa conviver com pessoas antes de 10 a 12 semanas."
+       },
+       {
+        "t": "li",
+        "x": "Não brinque com a mão: use varinha ou bolinha. Acostume cedo com escova, corte de unha e consulta."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [10, 13, 14]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Caixa de areia",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Entre 2 e 7 semanas ele já começa a usar a areia. Use caixa de borda baixa, sem tampa."
+       },
+       {
+        "t": "li",
+        "x": "A maioria prefere areia fina e sem perfume."
+       },
+       {
+        "t": "li",
+        "x": "Uma caixa por gato e mais uma, em lugar calmo, longe da comida e da água. Limpe pelo menos uma vez por dia."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [10, 13, 19]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Castração: quando e por quê",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Converse com o veterinário para castrar até os 5 meses, antes do primeiro cio. A gata pode engravidar já aos 4 meses."
+       },
+       {
+        "t": "li",
+        "x": "Tumor de mama: gatas castradas antes dos 6 meses tiveram risco 91 % menor; antes de 1 ano, 86 % menor. Cerca de 85 % dos cânceres de mama da gata são de um tipo maligno que se espalha."
+       },
+       {
+        "t": "li",
+        "x": "Também previne a infecção do útero (piometra), os tumores do útero e dos ovários e, no macho, o tumor do testículo."
+       },
+       {
+        "t": "li",
+        "x": "No macho, diminui o xixi na parede, as fugas e as brigas."
+       },
+       {
+        "t": "li",
+        "x": "Gatos castrados cedo e acompanhados por até 3 anos não tiveram prejuízo. Ainda falta acompanhamento mais longo."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [20, 21, 22, 23]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Adultos",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "A partir de que idade",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Por volta de 1 ano."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [14, 16]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Consultas e vacinas",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Pelo menos uma consulta completa por ano. O gato é mestre em esconder doença."
+       },
+       {
+        "t": "li",
+        "x": "Panleucopenia, herpesvírus e calicivírus: depois do esquema de filhote e do reforço dos 6 meses a 1 ano, costuma ser a cada 3 anos. Para o gato que fica em hotel ou corre mais risco, o veterinário pode encurtar."
+       },
+       {
+        "t": "li",
+        "x": "Raiva: vacine sempre, mesmo o gato que não sai. Siga a campanha da sua cidade e o calendário do veterinário."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [11, 13, 24, 25]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Parasitas: como perceber",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Pulga: coceira, falha no pelo e pontinhos pretos, que são as fezes dela. Gato que se lambe demais pode estar com pulga."
+       },
+       {
+        "t": "li",
+        "x": "Verme: vômito e diarreia. Na tênia, pedacinhos parecidos com grão de arroz, ou com gergelim quando secos, nas fezes ou perto do rabo. Muitas vezes não há sinal."
+       },
+       {
+        "t": "li",
+        "x": "Mesmo o gato que nunca sai precisa de prevenção o ano todo."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [26, 27, 28, 29]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Casa do gato",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Dentro de casa é mais seguro. Na rua ele corre mais risco de doença, parasita, atropelamento e briga."
+       },
+       {
+        "t": "li",
+        "x": "Para tomar ar: um espaço externo fechado, de onde ele não fuja, ou passeio com peitoral e guia."
+       },
+       {
+        "t": "li",
+        "x": "Ele precisa de lugar alto para subir, esconderijo, arranhador firme e caixas para explorar."
+       },
+       {
+        "t": "li",
+        "x": "Arranhar é normal e faz bem. Descubra se ele prefere tecido, madeira, em pé ou deitado, e premie quando usar o lugar certo. Nunca mande arrancar as unhas: é proibido."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [13, 19, 30]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Alimentação",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "O gato é carnívoro de verdade: precisa de nutrientes que só existem em alimento de origem animal. Não faça dieta vegetariana."
+       },
+       {
+        "t": "li",
+        "x": "Uma ou duas refeições por dia para a maioria, com porção medida. Comida à vontade pode engordar alguns gatos."
+       },
+       {
+        "t": "li",
+        "x": "Ração seca ou úmida, desde que completa para a idade. A úmida tem perto de 75 % de água e ajuda quem bebe pouco."
+       },
+       {
+        "t": "li",
+        "x": "Petisco: no máximo 10 % das calorias do dia."
+       },
+       {
+        "t": "li",
+        "x": "Comida natural, só com receita de um veterinário nutrólogo. Receita da internet costuma ter falta de nutrientes."
+       },
+       {
+        "t": "li",
+        "x": "Não dê carne crua, leite nem peixe em lata de gente."
+       },
+       {
+        "t": "li",
+        "x": "Parou de comer: procure o veterinário imediatamente. A falta de comida pode juntar gordura no fígado e ameaçar a vida. Nunca faça jejum para emagrecer."
+       },
+       {
+        "t": "li",
+        "x": "Comida e água longe da caixa de areia, com água limpa e fresca o tempo todo."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [16, 17, 31, 32, 33]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Peso",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Dá para sentir as costelas e ver a cintura? Se não, fale com o veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Comparado ao gato no peso ideal, o que está acima do peso tem 4,5 vezes mais chance de ter diabetes, e o obeso tem 7 vezes mais chance de precisar de veterinário por mancar."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [16, 17]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Tristeza, ansiedade e estresse",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Gato gosta de rotina. Mudança de casa, de horário, chegada ou perda de outro bicho podem mexer com ele."
+       },
+       {
+        "t": "li",
+        "x": "Sinais: se esconder, comer menos, se lamber até falhar o pelo e fazer xixi fora da caixa."
+       },
+       {
+        "t": "li",
+        "x": "Não conclua sozinho que é tristeza: dor e doença dão os mesmos sinais. Leve ao veterinário primeiro. Faz força e não sai xixi: é emergência, vá na hora."
+       },
+       {
+        "t": "li",
+        "x": "O que ajuda: mudar aos poucos, manter os horários, levar a caminha dele para a casa nova, dar lugar alto para se refugiar e brincar todo dia. Não castigue."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [27, 30, 33, 34]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Brincar todo dia",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "De 10 a 15 minutos por dia já ajudam: varinha, bolinha, caixa de papelão."
+       },
+       {
+        "t": "li",
+        "x": "Parte da comida pode ir em brinquedo que solta ração. Isso imita a caça."
+       },
+       {
+        "t": "li",
+        "x": "Mais de um gato: separe potes, caixas e camas em lugares diferentes."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [16, 27, 30]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Pelo, unhas e dentes",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Escove o pelo com frequência: ele engole menos pelo e tem menos bola de pelo."
+       },
+       {
+        "t": "li",
+        "x": "Corte a ponta das unhas. Peça ao veterinário para ensinar."
+       },
+       {
+        "t": "li",
+        "x": "Escove os dentes todo dia, com pasta de gato. A de gente faz mal. Se a gengiva está vermelha ou sangra, passe antes no veterinário, porque escovar pode doer. Entre 50 % e 90 % dos gatos com mais de 4 anos têm algum problema nos dentes."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [13, 35]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Seniors (idosos)",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "A partir de que idade",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "A partir de 10 anos. As mudanças do corpo podem começar entre 7 e 10."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 25]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Consultas",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "A cada 6 meses. O veterinário pode pedir exames de sangue, de urina e de fezes pelo menos uma vez por ano."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [25, 36]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Não é só velhice",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Qualquer mudança de saúde ou de comportamento merece consulta sem demora. Olhe principalmente:"
+       },
+       {
+        "t": "li",
+        "x": "Emagrecer; beber e urinar mais."
+       },
+       {
+        "t": "li",
+        "x": "Deixar de pular, de se limpar ou de usar a caixa de areia."
+       },
+       {
+        "t": "li",
+        "x": "Miar muito, andar sem rumo ou parecer perdido."
+       },
+       {
+        "t": "li",
+        "x": "Dificuldade para comer, mau hálito ou baba."
+       },
+       {
+        "t": "li",
+        "x": "Respiração acima de 35 vezes por minuto em repouso: procure o veterinário. Falta de ar: vá na hora."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [25, 35, 37]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Alimentação",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Muitos gatos idosos têm dificuldade para manter o peso e podem digerir pior a gordura e a proteína. Emagrecer também pode ser doença: pese sempre e leve ao veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Água fácil e em mais de um lugar. Misturar ração úmida ajuda."
+       },
+       {
+        "t": "li",
+        "x": "Dieta para rim ou para diabetes: escolha com o veterinário."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [9, 16, 37]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Casa adaptada",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Caixa de areia de borda bem baixa, uma em cada andar."
+       },
+       {
+        "t": "li",
+        "x": "Degrau ou rampa firme, com carpete, até o lugar preferido."
+       },
+       {
+        "t": "li",
+        "x": "Cama quente, longe de vento. Cuidado com calor que queima."
+       },
+       {
+        "t": "li",
+        "x": "Uma luz fraca à noite ajuda quem enxerga mal."
+       },
+       {
+        "t": "li",
+        "x": "Escove mais e confira as unhas toda semana: ele pode usar menos o arranhador."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [19, 25, 37]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "O que evitar",
+      "blocos": [
+       {
+        "t": "li",
+        "x": "Trazer um filhote agitado para animar o gato idoso."
+       },
+       {
+        "t": "li",
+        "x": "Mudança brusca de casa, de móveis ou de rotina."
+       },
+       {
+        "t": "li",
+        "x": "Remédio de gente. O paracetamol pode matar o gato. Se ele tomou, vá ao veterinário na hora, mesmo sem sinal."
+       },
+       {
+        "t": "li",
+        "x": "Esperar para ver. O gato pode esconder a doença até ela estar avançada."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [25, 37, 38]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Doenças transmissíveis",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Panleucopenia",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um vírus muito contagioso que ataca o intestino e a defesa do corpo. Muitas vezes mata, principalmente filhotes com menos de 5 meses. O vírus pode durar mais de um ano no ambiente."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Febre, desânimo e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Vômito e, às vezes, diarreia."
+       },
+       {
+        "t": "li",
+        "x": "Desidratação: olhos fundos e gengiva seca."
+       },
+       {
+        "t": "li",
+        "x": "Fica parado perto da água, mas bebe pouco."
+       },
+       {
+        "t": "li",
+        "x": "Morte repentina em filhote."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vacine e complete as vacinas do filhote."
+       },
+       {
+        "t": "li",
+        "x": "Separe o gato doente. Quem se recupera ainda pode eliminar o vírus por até 6 semanas."
+       },
+       {
+        "t": "li",
+        "x": "Antes de trazer outro gato para a casa, fale com o veterinário."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [39, 40]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Infecção respiratória (herpesvírus e calicivírus)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "São os vírus mais comuns do nariz, dos olhos e da boca. O herpes fica no corpo para sempre e pode voltar em época de estresse. É pior no filhote pequeno e no gato idoso."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Espirros, secreção no nariz e nos olhos."
+       },
+       {
+        "t": "li",
+        "x": "Olho vermelho."
+       },
+       {
+        "t": "li",
+        "x": "Olho fechado ou turvo: veterinário em até 24 horas."
+       },
+       {
+        "t": "li",
+        "x": "Feridas na boca e saliva."
+       },
+       {
+        "t": "li",
+        "x": "Febre e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Respiração difícil ou parou de comer: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vacine: a vacina não impede toda infecção, mas deixa a doença mais leve."
+       },
+       {
+        "t": "li",
+        "x": "Evite estresse e muitos gatos juntos."
+       },
+       {
+        "t": "li",
+        "x": "Separe o gato doente e lave as mãos antes de mexer nos outros."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [41, 42]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "FIV (imunodeficiência felina)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O vírus enfraquece a defesa do corpo e passa principalmente por mordida. O gato pode ficar anos sem sinal, e muitos vivem tanto quanto os outros, se não tiverem também FeLV. Gato com FIV que mostra qualquer sinal de doença precisa de veterinário sem demora. Não passa para as pessoas."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Infecções que voltam na pele, nos olhos, na urina ou no nariz."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva muito inflamada."
+       },
+       {
+        "t": "li",
+        "x": "Emagrecimento."
+       },
+       {
+        "t": "li",
+        "x": "Febre e desânimo."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Mantenha o gato dentro de casa."
+       },
+       {
+        "t": "li",
+        "x": "Castre: o macho não castrado que sai e briga é quem mais pega."
+       },
+       {
+        "t": "li",
+        "x": "Teste todos os gatos da casa e o gato novo antes de juntar."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [43]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "FeLV (leucemia felina)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O gato pode ter anemia, queda de defesa e câncer. Passa por saliva, lambida, pote e caixa de areia divididos, mordida e da mãe para o filhote. Filhotes correm mais risco. Não tem cura, mas alguns gatos vivem anos com bons cuidados. Não passa para as pessoas."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Falta de apetite e emagrecimento aos poucos."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva pálida."
+       },
+       {
+        "t": "li",
+        "x": "Infecções que voltam e gengiva inflamada."
+       },
+       {
+        "t": "li",
+        "x": "Diarreia que não passa."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Teste o gato antes de juntar com outros."
+       },
+       {
+        "t": "li",
+        "x": "Converse sobre a vacina, recomendada para filhotes e para quem tem acesso à rua."
+       },
+       {
+        "t": "li",
+        "x": "Gato positivo: fique dentro de casa, com consulta pelo menos a cada 6 meses. Qualquer sinal de doença é motivo para ir na hora."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [44, 45]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "PIF (peritonite infecciosa felina)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Vem de um coronavírus dos gatos, muito comum e quase sempre leve, que em poucos animais muda e causa uma doença grave. Atinge mais gatos jovens, com menos de 2 anos, e casas ou abrigos com muitos gatos. Sem tratamento, quase sempre mata."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Febre que não passa."
+       },
+       {
+        "t": "li",
+        "x": "Emagrecimento, desânimo e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Barriga que vai inchando com líquido."
+       },
+       {
+        "t": "li",
+        "x": "Respiração difícil."
+       },
+       {
+        "t": "li",
+        "x": "Andar sem coordenação, convulsão ou mudança no olho."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Evite muitos gatos no mesmo espaço."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha as caixas de areia limpas e longe da comida e da água."
+       },
+       {
+        "t": "li",
+        "x": "Pergunte ao veterinário quais tratamentos existem hoje no Brasil. Não compre remédio sem receita."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [46, 47]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Esporotricose",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um fungo que vive na terra, em plantas e em madeira, e passa de gato para gato nas brigas. Também passa do gato para a pessoa por arranhão, mordida, lambida ou contato com a ferida. Tem cura no gato e na pessoa, mas pode ficar grave sem tratamento."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Ferida funda no rosto e nas patas, com pus, que não fecha e aumenta rápido."
+       },
+       {
+        "t": "li",
+        "x": "Feridas que se espalham pelo corpo."
+       },
+       {
+        "t": "li",
+        "x": "Espirros frequentes e secreção no nariz."
+       },
+       {
+        "t": "li",
+        "x": "Emagrecimento."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Não deixe o gato sair para a rua."
+       },
+       {
+        "t": "li",
+        "x": "Na suspeita, separe o gato em lugar seguro, use luva e leve ao veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Faça o tratamento até o fim, que dura meses."
+       },
+       {
+        "t": "li",
+        "x": "Não abandone nem sacrifique. Se o gato morrer, o corpo deve ser incinerado, nunca enterrado nem jogado no lixo."
+       },
+       {
+        "t": "li",
+        "x": "Pessoa com ferida na pele: procure a unidade de saúde. O tratamento das pessoas é de graça no SUS."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [48, 49]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Raiva",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um vírus que ataca o cérebro e passa pela saliva, quase sempre pela mordida. Também mata pessoas. Depois que os sinais aparecem, não tem cura."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Mudança de comportamento de repente: agressivo, escondido ou manso demais."
+       },
+       {
+        "t": "li",
+        "x": "Muita saliva e dificuldade para engolir."
+       },
+       {
+        "t": "li",
+        "x": "Andar sem coordenação e paralisia que piora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vacine a partir dos 3 meses e siga a campanha da sua cidade. É de graça pelo SUS."
+       },
+       {
+        "t": "li",
+        "x": "Não deixe o gato caçar morcego."
+       },
+       {
+        "t": "li",
+        "x": "Na suspeita, não toque na boca do animal, isole-o e avise na hora o serviço de zoonoses."
+       },
+       {
+        "t": "li",
+        "x": "Pessoa mordida ou arranhada: lave com água e sabão e vá ao serviço de saúde o mais rápido possível."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [50]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Vermes do intestino e giárdia",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A lombriga é o verme mais comum do gato, principalmente no filhote, que pode pegar pelo leite. Muitos gatos com giárdia não mostram sinal. Sem tratamento, vermes podem causar anemia grave."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Vômito e diarreia."
+       },
+       {
+        "t": "li",
+        "x": "Falta de apetite ou barriga inchada no filhote."
+       },
+       {
+        "t": "li",
+        "x": "Emagrecimento."
+       },
+       {
+        "t": "li",
+        "x": "Fezes pretas ou gengiva pálida: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Vermifugue no calendário do veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Retire as fezes da caixa todos os dias e lave a caixa com frequência."
+       },
+       {
+        "t": "li",
+        "x": "Não deixe o gato caçar nem comer carne crua."
+       },
+       {
+        "t": "li",
+        "x": "Controle as pulgas e lave as mãos: alguns vermes passam para as pessoas."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [28]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Pele e ouvido",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Alergia à picada de pulga",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O gato é alérgico à saliva da pulga e reage no corpo todo. Como ele se lambe muito, pode não haver pulga visível."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Coceira, de leve a muito forte. Procure o veterinário em até 24 horas."
+       },
+       {
+        "t": "li",
+        "x": "Bolinhas e casquinhas nas costas, no pescoço e no rosto."
+       },
+       {
+        "t": "li",
+        "x": "Falhas no pelo de tanto se lamber."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Trate contra pulgas todos os animais da casa, cada um com o produto da sua espécie. O de cão pode intoxicar o gato."
+       },
+       {
+        "t": "li",
+        "x": "Lave as cobertas e aspire sofás, tapetes e cantos."
+       },
+       {
+        "t": "urg",
+        "nivel": "ATENÇAO",
+        "x": "Leve a um veterinário,o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [26, 51]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Micose (dermatofitose)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um fungo da pele, do pelo e da unha. Passa para as pessoas. No gato saudável pode sumir sozinho, mas leva de 9 meses a 1 ano, com o pelo caindo e a pele exposta a feridas."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Falhas redondas no pelo."
+       },
+       {
+        "t": "li",
+        "x": "Pelos quebrados, crostas e caspa."
+       },
+       {
+        "t": "li",
+        "x": "Coceira e lambidas demais."
+       },
+       {
+        "t": "li",
+        "x": "Unhas inflamadas."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Lave as mãos depois de mexer no gato com falha no pelo."
+       },
+       {
+        "t": "li",
+        "x": "Não divida escovas e caminhas."
+       },
+       {
+        "t": "li",
+        "x": "Leve para avaliar os outros animais da casa."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [52]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Sarna de ouvido",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É um ácaro que vive no canal do ouvido e passa de um gato para outro pelo contato. Procure o veterinário sem demora: sem tratamento, pode ferir o tímpano e prejudicar a audição e o equilíbrio."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Coça a orelha sem parar e sacode a cabeça."
+       },
+       {
+        "t": "li",
+        "x": "Orelhas baixas e inflamadas."
+       },
+       {
+        "t": "li",
+        "x": "Cera escura, grudenta e com mau cheiro."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Evite contato com gatos de rua."
+       },
+       {
+        "t": "li",
+        "x": "Leve todos os animais que convivem com ele."
+       },
+       {
+        "t": "li",
+        "x": "Não pingue nada no ouvido sem orientação."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [53]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Digestório e boca",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Gato que parou de comer (lipidose hepática)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Quando o gato para de comer, a gordura do corpo pode se acumular no fígado e atrapalhar o seu trabalho. Pode matar se não for revertida logo. O gato obeso corre mais risco, e quase sempre há outra doença por trás."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Foge do pote de comida."
+       },
+       {
+        "t": "li",
+        "x": "Baba."
+       },
+       {
+        "t": "li",
+        "x": "Pele das orelhas ou gengiva amarelada."
+       },
+       {
+        "t": "li",
+        "x": "Fica isolado."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Não espere para ver se ele volta a comer: 24 horas sem comida já é caso de veterinário."
+       },
+       {
+        "t": "li",
+        "x": "Nunca faça dieta brusca com gato gordo."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [54, 55]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Boca muito inflamada (gengivoestomatite)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A defesa do corpo reage demais à placa dos dentes, e a boca toda inflama. Dói tanto que o gato pode parar de comer. É vista com mais frequência em gatos com FIV."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Quer comer, chega ao pote e desiste."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva inchada e com sangue."
+       },
+       {
+        "t": "li",
+        "x": "Baba, às vezes com sangue, e mau hálito."
+       },
+       {
+        "t": "li",
+        "x": "Passa a pata na boca."
+       },
+       {
+        "t": "li",
+        "x": "Emagrece."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Não há prevenção conhecida."
+       },
+       {
+        "t": "li",
+        "x": "Não escove os dentes do gato com a boca inflamada: dói muito."
+       },
+       {
+        "t": "li",
+        "x": "Gato saudável se beneficia da escovação dos dentes."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [56]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Doença da gengiva e dente que se desfaz",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Entre 50 % e 90 % dos gatos com mais de 4 anos têm algum problema nos dentes. A gengivite quase sempre tem volta; a periodontite chega a um ponto sem volta. Na reabsorção, o dente se desfaz por dentro, pode doer muito e a causa é desconhecida."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Mau hálito e baba."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva vermelha ou com sangue."
+       },
+       {
+        "t": "li",
+        "x": "Vira a cabeça para mastigar ou prefere comida mole."
+       },
+       {
+        "t": "li",
+        "x": "Mancha rosada no dente, rente à gengiva."
+       },
+       {
+        "t": "li",
+        "x": "Irritado."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Acostume o gato à escovação desde cedo, com pasta própria para gatos. A de gente pode ser tóxica para ele."
+       },
+       {
+        "t": "li",
+        "x": "Se a gengiva já está inflamada, fale com o veterinário antes de escovar."
+       },
+       {
+        "t": "li",
+        "x": "Olhe a boca nas consultas de rotina."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [35]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Bola de pelo e intestino entupido",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Vomitar uma bola de pelo de vez em quando é comum. O perigo é ela ficar presa, o que é raro, mas pode matar. Gatos de pelo longo, como Persa e Maine Coon, podem ter mais."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Ânsia repetida sem sair nada."
+       },
+       {
+        "t": "li",
+        "x": "Vômito que se repete."
+       },
+       {
+        "t": "li",
+        "x": "Desânimo."
+       },
+       {
+        "t": "li",
+        "x": "Não quer comer."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Escove o gato todos os dias, principalmente na troca de pelo."
+       },
+       {
+        "t": "li",
+        "x": "Não dê laxante por conta própria."
+       },
+       {
+        "t": "li",
+        "x": "Se ele se lambe demais, investigue: pode ser alergia."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [57]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Engoliu linha, fio ou fita",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A linha pode se prender por dentro e cortar o intestino. Vá ao veterinário na hora, mesmo que o gato pareça bem."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Fio aparecendo na boca."
+       },
+       {
+        "t": "li",
+        "x": "Vômito que se repete."
+       },
+       {
+        "t": "li",
+        "x": "Barriga dolorida."
+       },
+       {
+        "t": "li",
+        "x": "Parou de fazer fezes."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Nunca puxe o fio: pode rasgar o intestino."
+       },
+       {
+        "t": "li",
+        "x": "Guarde linha, agulha, elástico, fita de presente e fio dental."
+       },
+       {
+        "t": "li",
+        "x": "Só deixe brinquedo com cordão quando você estiver junto."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [58, 59]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Rins e urina",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Não consegue urinar (uretra entupida)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A saída da urina fecha. É emergência absoluta, e o macho corre mais risco."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Vai à caixa muitas vezes e sai pouca ou nenhuma urina."
+       },
+       {
+        "t": "li",
+        "x": "Mia ou chora ao tentar."
+       },
+       {
+        "t": "li",
+        "x": "Lambe muito a região."
+       },
+       {
+        "t": "li",
+        "x": "Fica cada vez mais aflito."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Estimule a beber água e a se mexer."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha o peso ideal."
+       },
+       {
+        "t": "li",
+        "x": "Diminua o estresse: rotina fixa, esconderijos, brincadeira e caixas limpas."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [7]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Cistite e outros problemas da bexiga",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A causa mais comum é a cistite sem causa definida, muito ligada ao estresse. Pedra na bexiga e infecção também acontecem. Atinge mais gatos de meia-idade, acima do peso e que se mexem pouco."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Urina muitas vezes, aos poucos."
+       },
+       {
+        "t": "li",
+        "x": "Sangue na urina."
+       },
+       {
+        "t": "li",
+        "x": "Dor ou miado ao urinar."
+       },
+       {
+        "t": "li",
+        "x": "Xixi fora da caixa."
+       },
+       {
+        "t": "li",
+        "x": "Sangue, dor ou pouca urina: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Evite mudanças bruscas de rotina e de comida."
+       },
+       {
+        "t": "li",
+        "x": "Ofereça arranhador, lugares altos e brinquedos de caça."
+       },
+       {
+        "t": "li",
+        "x": "Tenha uma caixa de areia por gato e mais uma."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [7, 60]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Doença renal crônica",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Os rins perdem a função aos poucos. Atinge até 40 % dos gatos com mais de 10 anos e até 80 % dos com mais de 15. No começo, muitas vezes não há sinal visível."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Bebe e urina mais."
+       },
+       {
+        "t": "li",
+        "x": "Emagrece e come menos."
+       },
+       {
+        "t": "li",
+        "x": "Pelo feio e desarrumado."
+       },
+       {
+        "t": "li",
+        "x": "Gengiva pálida e muito cansaço."
+       },
+       {
+        "t": "li",
+        "x": "Perda de visão repentina ou desorientação: vá na hora, pode ser pressão alta."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "O único fator de risco conhecido é a idade, e descobrir cedo ajuda."
+       },
+       {
+        "t": "li",
+        "x": "Faça exames de rotina no gato idoso."
+       },
+       {
+        "t": "li",
+        "x": "Deixe água fresca em mais de um lugar."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [61]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Hormônios e peso",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Tireoide acelerada (hipertireoidismo)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "A tireoide produz hormônio demais, quase sempre por um tumor benigno. É comum em gatos de meia-idade e idosos e pode afetar o coração e a pressão."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Emagrece comendo mais."
+       },
+       {
+        "t": "li",
+        "x": "Bebe e urina mais."
+       },
+       {
+        "t": "li",
+        "x": "Agitado e, às vezes, miando à noite."
+       },
+       {
+        "t": "li",
+        "x": "Vômito e diarreia."
+       },
+       {
+        "t": "li",
+        "x": "Pelo feio e oleoso."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "A causa não é conhecida. Pese o gato idoso com frequência e conte qualquer perda de peso ao veterinário."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [62, 63]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Diabetes",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O corpo não produz insulina suficiente ou não responde bem a ela, e o açúcar do sangue sobe. O gato obeso tem até 4 vezes mais risco. Machos, idosos, sedentários e gatos que usam corticoide também correm mais risco."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Emagrece mesmo com bom apetite."
+       },
+       {
+        "t": "li",
+        "x": "Bebe e urina mais."
+       },
+       {
+        "t": "li",
+        "x": "Em casos raros, sem controle, anda apoiado no calcanhar das patas de trás."
+       },
+       {
+        "t": "li",
+        "x": "Gato diabético fraco, sem comer, com convulsão ou respiração difícil: vá na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Mantenha o peso ideal."
+       },
+       {
+        "t": "li",
+        "x": "Brinque com ele todos os dias."
+       },
+       {
+        "t": "li",
+        "x": "Nunca mude a insulina ou a comida por conta própria."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [64]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Obesidade",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É estar 20 % ou mais acima do peso. Leve a sério e trate sem demora. Piora a artrose, o coração e o risco de diabetes. Um fator importante é deixar ração no pote o dia todo."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Você não sente as costelas."
+       },
+       {
+        "t": "li",
+        "x": "Visto de cima, não tem cintura."
+       },
+       {
+        "t": "li",
+        "x": "Barriga inchada de gordura, nos casos graves."
+       },
+       {
+        "t": "li",
+        "x": "Brinca pouco."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Dê refeições com hora e quantidade, no lugar do pote cheio."
+       },
+       {
+        "t": "li",
+        "x": "Emagreça o gato só com o veterinário e devagar, de 1 a 2 % do peso por semana. Dieta brusca pode causar doença grave no fígado."
+       },
+       {
+        "t": "urg",
+        "nivel": "ATENÇAO",
+        "x": "Leve a um veterinário,o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [55]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Coração e pulmão",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Coração engrossado (cardiomiopatia hipertrófica)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É a doença do coração mais comum do gato. O músculo engrossa e o coração enche mal. Maine Coon, Ragdoll, Sphynx, British Shorthair e Persa têm mais casos. Muitos gatos não mostram nada até a crise, e pode haver morte súbita."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Respiração rápida em repouso, acima de 35 por minuto."
+       },
+       {
+        "t": "li",
+        "x": "Respiração difícil ou de boca aberta."
+       },
+       {
+        "t": "li",
+        "x": "Desânimo e falta de apetite."
+       },
+       {
+        "t": "li",
+        "x": "Desmaio."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Leve para ouvir o coração pelo menos uma vez por ano."
+       },
+       {
+        "t": "li",
+        "x": "O ultrassom do coração é o exame que confirma: o veterinário diz se precisa."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [3, 65]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Patas de trás que param de repente (tromboembolismo)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Um coágulo sai do coração e entope uma artéria, quase sempre a das patas de trás. É emergência."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Para de mexer uma ou as duas patas de trás, de repente."
+       },
+       {
+        "t": "li",
+        "x": "Dor intensa."
+       },
+       {
+        "t": "li",
+        "x": "Respiração rápida ou difícil."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Trate e acompanhe a doença do coração, se ele já tem."
+       },
+       {
+        "t": "li",
+        "x": "Não espere passar: vá na hora."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [65]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Asma",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É uma reação alérgica dos brônquios a algo que o gato respira. A idade média na descoberta é de 4 a 5 anos."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Tosse com o corpo abaixado e o pescoço esticado."
+       },
+       {
+        "t": "li",
+        "x": "Chiado."
+       },
+       {
+        "t": "li",
+        "x": "Respiração rápida."
+       },
+       {
+        "t": "li",
+        "x": "Respiração de boca aberta: emergência."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Conte ao veterinário o que mudou na casa antes da crise: a asma é uma reação a algo que ele respira."
+       },
+       {
+        "t": "li",
+        "x": "Filme a crise para mostrar ao veterinário."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [66]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Aparelho reprodutor",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Infecção do útero (piometra)",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "O útero da gata não castrada se enche de pus. É menos comum do que na cadela, mas pode piorar rápido, até choque e morte."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Desânimo, falta de apetite e vômito."
+       },
+       {
+        "t": "li",
+        "x": "Mais sede e mais urina."
+       },
+       {
+        "t": "li",
+        "x": "Secreção com pus ou sangue. Pode não haver secreção."
+       },
+       {
+        "t": "li",
+        "x": "Barriga aumentada."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Atinge gatas não castradas: converse com o veterinário sobre a castração."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [67]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Tumor de mama",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Cerca de 85 % dos cânceres de mama do gato são de um tipo maligno que se espalha. A média de idade é de 10 a 12 anos, e a Siamesa tem o dobro do risco. Gatas castradas antes dos 6 meses tiveram risco 91 % menor; antes de 1 ano, 86 % menor. Hormônio para evitar cio pode triplicar o risco."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Carocinho firme perto do mamilo, sem dor no começo."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Converse com o veterinário sobre a idade da castração."
+       },
+       {
+        "t": "li",
+        "x": "Não use injeção nem comprimido para evitar o cio."
+       },
+       {
+        "t": "li",
+        "x": "Passe a mão na barriga dela toda semana. Achou caroço, vá sem demora."
+       },
+       {
+        "t": "urg",
+        "nivel": "GRAVE",
+        "x": "Leve a um veterinário imediatamente, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [21]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Ossos e comportamento",
+    "blocos": [
+     {
+      "t": "item",
+      "titulo": "Artrose",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É muito comum no gato idoso e passa despercebida, porque ele esconde a dor. Num grupo de gatos com mais de 12 anos, 90 % tinham sinais no raio X."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Pula menos e evita escada."
+       },
+       {
+        "t": "li",
+        "x": "Tem dificuldade para entrar na caixa de areia."
+       },
+       {
+        "t": "li",
+        "x": "Anda rígido."
+       },
+       {
+        "t": "li",
+        "x": "Dorme mais e se isola."
+       },
+       {
+        "t": "li",
+        "x": "Pelo malcuidado."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Controle o peso."
+       },
+       {
+        "t": "li",
+        "x": "Use caixa de areia com borda baixa e degraus para os lugares altos."
+       },
+       {
+        "t": "li",
+        "x": "Nunca dê remédio de gente: paracetamol é muito tóxico para o gato."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [63, 68]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Xixi fora da caixa e estresse",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "Não é vingança. Pode ser doença, dor, caixa suja ou no lugar errado, ou marcação por estresse. O primeiro passo é descartar doença."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Poças fora da caixa."
+       },
+       {
+        "t": "li",
+        "x": "Jatos na parede ou em móveis, com a cauda em pé e tremendo."
+       },
+       {
+        "t": "li",
+        "x": "Não cobre as fezes ou evita pisar na areia."
+       },
+       {
+        "t": "li",
+        "x": "Chora, faz força, ou sai pouca ou nenhuma urina: vá ao veterinário na hora."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Tenha uma caixa por gato e mais uma, limpas e em lugares calmos."
+       },
+       {
+        "t": "li",
+        "x": "Prefira areia sem perfume."
+       },
+       {
+        "t": "li",
+        "x": "Não limpe a mancha com amônia nem vinagre: o cheiro lembra urina."
+       },
+       {
+        "t": "li",
+        "x": "Castre: o macho não castrado é quem mais marca."
+       },
+       {
+        "t": "li",
+        "x": "Não castigue."
+       },
+       {
+        "t": "urg",
+        "nivel": "ATENÇAO",
+        "x": "Leve a um veterinário,o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [60]"
+       }
+      ]
+     },
+     {
+      "t": "item",
+      "titulo": "Disfunção cognitiva do gato idoso",
+      "blocos": [
+       {
+        "t": "p",
+        "x": "É uma perda de função do cérebro ligada à idade, mais notada a partir dos 10 anos. Outras doenças comuns nessa idade dão sinais iguais, como tireoide acelerada, pressão alta e doença dos rins."
+       },
+       {
+        "t": "rot",
+        "x": "Sinais para se observar:"
+       },
+       {
+        "t": "li",
+        "x": "Parece perdido em casa."
+       },
+       {
+        "t": "li",
+        "x": "Mia alto de madrugada."
+       },
+       {
+        "t": "li",
+        "x": "Olha parado para a parede."
+       },
+       {
+        "t": "li",
+        "x": "Dorme mais ou troca o dia pela noite."
+       },
+       {
+        "t": "li",
+        "x": "Faz fora da caixa."
+       },
+       {
+        "t": "rot",
+        "x": "Como prevenir:"
+       },
+       {
+        "t": "li",
+        "x": "Facilite o acesso à caixa, à água e à comida."
+       },
+       {
+        "t": "li",
+        "x": "Mantenha a rotina."
+       },
+       {
+        "t": "li",
+        "x": "Leve às consultas de rotina antes de achar que é só idade."
+       },
+       {
+        "t": "urg",
+        "nivel": "MODERADO",
+        "x": "Leve a um veterinário, o diagnostico deve ser realizado por um profissional."
+       },
+       {
+        "t": "p",
+        "x": "Fontes: [63]"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Plantas e substâncias tóxicas",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Lírio verdadeiro (Lilium e Hemerocallis): causa insuficiência renal aguda. Vômito e apatia em até 12 horas e rins parando de 2 a 4 dias depois. O lírio-da-paz é outra planta: irrita a boca, mas não ataca o rim."
+     },
+     {
+      "t": "li",
+      "x": "Paracetamol: o gato quase não consegue eliminar esse remédio. Gengiva marrom, rosto e patas inchados, falta de ar. Nunca dê."
+     },
+     {
+      "t": "li",
+      "x": "Antipulgas de cão com permetrina: o gato é mais sensível a essa família. Salivação, tremor, convulsão e falta de ar."
+     },
+     {
+      "t": "li",
+      "x": "Uva e uva-passa: no gato há só relatos isolados. Evite também."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [15, 38, 69, 70]"
+     },
+     {
+      "t": "li",
+      "x": "Cebola e alho, crus, cozidos ou em pó: destroem as células vermelhas do sangue. Os sinais aparecem dias depois. O gato é o mais sensível. Sopa pronta e tempero em pó contam."
+     },
+     {
+      "t": "li",
+      "x": "Veneno de rato anticoagulante: o sangramento costuma aparecer só de 3 a 7 dias depois. Não espere o sinal para procurar ajuda."
+     },
+     {
+      "t": "li",
+      "x": "Comigo-ninguém-pode, jiboia (a planta), costela-de-adão, antúrio e copo-de-leite: dor e queimação na boca, com inchaço."
+     },
+     {
+      "t": "p",
+      "x": "Não provoque vômito em casa. Leve a embalagem ou uma foto da planta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [69, 71, 72, 73]"
+     }
+    ]
+   },
+   {
+    "titulo": "Vacinas e prevenção",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Essenciais no gato: panleucopenia, calicivírus e herpesvírus."
+     },
+     {
+      "t": "li",
+      "x": "Filhote: as aplicações se repetem a cada 2 a 4 semanas, e a última deve ser com 16 semanas de idade ou mais. Antes disso, os anticorpos da mãe podem atrapalhar a vacina."
+     },
+     {
+      "t": "li",
+      "x": "Reforço a partir de 26 semanas de idade, sem esperar completar 1 ano."
+     },
+     {
+      "t": "li",
+      "x": "Raiva: o Ministério da Saúde manda vacinar cães e gatos a partir dos 3 meses. É grátis pelo SUS."
+     },
+     {
+      "t": "li",
+      "x": "Leishmaniose visceral: a coleira com inseticida faz parte da prevenção. Escolha com o veterinário, porque há produto de cão que faz mal a gato."
+     },
+     {
+      "t": "p",
+      "x": "O calendário de cada animal quem define é o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [11, 12, 74]"
+     }
+    ]
+   },
+   {
+    "titulo": "Erros comuns de manejo",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dar remédio de gente por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Usar no gato o antipulgas do cão."
+     },
+     {
+      "t": "li",
+      "x": "Uma caixa de areia só para a casa: a regra é uma por gato e mais uma."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [15, 19, 38]"
+     }
+    ]
+   },
+   {
+    "titulo": "Exigências legais e sanitárias",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Viagem dentro do Brasil: cão e gato não precisam de GTA. É obrigatório levar atestado de saúde assinado por veterinário com CRMV. Confira também o que a empresa de transporte pede."
+     },
+     {
+      "t": "li",
+      "x": "Maus-tratos a cão ou gato: reclusão de 2 a 5 anos, multa e proibição da guarda (Lei 9.605/1998, art. 32, § 1º-A, incluído pela Lei 14.064/2020)."
+     },
+     {
+      "t": "li",
+      "x": "Cirurgias proibidas na prática veterinária: cortar cauda, orelha ou cordas vocais de cães e arrancar as unhas de gatos (Resolução CFMV 1.027/2013). Aparar a ponta da unha pode."
+     },
+     {
+      "t": "li",
+      "x": "Raiva no animal: aviso imediato ao serviço veterinário oficial, já na suspeita. Qualquer cidadão deve avisar (IN MAPA 50/2013)."
+     },
+     {
+      "t": "li",
+      "x": "Leishmaniose, leptospirose e toxoplasmose no animal: a IN 50/2013 prevê aviso mensal dos casos confirmados."
+     },
+     {
+      "t": "li",
+      "x": "Na pessoa: raiva é de notificação imediata; leishmaniose visceral, leptospirose e esporotricose também são de notificação obrigatória. Quem notifica é o serviço de saúde."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [75, 76, 77, 78, 79]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados com as pessoas da casa",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Mordida ou arranhão: lave na hora com bastante água e sabão e procure o serviço de saúde o mais rápido possível, por causa da raiva."
+     },
+     {
+      "t": "li",
+      "x": "Gato com ferida que não fecha: pode ser esporotricose. Separe o animal em lugar seguro, use luva e leve ao veterinário. Tem tratamento, e abandonar espalha o fungo."
+     },
+     {
+      "t": "li",
+      "x": "Gestante e toxoplasmose: peça a outra pessoa para trocar a areia do gato; se não der, use luva descartável e lave as mãos. Mantenha o gato dentro de casa e não dê carne crua."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [80, 81, 82]"
+     }
+    ]
+   },
+   {
+    "titulo": "Raças com predisposição",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Maine Coon: cardiomiopatia hipertrófica (coração engrossado)."
+     },
+     {
+      "t": "li",
+      "x": "Persa: rins policísticos, que podem ser herdados; cardiomiopatia hipertrófica."
+     },
+     {
+      "t": "li",
+      "x": "Siamês: há suspeita de mais asma, mas não está provado."
+     },
+     {
+      "t": "li",
+      "x": "Gato sem raça definida (SRD): não achamos fonte com doença própria. Valem as doenças dos outros subnichos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [66, 83, 84]"
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. MSD VETERINARY MANUAL. Normal rectal temperature ranges (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/normal-rectal-temperature-ranges. Acesso em: 16 dez. 2026.",
+   "2. MSD VETERINARY MANUAL. Resting heart rates (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/resting-heart-rates. Acesso em: 16 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Pets Get Heart Disease Too. Disponível em: https://www.vet.cornell.edu/pets-get-heart-disease-too. Acesso em: 17 dez. 2026.",
+   "4. MSD VETERINARY MANUAL. Features of the reproductive cycle (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/features-of-the-reproductive-cycle. Acesso em: 16 dez. 2026.",
+   "5. MSD VETERINARY MANUAL. Initial triage and resuscitation of small animal emergency patients. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/emergency-medicine-and-critical-care/evaluation-and-initial-treatment-of-small-animal-emergency-patients/initial-triage-and-resuscitation-of-small-animal-emergency-patients. Acesso em: 16 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. When to see a veterinarian (tabela). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/when-to-see-a-veterinarian. Acesso em: 16 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Lower Urinary Tract Disease. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease. Acesso em: 17 dez. 2026.",
+   "8. MSD VETERINARY MANUAL. Management of the Neonate in Dogs and Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/management-of-the-neonate/management-of-the-neonate-in-dogs-and-cats. Acesso em: 17 dez. 2026.",
+   "9. MSD VETERINARY MANUAL. Feeding Practices in Small Animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/feeding-practices-in-small-animals. Acesso em: 17 dez. 2026.",
+   "10. MERCK VETERINARY MANUAL. Social Behavior of Cats. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/behavior/behavior-of-cats/social-behavior-of-cats. Acesso em: 17 dez. 2026.",
+   "11. SQUIRES, R. A. et al. 2024 guidelines for the vaccination of dogs and cats. World Small Animal Veterinary Association (WSAVA). Journal of Small Animal Practice, 2024. Disponível em: https://wsava.org/wp-content/uploads/2024/04/WSAVA-Vaccination-guidelines-2024.pdf. Acesso em: 16 dez. 2026.",
+   "12. BRASIL. Ministério da Saúde. Campanha Nacional de Vacinação contra a Raiva 2025 (cartaz). Disponível em: https://www.gov.br/saude/pt-br/campanhas-da-saude/2025/vacina-contra-a-raiva/acesse-as-pecas/cartaz-horizontal-campanha-nacional-da-vacina-contra-a-raiva-64cmx46cm.pdf. Acesso em: 16 dez. 2026.",
+   "13. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Choosing and Caring for Your New Cat. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/choosing-and-caring-your-new-cat. Acesso em: 17 dez. 2026.",
+   "14. MSD VETERINARY MANUAL. Kitten Care. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/routine-care-and-breeding-of-cats/kitten-care. Acesso em: 17 dez. 2026.",
+   "15. MSD VETERINARY MANUAL. Plant-derived insecticide toxicosis in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/plant-derived-insecticide-toxicosis-in-animals. Acesso em: 16 dez. 2026.",
+   "16. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. How often should you feed your cat? Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/health-topics/how-often-should-you-feed-your-cat. Acesso em: 17 dez. 2026.",
+   "17. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feeding Your Cat. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat. Acesso em: 17 dez. 2026.",
+   "18. MSD VETERINARY MANUAL. Normal Social Behavior in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/behavior-of-cats/normal-social-behavior-in-cats. Acesso em: 17 dez. 2026.",
+   "19. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Bruce Kornreich. Disponível em: https://www.vet.cornell.edu/sites/default/files/WhatToExpect_Updated_2022.pdf. Acesso em: 17 dez. 2026.",
+   "20. VETERINARY TASK FORCE ON FELINE STERILIZATION. Recommendations for age of spay and neuter surgery. Disponível em: https://catvets.com/wp-content/uploads/2024/01/Spay-Neuter-Endorsement-2017.pdf. Acesso em: 17 dez. 2026.",
+   "21. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Mammary Tumors. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/mammary-tumors. Acesso em: 17 dez. 2026.",
+   "22. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Spaying and Neutering. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/spaying-and-neutering. Acesso em: 17 dez. 2026.",
+   "23. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Ask Elizabeth: Should I Consider a Pediatric Spay or Neuter? Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ask-elizabeth-should-i-consider-pediatric-spay-or-neuter. Acesso em: 17 dez. 2026.",
+   "24. MSD VETERINARY MANUAL. Routine Health Care of Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/routine-care-and-breeding-of-cats/routine-health-care-of-cats. Acesso em: 17 dez. 2026.",
+   "25. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. The Special Needs of the Senior Cat. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/special-needs-senior-cat. Acesso em: 17 dez. 2026.",
+   "26. MSD VETERINARY MANUAL. Flea Allergy Dermatitis in Dogs and Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/flea-allergy-dermatitis-in-dogs-and-cats. Acesso em: 17 dez. 2026.",
+   "27. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Cats that Lick Too Much. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/cats-lick-too-much. Acesso em: 17 dez. 2026.",
+   "28. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Gastrointestinal Parasites of Cats. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/gastrointestinal-parasites-cats. Acesso em: 17 dez. 2026.",
+   "29. AMERICAN ASSOCIATION OF FELINE PRACTITIONERS (AAFP). Feline life stages (folheto para tutores). Disponível em: https://catvets.com/wp-content/uploads/2025/12/FelineVMA_Life-Stages_12-25_BW.pdf. Acesso em: 17 dez. 2026.",
+   "30. MSD VETERINARY MANUAL. Behavior Problems in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/behavior-of-cats/behavior-problems-in-cats. Acesso em: 17 dez. 2026.",
+   "31. CLINE, M. G. et al. 2021 AAHA nutrition and weight management guidelines for dogs and cats. American Animal Hospital Association. Disponível em: https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/new-2021-aaha-nutrition-and-weight-management-guidelines-with-ref.pdf. Acesso em: 17 dez. 2026.",
+   "32. ABREU, A. P. M.; ROIER, E. C. R.; SANTOS FILHO, M. (org.). Anais da III Mostra de Trabalhos Científicos do Encontro Acadêmico da Medicina Veterinária. Vassouras: Editora da Universidade de Vassouras, 2026. Disponível em: https://editora.univassouras.edu.br/index.php/PT/pt_BR/issue/download/457/34#page=47. Acesso em: 17 dez. 2026.",
+   "33. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Anorexia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/anorexia. Acesso em: 17 dez. 2026.",
+   "34. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Pet Loss Resources and Support. Disponível em: https://www.vet.cornell.edu/impact/community-impact/pet-loss-resources-and-support. Acesso em: 17 dez. 2026.",
+   "35. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Dental Disease. Disponível em: https://www.vet.cornell.edu/feline-dental-disease. Acesso em: 17 dez. 2026.",
+   "36. AMERICAN ASSOCIATION OF FELINE PRACTITIONERS (AAFP). AAHA and AAFP release updated feline life stage guidelines. Disponível em: https://catvets.com/news/updated-feline-life-stage-guidelines/. Acesso em: 17 dez. 2026.",
+   "37. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Loving Care for Older Cats. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/loving-care-older-cats. Acesso em: 17 dez. 2026.",
+   "38. MSD VETERINARY MANUAL. Toxicoses from human analgesics in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals. Acesso em: 16 dez. 2026.",
+   "39. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Panleukopenia Virus. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-panleukopenia-virus. Acesso em: 17 dez. 2026.",
+   "40. MSD VETERINARY MANUAL. Feline Panleukopenia. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-panleukopenia. Acesso em: 17 dez. 2026.",
+   "41. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Respiratory Infections. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/respiratory-infections. Acesso em: 17 dez. 2026.",
+   "42. MSD VETERINARY MANUAL. Feline Respiratory Disease Complex (Feline Viral Rhinotracheitis, Feline Calicivirus). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/feline-respiratory-disease-complex-feline-viral-rhinotracheitis-feline-calicivirus. Acesso em: 17 dez. 2026.",
+   "43. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Immunodeficiency Virus (FIV). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-immunodeficiency-virus-fiv. Acesso em: 17 dez. 2026.",
+   "44. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Leukemia Virus. Disponível em: https://www.vet.cornell.edu/departments/cornell-feline-health-center/health-information/feline-health-topics/feline-leukemia-virus. Acesso em: 17 dez. 2026.",
+   "45. MSD VETERINARY MANUAL. Feline Leukemia Virus (FeLV). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-leukemia-virus-felv. Acesso em: 17 dez. 2026.",
+   "46. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Infectious Peritonitis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-infectious-peritonitis. Acesso em: 17 dez. 2026.",
+   "47. MSD VETERINARY MANUAL. Feline Infectious Peritonitis (FIP). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-infectious-peritonitis-fip. Acesso em: 17 dez. 2026.",
+   "48. BRASIL. Ministério da Saúde. O que você e seu gato podem ter em comum? Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esporotricose-humana/arquivos/folder-esporotricose-para-populacao-geral. Acesso em: 17 dez. 2026.",
+   "49. BRASIL. Ministério da Saúde. Biblioteca Virtual em Saúde. Esporotricose. Disponível em: https://bvsms.saude.gov.br/esporotricose/. Acesso em: 17 dez. 2026.",
+   "50. MSD VETERINARY MANUAL. Rabies in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/brain-spinal-cord-and-nerve-disorders-of-cats/rabies-in-cats. Acesso em: 17 dez. 2026.",
+   "51. MSD VETERINARY MANUAL. Fleas of Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/skin-disorders-of-cats/fleas-of-cats. Acesso em: 17 dez. 2026.",
+   "52. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Ringworm: A Serious but Readily Treatable Affliction. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ringworm-serious-readily-treatable-affliction. Acesso em: 17 dez. 2026.",
+   "53. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Ear Mites: Tiny Critters that can Pose a Major Threat. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ear-mites-tiny-critters-can-pose-major-threat. Acesso em: 17 dez. 2026.",
+   "54. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hepatic Lipidosis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis. Acesso em: 17 dez. 2026.",
+   "55. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Obesity. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/obesity. Acesso em: 17 dez. 2026.",
+   "56. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Gingivostomatitis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/gingivostomatitis. Acesso em: 17 dez. 2026.",
+   "57. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. The Danger of Hairballs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/danger-hairballs. Acesso em: 17 dez. 2026.",
+   "58. MERCK VETERINARY MANUAL. Minor Injuries and Accidents. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/special-pet-topics/emergencies/minor-injuries-and-accidents. Acesso em: 17 dez. 2026.",
+   "59. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Beware Holiday Hazards. Disponível em: https://www.vet.cornell.edu/departments/cornell-feline-health-center/health-information/feline-health-topics/beware-holiday-hazards. Acesso em: 17 dez. 2026.",
+   "60. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Behavior Problems: House Soiling. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-behavior-problems-house-soiling. Acesso em: 17 dez. 2026.",
+   "61. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Chronic Kidney Disease. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease. Acesso em: 17 dez. 2026.",
+   "62. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hyperthyroidism in Cats. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hyperthyroidism-cats. Acesso em: 17 dez. 2026.",
+   "63. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Cognitive Dysfunction. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/cognitive-dysfunction. Acesso em: 17 dez. 2026.",
+   "64. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Diabetes. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-diabetes. Acesso em: 17 dez. 2026.",
+   "65. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Cardiomyopathy. Disponível em: https://www.vet.cornell.edu/departments/cornell-feline-health-center/health-information/feline-health-topics/cardiomyopathy. Acesso em: 17 dez. 2026.",
+   "66. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Asthma: What You Need To Know. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-asthma-what-you-need-know. Acesso em: 17 dez. 2026.",
+   "67. MSD VETERINARY MANUAL. Reproductive Disorders of Female Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/reproductive-disorders-of-cats/reproductive-disorders-of-female-cats. Acesso em: 17 dez. 2026.",
+   "68. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Is Your Cat Slowing Down? Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/your-cat-slowing-down. Acesso em: 17 dez. 2026.",
+   "69. MSD VETERINARY MANUAL. Houseplants and ornamentals toxic to animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals. Acesso em: 16 dez. 2026.",
+   "70. MSD VETERINARY MANUAL. Grape, raisin, and tamarind toxicosis in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs. Acesso em: 16 dez. 2026.",
+   "71. MSD VETERINARY MANUAL. Garlic and onion (Allium spp) toxicosis in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals. Acesso em: 16 dez. 2026.",
+   "72. MSD VETERINARY MANUAL. Anticoagulant rodenticide poisoning in animals. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/rodenticide-poisoning/anticoagulant-rodenticide-poisoning-in-animals. Acesso em: 16 dez. 2026.",
+   "73. MSD VETERINARY MANUAL. Xylitol toxicosis in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs. Acesso em: 16 dez. 2026.",
+   "74. BRASIL. Ministério da Saúde. Zoonoses. Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/z/zoonoses. Acesso em: 16 dez. 2026.",
+   "75. BRASIL. Ministério da Agricultura e Pecuária. Transporte de animais de companhia. Disponível em: https://www.gov.br/agricultura/pt-br/guia-de-servicos/transporte-de-animais-de-companhia. Acesso em: 16 dez. 2026.",
+   "76. BRASIL. Presidência da República. Lei nº 14.064, de 29 de setembro de 2020. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14064.htm. Acesso em: 16 dez. 2026.",
+   "77. CONSELHO FEDERAL DE MEDICINA VETERINÁRIA (CFMV). Resolução CFMV nº 1.027, de 10 de maio de 2013. Disponível em: https://manual.cfmv.gov.br/arquivos/resolucao/1027.pdf. Acesso em: 16 dez. 2026.",
+   "78. BRASIL. Ministério da Agricultura e Pecuária. Instrução Normativa nº 50, de 24 de setembro de 2013. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/gestao-das-emergencias-agropecuarias/base-legal/IN502013.pdf. Acesso em: 16 dez. 2026.",
+   "79. BRASIL. Ministério da Saúde. Portaria GM/MS nº 10.175, de 26 de janeiro de 2026 (lista de notificação compulsória). Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10175_26_01_2026.html. Acesso em: 16 dez. 2026.",
+   "80. BRASIL. Ministério da Saúde. Raiva. Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/r/raiva. Acesso em: 16 dez. 2026.",
+   "81. BRASIL. Ministério da Saúde. Esporotricose humana: perguntas frequentes. Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esporotricose-humana/faq/faq. Acesso em: 16 dez. 2026.",
+   "82. CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC). People at increased risk for toxoplasmosis. Disponível em: https://www.cdc.gov/toxoplasmosis/risk-factors/. Acesso em: 16 dez. 2026.",
+   "83. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypertrophic cardiomyopathy. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy. Acesso em: 16 dez. 2026.",
+   "84. MSD VETERINARY MANUAL. Congenital and inherited disorders of the urinary system in cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/kidney-and-urinary-tract-disorders-of-cats/congenital-and-inherited-disorders-of-the-urinary-system-in-cats. Acesso em: 16 dez. 2026."
+  ],
+  "nome": "Gatos (geral)"
+ },
+ "cao-vira-lata-srd": {
+  "titulo": "Vira-lata (SRD)",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É o cão sem raça definida, fruto de muitas misturas. Cada um tem tamanho, pelo e jeito próprios, então não existe peso padrão.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É o cão sem raça definida, fruto de muitas misturas. Cada um tem tamanho, pelo e jeito próprios, então não existe peso padrão."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Brazilian_Mongrel_Gog.jpg/960px-Brazilian_Mongrel_Gog.jpg",
+    "x": "Cão sem raça definida (vira-lata).",
+    "credito": "Foto: Florencio Queiroz, CC BY-SA 4.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento do Reino Unido, a vida mediana dos cães misturados foi de 12 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Vira-lata também adoece. Um hospital veterinário dos Estados Unidos comparou 24 doenças hereditárias: 13 apareceram em frequência parecida nos misturados e nos de raça, 10 foram mais comuns nos de raça e 1 foi mais comum nos misturados."
+     },
+     {
+      "t": "li",
+      "x": "Essa uma é a ruptura de um ligamento do joelho (o cruzado cranial). O sinal é mancar de uma pata de trás."
+     },
+     {
+      "t": "li",
+      "x": "Num levantamento com cerca de 1 milhão de cães, de raça e misturados, mais da metade carregava pelo menos uma alteração genética ligada a doença. Carregar não quer dizer que ele vai adoecer."
+     },
+     {
+      "t": "li",
+      "x": "Pele: num levantamento na região de João Pessoa, o vira-lata foi o mais visto entre os casos de sarna, tanto a demodécica quanto a escabiose."
+     },
+     {
+      "t": "li",
+      "x": "Tumor venéreo transmissível, que passa de um cão para outro: num hospital veterinário do Rio de Janeiro, 8 em cada 10 casos eram vira-latas."
+     },
+     {
+      "t": "li",
+      "x": "Esses números mostram quem foi atendido. Não provam que o vira-lata tenha mais risco."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Como nem sempre se sabe a mistura, conte ao veterinário se ele já passou mal com algum remédio."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Coceira, falha no pelo, caroço ou sangramento nos genitais e pata mancando pedem consulta. Falha no pelo que aumenta ou se espalha: vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Se mancar de repente e com muita dor, vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Vacina e vermífugo valem igual para ele: veja Filhotes e Adultos. A idade da castração depende do sexo e do porte: decida com o veterinário."
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. UNIVERSIDADE FEDERAL DE PERNAMBUCO. Repositório institucional (trabalho de conclusão de curso). Disponível em: https://repositorio.ufpe.br/jspui/bitstream/123456789/48988/1/TCC%20Cec%C3%ADlia%20de%20Queiroz%20Ramos.pdf. Acesso em: 17 dez. 2026.",
+   "2. SCIENTIFIC REPORTS. Longevity of companion dog breeds: those at risk from early death. Disponível em: https://www.nature.com/articles/s41598-023-50458-w. Acesso em: 17 dez. 2026.",
+   "3. UC DAVIS. Purebred dogs not always at higher risk for genetic disorders, study finds. Disponível em: https://www.ucdavis.edu/news/purebred-dogs-not-always-higher-risk-genetic-disorders-study-finds. Acesso em: 17 dez. 2026.",
+   "4. PLOS GENETICS. Genetic prevalence and clinical relevance of canine Mendelian disease variants in over one million dogs. Disponível em: https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1010651. Acesso em: 17 dez. 2026.",
+   "5. SCIELO BRASIL. Artigo científico. Disponível em: https://www.scielo.br/j/abmvz/a/wqkfqZ9pYPtc3fpSVWXc4cH/?format=pdf&lang=pt. Acesso em: 17 dez. 2026.",
+   "6. SCIELO BRASIL. Artigo científico. Disponível em: https://www.scielo.br/j/pvb/a/sXCtdBgpT6HfGCCqk5qXZQM/?format=pdf&ilang=pt_BR. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Vira-lata (SRD)"
+ },
+ "cao-caramelo": {
+  "titulo": "Caramelo",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É o cão de pelo caramelo, cor que predomina em muitos vira-latas. É um dos cães mais queridos do Brasil.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É o cão de pelo caramelo, cor que predomina em muitos vira-latas. É um dos cães mais queridos do Brasil."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Caramelo_dog_59.jpg/960px-Caramelo_dog_59.jpg",
+    "x": "Vira-lata caramelo.",
+    "credito": "Foto: Vitor Coelho Nisida, domínio público, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Caramelo é a cor, e não uma raça: ele não aparece na lista de raças da CBKC. Por isso não há peso nem tamanho padrão."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhuma liga a cor caramelo a alguma doença."
+     },
+     {
+      "t": "li",
+      "x": "Valem as informações da página do Vira-lata (SRD)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco por causa da cor do pelo. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Siga os cuidados de Filhotes, Adultos e Seniors, de acordo com a idade dele."
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. UNIVERSIDADE FEDERAL DE PERNAMBUCO. Repositório institucional (trabalho de conclusão de curso). Disponível em: https://repositorio.ufpe.br/jspui/bitstream/123456789/48988/1/TCC%20Cec%C3%ADlia%20de%20Queiroz%20Ramos.pdf. Acesso em: 17 dez. 2026.",
+   "2. CONFEDERAÇÃO BRASILEIRA DE CINOFILIA (CBKC). Disponível em: https://cbkc.org/racas/page/0. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Caramelo"
+ },
+ "cao-shih-tzu": {
+  "titulo": "Shih Tzu",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Veio do Tibete e é um cão pequeno, de 4,5 kg a 8 kg. É esperto, ativo, amigável e independente.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Veio do Tibete e é um cão pequeno, de 4,5 kg a 8 kg. É esperto, ativo, amigável e independente."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Shihtzu_%28cropped%29.jpg",
+    "x": "Shih Tzu.",
+    "credito": "Foto: Canino21, domínio público, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento do Reino Unido, a metade dos que morreram passou dos 12 anos e 8 meses."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Olhos: úlcera na córnea, uma ferida no olho que dói. Apareceu em cerca de 3 em cada 100 num ano, bem mais que na média dos cães (menos de 1 em cada 100)."
+     },
+     {
+      "t": "li",
+      "x": "Respiração: está entre as raças com a síndrome do focinho curto, que estreita a passagem do ar."
+     },
+     {
+      "t": "li",
+      "x": "Dentes: doença da gengiva foi o problema mais registrado, em quase 1 em cada 10 num ano."
+     },
+     {
+      "t": "li",
+      "x": "Glândulas do ânus entupidas (7 em cada 100) e hérnia no umbigo: os autores acham que a raça pode ter tendência."
+     },
+     {
+      "t": "li",
+      "x": "Pele: está entre as raças atingidas pela alergia de pele (atopia). Problema de ouvido também é comum."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antes de qualquer anestesia, avise se ele ronca, engasga ou cansa fácil. O focinho curto dificulta a passagem do ar, e a anestesia tem mais risco nesses cães."
+     },
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Olho vermelho, fechado, lacrimejando ou esbranquiçado: vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Escove os dentes e peça para olhar a boca em toda consulta."
+     },
+     {
+      "t": "li",
+      "x": "Arrastar o bumbum no chão pode ser glândula entupida. Leve para examinar, não aperte em casa."
+     },
+     {
+      "t": "li",
+      "x": "Evite passeio e brincadeira forte no calor. Cão de focinho curto tem mais risco de insolação."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha o peso certo e use peitoral no lugar da coleira de pescoço."
+     },
+     {
+      "t": "li",
+      "x": "Respiração muito barulhenta, língua roxa, desmaio ou cansaço com pouco esforço: vá ao veterinário na hora."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 4, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://www.fci.be/Nomenclature/Standards/208g09-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC10807147/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC5471714/. Acesso em: 17 dez. 2026.",
+   "4. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Brachycephalic Obstructive Airway Syndrome (BOAS). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/brachycephalic-obstructive-airway-syndrome-boas. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Atopic dermatitis (atopy). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/atopic-dermatitis-atopy. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Heatstroke: A medical emergency. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/heatstroke-medical-emergency. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Shih Tzu"
+ },
+ "cao-lhasa-apso": {
+  "titulo": "Lhasa Apso",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Veio do Tibete. É pequeno e firme, com 5,5 kg a 8 kg. É alegre e seguro, e fica um pouco desconfiado com estranhos.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Veio do Tibete. É pequeno e firme, com 5,5 kg a 8 kg. É alegre e seguro, e fica um pouco desconfiado com estranhos."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CopperLhasaApso.jpg/960px-CopperLhasaApso.jpg",
+    "x": "Lhasa Apso.",
+    "credito": "Foto: Colem, CC BY-SA 3.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Costuma viver de 12 a 15 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Olhos: a chance de úlcera na córnea foi quase 6 vezes a dos cães sem raça definida, num levantamento da Inglaterra."
+     },
+     {
+      "t": "li",
+      "x": "Respiração: está entre as raças com a síndrome do focinho curto."
+     },
+     {
+      "t": "li",
+      "x": "Joelho: a chance de ter a patela fora do lugar foi cerca de 3 vezes a dos cães sem raça definida."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 5, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antes de qualquer anestesia, avise se ele ronca, engasga ou cansa fácil. O focinho curto dificulta a passagem do ar, e a anestesia tem mais risco nesses cães."
+     },
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [5]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Escove o pelo todo dia, para não formar nó. A tosa mais curta facilita."
+     },
+     {
+      "t": "li",
+      "x": "Olho vermelho, fechado ou esbranquiçado: vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Se ele anda pulando numa pata de trás, peça para examinar os joelhos."
+     },
+     {
+      "t": "li",
+      "x": "Evite passeio e brincadeira forte no calor. Cão de focinho curto tem mais risco de insolação."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha o peso certo e use peitoral no lugar da coleira de pescoço."
+     },
+     {
+      "t": "li",
+      "x": "Respiração muito barulhenta, língua roxa, desmaio ou cansaço com pouco esforço: vá ao veterinário na hora."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 5, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://fci.be/Nomenclature/Standards/227g09-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). Is the Lhasa Apso the Right Breed for You? Disponível em: https://www.akc.org/expert-advice/dog-breeds/lhasa-apso-right-for-you/. Acesso em: 17 dez. 2026.",
+   "3. AMERICAN KENNEL CLUB (AKC). Facts About the Lhasa Apso That You May Not Know. Disponível em: https://www.akc.org/expert-advice/lifestyle/fun-facts-lhasa-apso/. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC5471714/. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Brachycephalic Obstructive Airway Syndrome (BOAS). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/brachycephalic-obstructive-airway-syndrome-boas. Acesso em: 17 dez. 2026.",
+   "6. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC4898461/. Acesso em: 17 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Heatstroke: A medical emergency. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/heatstroke-medical-emergency. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Lhasa Apso"
+ },
+ "cao-maltes": {
+  "titulo": "Maltês",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Veio da região central do Mediterrâneo. É um dos menores cães, com 3 kg a 4 kg. É vivo, carinhoso, calmo e inteligente.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Veio da região central do Mediterrâneo. É um dos menores cães, com 3 kg a 4 kg. É vivo, carinhoso, calmo e inteligente."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maltese_600.jpg",
+    "x": "Maltês.",
+    "credito": "Foto: Sannse, CC BY-SA 3.0, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Joelho: está entre as raças com mais tendência à patela que sai do lugar para dentro."
+     },
+     {
+      "t": "li",
+      "x": "Cérebro: num levantamento com hospitais da Inglaterra, foi uma das raças com mais chance de uma inflamação do cérebro sem causa conhecida (meningoencefalite). É grave."
+     },
+     {
+      "t": "li",
+      "x": "Dentes: raças pequenas, como o Maltês, podem ter dente que fica preso embaixo da gengiva."
+     },
+     {
+      "t": "li",
+      "x": "Hormônios: está entre as raças com mais diagnóstico de tireoide lenta (hipotireoidismo)."
+     },
+     {
+      "t": "li",
+      "x": "Intestino: pode ter mais gastroenterite hemorrágica, que começa de repente com vômito e fezes com sangue."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3, 4, 5, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Convulsão, andar em círculos, cabeça torta ou cegueira de repente: vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Vômito ou diarreia com sangue: vá na hora. Cão pequeno desidrata rápido."
+     },
+     {
+      "t": "li",
+      "x": "Peça para olhar os joelhos e os dentes nas consultas, e escove os dentes em casa. Se a gengiva está vermelha ou dói, pergunte ao veterinário antes de escovar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://dev.fci.be/Nomenclature/Standards/065g09-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "3. FRONTIERS IN VETERINARY SCIENCE. Frontiers. Disponível em: https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1710593/full. Acesso em: 17 dez. 2026.",
+   "4. MSD VETERINARY MANUAL. Dental Disorders of Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/dental-disorders-of-dogs. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypothyroidism. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hypothyroidism. Acesso em: 17 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Periodontal disease. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-topics/canine-health-information/periodontal-disease. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Maltês"
+ },
+ "cao-yorkshire": {
+  "titulo": "Yorkshire",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Nasceu no norte da Inglaterra. O padrão diz até 3,2 kg, mas na vida real muitos pesam perto de 5 kg. É confiante e cheio de energia.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Nasceu no norte da Inglaterra. O padrão diz até 3,2 kg, mas na vida real muitos pesam perto de 5 kg. É confiante e cheio de energia."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Adult_Yorkie.jpg/960px-Adult_Yorkie.jpg",
+    "x": "Yorkshire.",
+    "credito": "Foto: Dmitry Kalinin, CC BY 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Costuma viver bastante: num levantamento, a metade dos que morreram tinha mais de 13 anos e meio."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dentes: é o ponto mais fraco. Doença da gengiva foi registrada em 1 em cada 5 num só ano. Também é comum o dente de leite que não cai."
+     },
+     {
+      "t": "li",
+      "x": "Joelho: a chance de ter a patela fora do lugar foi 5,5 vezes a dos cães sem raça definida."
+     },
+     {
+      "t": "li",
+      "x": "Quadril: está entre as raças com a doença de Legg-Calvé-Perthes, que desgasta a cabeça do fêmur."
+     },
+     {
+      "t": "li",
+      "x": "Traqueia: colapso de traqueia, com tosse seca parecida com grasnado. É mais comum do meio da vida para a frente."
+     },
+     {
+      "t": "li",
+      "x": "Barriga: pancreatite é mais comum na raça, e a gastroenterite hemorrágica também pode ser."
+     },
+     {
+      "t": "li",
+      "x": "Pele: a micose pode demorar a sarar e se espalhar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5, 6, 7, 8, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Escove os dentes todo dia com pasta própria para cães e peça exame da boca em toda consulta."
+     },
+     {
+      "t": "li",
+      "x": "Use peitoral: a coleira aperta a traqueia."
+     },
+     {
+      "t": "li",
+      "x": "Combine a alimentação com o veterinário. Quem já teve pancreatite costuma precisar de comida com pouca gordura."
+     },
+     {
+      "t": "li",
+      "x": "Se ele manca ou pula numa pata, peça para examinar joelhos e quadril."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6, 7, 10]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. AMERICAN KENNEL CLUB (AKC). Yorkshire Terrier History: Where the Breed Originated. Disponível em: https://www.akc.org/expert-advice/dog-breeds/yorkshire-terrier-history/. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). Disponível em: https://images.akc.org/pdf/breeds/standards/YorkshireTerrier.pdf. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC12344897/. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC4898461/. Acesso em: 17 dez. 2026.",
+   "5. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Tracheal collapse. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/tracheal-collapse. Acesso em: 17 dez. 2026.",
+   "7. MSD VETERINARY MANUAL. Pancreatitis and Other Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/en/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "8. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026.",
+   "9. MSD VETERINARY MANUAL. Ringworm (Dermatophytosis) in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/ringworm-dermatophytosis-in-dogs. Acesso em: 17 dez. 2026.",
+   "10. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Periodontal disease. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-topics/canine-health-information/periodontal-disease. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Yorkshire"
+ },
+ "cao-poodle-toy-e-miniatura": {
+  "titulo": "Poodle (toy e miniatura)",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É muito inteligente, ativo e apegado às pessoas. O toy pesa cerca de 2 kg a 3 kg e o miniatura, de 4,5 kg a 7 kg. Vive de 10 a 18 anos.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É muito inteligente, ativo e apegado às pessoas. O toy pesa cerca de 2 kg a 3 kg e o miniatura, de 4,5 kg a 7 kg. Vive de 10 a 18 anos."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/BELLA_POSING_%2829855737317%29.jpg/960px-BELLA_POSING_%2829855737317%29.jpg",
+    "x": "Poodle miniatura.",
+    "credito": "Foto: Dorian Wallender, CC BY-SA 2.0, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Olhos: os dois tamanhos podem herdar a atrofia progressiva da retina. Os sinais costumam surgir entre 3 e 5 anos: primeiro ele enxerga mal no escuro, depois perde a visão."
+     },
+     {
+      "t": "li",
+      "x": "Joelho e quadril (toy): patela que sai do lugar e doença de Legg-Calvé-Perthes."
+     },
+     {
+      "t": "li",
+      "x": "Hormônios (miniatura): mais tendência a diabetes e à síndrome de Cushing."
+     },
+     {
+      "t": "li",
+      "x": "Traqueia (toy): colapso de traqueia, com tosse seca."
+     },
+     {
+      "t": "li",
+      "x": "Barriga: pancreatite é mais comum em Poodles. O miniatura também pode ter mais gastroenterite hemorrágica."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3, 4, 5, 6, 7, 8]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Esbarrar nos móveis à noite ou ter medo do escuro: peça exame dos olhos."
+     },
+     {
+      "t": "li",
+      "x": "Beber e urinar muito mais que o normal pode ser diabetes ou Cushing. Peça exame de sangue."
+     },
+     {
+      "t": "li",
+      "x": "Escove todo dia se o pelo for comprido."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha o peso certo e use peitoral. Quem já teve pancreatite costuma precisar de comida com pouca gordura: combine com o veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 4, 5, 6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. AMERICAN KENNEL CLUB (AKC). Is the Poodle the Right Dog Breed for You? Disponível em: https://www.akc.org/expert-advice/dog-breeds/poodle-right-for-you/. Acesso em: 17 dez. 2026.",
+   "2. MERCK VETERINARY MANUAL. The Ocular Fundus in Animals. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/eye-diseases-and-disorders/ophthalmology/the-ocular-fundus-in-animals?media=hybrid. Acesso em: 17 dez. 2026.",
+   "3. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "4. MSD VETERINARY MANUAL. Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "5. MSD VETERINARY MANUAL. Disorders of the Pituitary Gland in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pituitary-gland-in-dogs. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Tracheal collapse. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/tracheal-collapse. Acesso em: 17 dez. 2026.",
+   "7. MSD VETERINARY MANUAL. Pancreatitis and Other Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/en/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "8. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026."
+  ],
+  "nome": "Poodle (toy e miniatura)"
+ },
+ "cao-lulu-da-pomerania-spitz-alemao-anao": {
+  "titulo": "Lulu da Pomerânia (Spitz Alemão Anão)",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É um cão bem pequeno, de origem nórdica, com 1,4 kg a 3,2 kg. É alerta, curioso e inteligente. Costuma viver de 14 a 16 anos.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É um cão bem pequeno, de origem nórdica, com 1,4 kg a 3,2 kg. É alerta, curioso e inteligente. Costuma viver de 14 a 16 anos."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pomeranian.JPG",
+    "x": "Lulu da Pomerânia (Spitz Alemão Anão).",
+    "credito": "Foto: Blackoranges, domínio público, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1, 2]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Joelho: foi a raça com maior chance de patela fora do lugar num levantamento da Inglaterra, 6,5 vezes a dos cães sem raça definida."
+     },
+     {
+      "t": "li",
+      "x": "Traqueia: colapso de traqueia, com tosse seca parecida com grasnado. É mais comum do meio da vida para a frente."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Use peitoral, nunca coleira que aperte o pescoço."
+     },
+     {
+      "t": "li",
+      "x": "Tosse seca que volta, principalmente quando ele se agita: peça para examinar a traqueia e o coração."
+     },
+     {
+      "t": "li",
+      "x": "Se ele anda pulando numa pata de trás, peça para examinar os joelhos."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha o peso certo: ajuda os joelhos e a respiração."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. AMERICAN KENNEL CLUB (AKC). Disponível em: https://images.akc.org/pdf/breeds/standards/Pomeranian.pdf. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). How Long Do Dogs Live? Disponível em: https://www.akc.org/expert-advice/dog-breeds/how-long-do-dogs-live/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC4898461/. Acesso em: 17 dez. 2026.",
+   "4. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Tracheal collapse. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/tracheal-collapse. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Osteoarthritis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/osteoarthritis. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Lulu da Pomerânia (Spitz Alemão Anão)"
+ },
+ "cao-pinscher-miniatura": {
+  "titulo": "Pinscher miniatura",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É alemão e foi criado para caçar ratos. Não é um Dobermann pequeno. Pesa de 3,6 kg a 4,5 kg e é destemido, animado e cheio de si.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É alemão e foi criado para caçar ratos. Não é um Dobermann pequeno. Pesa de 3,6 kg a 4,5 kg e é destemido, animado e cheio de si."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Miniature_pinscher.jpg",
+    "x": "Pinscher miniatura.",
+    "credito": "Foto: Sebastian Wallin, CC BY 3.0, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1, 2, 3]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Quadril: está entre as raças com mais chance da doença de Legg-Calvé-Perthes, que desgasta a cabeça do fêmur no cão jovem."
+     },
+     {
+      "t": "li",
+      "x": "Doença genética rara de armazenamento (mucopolissacaridose), que faz mancar."
+     },
+     {
+      "t": "li",
+      "x": "Intestino: pode ter mais gastroenterite hemorrágica, que começa de repente com vômito e fezes com sangue."
+     },
+     {
+      "t": "li",
+      "x": "Hormônios: já foi descrito nanismo por falha da hipófise."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 5, 6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Filhote ou jovem que manca de uma pata de trás: peça exame e radiografia do quadril."
+     },
+     {
+      "t": "li",
+      "x": "Vômito ou diarreia com sangue: vá ao veterinário na hora. Cão pequeno desidrata rápido."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. AMERICAN KENNEL CLUB (AKC). Disponível em: https://images.akc.org/pdf/AKC_breeds_vetoutreach.pdf. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). Disponível em: https://images.akc.org/pdf/breeds/standards/MiniaturePinscher.pdf. Acesso em: 17 dez. 2026.",
+   "3. AMERICAN KENNEL CLUB (AKC). Breed Weight Chart. Disponível em: https://www.akc.org/expert-advice/lifestyle/breed-weight-chart/. Acesso em: 17 dez. 2026.",
+   "4. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "5. MERCK VETERINARY MANUAL. Table: Breeds of Dogs Prone to Genetic Storage Diseases-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/breeds-of-dogs-prone-to-genetic-storage-diseases. Acesso em: 17 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026.",
+   "7. MSD VETERINARY MANUAL. Disorders of the Pituitary Gland in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pituitary-gland-in-dogs. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Pinscher miniatura"
+ },
+ "cao-dachshund-salsicha": {
+  "titulo": "Dachshund (salsicha)",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É alemão e foi criado para caçar texugo dentro da toca. Pesa de 5 kg a 14,5 kg, conforme o tamanho. É corajoso e independente.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É alemão e foi criado para caçar texugo dentro da toca. Pesa de 5 kg a 14,5 kg, conforme o tamanho. É corajoso e independente."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg/960px-%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg",
+    "x": "Dachshund de pelo curto.",
+    "credito": "Foto: Katemil94, CC BY-SA 4.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "O miniatura vive muito: num levantamento, a metade passou dos 14 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Coluna: a doença do disco, que inclui a hérnia, é o grande risco. Num levantamento respondido por donos de 2.031 cães, quase 16 em cada 100 já tinham tido o diagnóstico. O de pelo liso tem mais problema que o de pelo longo ou duro."
+     },
+     {
+      "t": "li",
+      "x": "Hormônios: mais tendência a diabetes e à síndrome de Cushing."
+     },
+     {
+      "t": "li",
+      "x": "Barriga: pancreatite é mais comum na raça."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: o miniatura de pelo longo pode herdar a atrofia progressiva da retina."
+     },
+     {
+      "t": "li",
+      "x": "Patas e ombro: pode herdar patas da frente tortas e ombro instável."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 5, 6, 7, 8, 9, 10]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Dor nas costas, andar cambaleando, arrastar as patas de trás ou não conseguir urinar: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha o peso certo e exercício todo dia, na medida que o veterinário indicar. No levantamento, cães que se mexiam mais de 1 hora por dia tinham menos diagnóstico. Isso não mostra que o exercício foi a causa."
+     },
+     {
+      "t": "li",
+      "x": "Escada e sofá: o levantamento não provou que proibir evita a hérnia. Converse com o veterinário sobre o seu cão."
+     },
+     {
+      "t": "li",
+      "x": "Para pegar no colo, apoie o peito e o bumbum ao mesmo tempo."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. AMERICAN KENNEL CLUB (AKC). Dachshund History: Where the Breed Originated. Disponível em: https://www.akc.org/expert-advice/dog-breeds/dachshund-history/. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). Breed Weight Chart. Disponível em: https://www.akc.org/expert-advice/lifestyle/breed-weight-chart/. Acesso em: 17 dez. 2026.",
+   "3. SCIENTIFIC REPORTS. Longevity of companion dog breeds: those at risk from early death. Disponível em: https://www.nature.com/articles/s41598-023-50458-w. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC5097381/. Acesso em: 17 dez. 2026.",
+   "5. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC13421367/. Acesso em: 17 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "7. MSD VETERINARY MANUAL. Disorders of the Pituitary Gland in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pituitary-gland-in-dogs. Acesso em: 17 dez. 2026.",
+   "8. MSD VETERINARY MANUAL. Pancreatitis and Other Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/en/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "9. MERCK VETERINARY MANUAL. The Ocular Fundus in Animals. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/eye-diseases-and-disorders/ophthalmology/the-ocular-fundus-in-animals?media=hybrid. Acesso em: 17 dez. 2026.",
+   "10. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Dachshund (salsicha)"
+ },
+ "cao-buldogue-frances": {
+  "titulo": "Buldogue Francês",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É francês, pequeno e pesado: de 9 kg a 14 kg o macho e de 8 kg a 13 kg a fêmea. É sociável e brincalhão.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É francês, pequeno e pesado: de 9 kg a 14 kg o macho e de 8 kg a 13 kg a fêmea. É sociável e brincalhão."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/2008-07-28_Dog_at_Frolick_Field.jpg/960px-2008-07-28_Dog_at_Frolick_Field.jpg",
+    "x": "Buldogue Francês.",
+    "credito": "Foto: Ildar Sagdejev (Specious), CC BY-SA 4.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento do Reino Unido, a metade viveu menos de 10 anos, uma das vidas mais curtas entre as raças."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Respiração: é um dos principais problemas. A chance de ter narinas estreitas foi 42 vezes a dos outros cães, e a da síndrome do focinho curto, 31 vezes."
+     },
+     {
+      "t": "li",
+      "x": "Pele: inflamação nas dobras, com chance 11 vezes maior."
+     },
+     {
+      "t": "li",
+      "x": "Ouvido: secreção, com chance 14 vezes maior."
+     },
+     {
+      "t": "li",
+      "x": "Parto difícil: chance 9 vezes maior."
+     },
+     {
+      "t": "li",
+      "x": "Joelho: patela fora do lugar, com chance 5 vezes maior que a dos cães sem raça definida."
+     },
+     {
+      "t": "li",
+      "x": "Cérebro: mais chance de uma inflamação sem causa conhecida (meningoencefalite), que é grave."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antes de qualquer anestesia, avise se ele ronca, engasga ou cansa fácil. O focinho curto dificulta a passagem do ar, e a anestesia tem mais risco nesses cães."
+     },
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Evite passeio e brincadeira forte no calor. Cão de focinho curto tem mais risco de insolação."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha o peso certo e use peitoral no lugar da coleira de pescoço."
+     },
+     {
+      "t": "li",
+      "x": "Respiração muito barulhenta, língua roxa, desmaio ou cansaço com pouco esforço: vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Limpe e seque as dobras do rosto, do jeito que o veterinário ensinar."
+     },
+     {
+      "t": "li",
+      "x": "Peça uma avaliação da respiração ainda jovem: tratar cedo dá resultado melhor."
+     },
+     {
+      "t": "li",
+      "x": "Não cruze cão que respira mal ou que precisou operar para respirar. Cão com traqueia estreita também não deve cruzar. Nos outros, só com acompanhamento veterinário."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://www.fci.be/Nomenclature/Standards/101g09-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. SCIENTIFIC REPORTS. Longevity of companion dog breeds: those at risk from early death. Disponível em: https://www.nature.com/articles/s41598-023-50458-w. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC8675495/. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC4898461/. Acesso em: 17 dez. 2026.",
+   "5. FRONTIERS IN VETERINARY SCIENCE. Frontiers. Disponível em: https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1710593/full. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Brachycephalic Obstructive Airway Syndrome (BOAS). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/brachycephalic-obstructive-airway-syndrome-boas. Acesso em: 17 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Heatstroke: A medical emergency. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/heatstroke-medical-emergency. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Buldogue Francês"
+ },
+ "cao-pug": {
+  "titulo": "Pug",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Veio da China. O peso ideal é de 6,3 kg a 8,1 kg. É alegre, carinhoso e de bom gênio.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Veio da China. O peso ideal é de 6,3 kg a 8,1 kg. É alegre, carinhoso e de bom gênio."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Mops_oct09_cropped2.jpg/960px-Mops_oct09_cropped2.jpg",
+    "x": "Pug.",
+    "credito": "Foto: Dagur Brynjólfsson e Anka Friedrich, CC BY-SA 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento do Reino Unido, a metade passou dos 11 anos e meio."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Respiração: a chance de ter a síndrome do focinho curto foi 54 vezes a dos outros cães, e a de narinas estreitas, 51 vezes."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: úlcera na córnea, com chance 13 vezes maior. O olho saltado se machuca fácil."
+     },
+     {
+      "t": "li",
+      "x": "Pele: inflamação nas dobras, com chance 11 vezes maior."
+     },
+     {
+      "t": "li",
+      "x": "Peso: a obesidade é comum e piora a respiração."
+     },
+     {
+      "t": "li",
+      "x": "Ossos: displasia do cotovelo, doença de Legg-Calvé-Perthes e patela fora do lugar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5, 6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Antes de qualquer anestesia, avise se ele ronca, engasga ou cansa fácil. O focinho curto dificulta a passagem do ar, e a anestesia tem mais risco nesses cães."
+     },
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Evite passeio e brincadeira forte no calor. Cão de focinho curto tem mais risco de insolação."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha o peso certo e use peitoral no lugar da coleira de pescoço."
+     },
+     {
+      "t": "li",
+      "x": "Respiração muito barulhenta, língua roxa, desmaio ou cansaço com pouco esforço: vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Olho vermelho, fechado ou esbranquiçado: vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Limpe e seque as dobras do rosto, do jeito que o veterinário ensinar."
+     },
+     {
+      "t": "li",
+      "x": "Pese todo mês e conte os petiscos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 8]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://www.fci.be/Nomenclature/Standards/253g09-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. SCIENTIFIC REPORTS. Longevity of companion dog breeds: those at risk from early death. Disponível em: https://www.nature.com/articles/s41598-023-50458-w. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC9115981/. Acesso em: 17 dez. 2026.",
+   "4. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Brachycephalic Obstructive Airway Syndrome (BOAS). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/brachycephalic-obstructive-airway-syndrome-boas. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Elbow dysplasia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/elbow-dysplasia. Acesso em: 17 dez. 2026.",
+   "6. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "7. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC4898461/. Acesso em: 17 dez. 2026.",
+   "8. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Heatstroke: A medical emergency. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/heatstroke-medical-emergency. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Pug"
+ },
+ "cao-golden-retriever": {
+  "titulo": "Golden Retriever",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Nasceu na Grã-Bretanha. É grande: de 25 kg a 34 kg. É gentil, amigo e confiante.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Nasceu na Grã-Bretanha. É grande: de 25 kg a 34 kg. É gentil, amigo e confiante."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg",
+    "x": "Golden Retriever.",
+    "credito": "Foto: Janneke Vreugdenhil e Anka Friedrich, domínio público, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1, 2]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Quadril e cotovelo: a displasia atinge cerca de 1 em cada 5 Goldens americanos. Num programa de cães-guia, o Golden teve mais displasia do quadril que o Labrador."
+     },
+     {
+      "t": "li",
+      "x": "Câncer: num levantamento de 1998 com Goldens americanos, foi a causa de 6 em cada 10 mortes. O mais comum foi o hemangiossarcoma, um tumor dos vasos de sangue."
+     },
+     {
+      "t": "li",
+      "x": "Pele e ouvido: alergia de pele, ferida que aparece rápido de tanto coçar e infecção de ouvido que volta."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: catarata, doenças da retina e glaucoma."
+     },
+     {
+      "t": "li",
+      "x": "Hormônios: tireoide lenta (hipotireoidismo)."
+     },
+     {
+      "t": "li",
+      "x": "Nervos: epilepsia é mais comum na raça."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5, 6, 7, 8]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais de displasia: levanta com dificuldade, corre com as duas patas de trás juntas, manca, evita escada ou pulo. Só o veterinário confirma, com exame e radiografia."
+     },
+     {
+      "t": "li",
+      "x": "Filhote magro na medida certa: filhote gordo força as juntas."
+     },
+     {
+      "t": "li",
+      "x": "Piso liso: ponha tapete antiderrapante onde ele anda, levanta e come. Cão com dor nas juntas escorrega mais."
+     },
+     {
+      "t": "li",
+      "x": "Gengiva branca, fraqueza ou barriga inchada de repente: vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Caroço novo: mostre ao veterinário, mesmo pequeno."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [5, 9, 10, 11]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://www.fci.be/Nomenclature/Standards/111g08-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). Breed Weight Chart. Disponível em: https://www.akc.org/expert-advice/lifestyle/breed-weight-chart/. Acesso em: 17 dez. 2026.",
+   "3. UC DAVIS VETERINARY GENETICS LABORATORY. Genetic Diversity Testing for Golden Retrievers. Disponível em: https://vgl.vetmed.ucdavis.edu/sites/g/files/dgvnsk15116/files/media/documents/GoldenRetriever20191009_0.pdf. Acesso em: 17 dez. 2026.",
+   "4. ANIMALS (MDPI). Fleece-Lined Whelping Pools Associated with Reduced Incidence of Canine Hip Dysplasia in a Guide Dog Program. Disponível em: https://www.mdpi.com/2076-2615/15/2/152. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hemangiosarcoma in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hemangiosarcoma-dogs. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Atopic dermatitis (atopy). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/atopic-dermatitis-atopy. Acesso em: 17 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypothyroidism. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hypothyroidism. Acesso em: 17 dez. 2026.",
+   "8. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Idiopathic epilepsy in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/idiopathic-epilepsy-dogs. Acesso em: 17 dez. 2026.",
+   "9. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Canine hip dysplasia (CHD). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/canine-hip-dysplasia-chd. Acesso em: 17 dez. 2026.",
+   "10. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Elbow dysplasia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/elbow-dysplasia. Acesso em: 17 dez. 2026.",
+   "11. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Osteoarthritis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/osteoarthritis. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Golden Retriever"
+ },
+ "cao-labrador": {
+  "titulo": "Labrador",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Nasceu na Grã-Bretanha. É grande: perto de 35 kg o macho e 30 kg a fêmea. É dócil, ama água e quer agradar.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Nasceu na Grã-Bretanha. É grande: perto de 35 kg o macho e 30 kg a fêmea. É dócil, ama água e quer agradar."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Labrador_on_Quantock_%282175262184%29.jpg/960px-Labrador_on_Quantock_%282175262184%29.jpg",
+    "x": "Labrador.",
+    "credito": "Foto: IDS.photos, CC BY-SA 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento, a metade dos que morreram tinha mais de 12 anos. Os de cor chocolate viveram um pouco menos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Juntas: a chance de doença no cotovelo foi quase 6 vezes a dos cães sem raça definida. A displasia do quadril também é comum."
+     },
+     {
+      "t": "li",
+      "x": "Peso: tem tendência a engordar, e o peso piora as juntas."
+     },
+     {
+      "t": "li",
+      "x": "Ouvido: infecção foi o problema mais registrado, em 1 em cada 10 num ano."
+     },
+     {
+      "t": "li",
+      "x": "Pele: a raça pode ter alergia de pele (atopia)."
+     },
+     {
+      "t": "li",
+      "x": "Joelho: mais chance de romper o ligamento cruzado."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: pode herdar a atrofia progressiva da retina."
+     },
+     {
+      "t": "li",
+      "x": "Nervos e câncer: epilepsia e hemangiossarcoma são mais comuns na raça."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3, 4, 5, 6, 7, 8, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Meça a ração e conte os petiscos. Manter o peso certo ajuda as juntas dele."
+     },
+     {
+      "t": "li",
+      "x": "Filhote magro na medida certa, sem faltar nutriente."
+     },
+     {
+      "t": "li",
+      "x": "Piso liso: ponha tapete antiderrapante onde ele anda, levanta e come."
+     },
+     {
+      "t": "li",
+      "x": "Manca ou levanta com dificuldade: peça exame de quadril, joelho e cotovelo."
+     },
+     {
+      "t": "li",
+      "x": "Seque as orelhas depois da água. Coceira ou mau cheiro no ouvido pede consulta."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 10, 11]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://www.fci.be/Nomenclature/Standards/122g08-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC6196571/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7371807/. Acesso em: 17 dez. 2026.",
+   "4. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Canine hip dysplasia (CHD). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/canine-hip-dysplasia-chd. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Atopic dermatitis (atopy). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/atopic-dermatitis-atopy. Acesso em: 17 dez. 2026.",
+   "6. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "7. MERCK VETERINARY MANUAL. The Ocular Fundus in Animals. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/eye-diseases-and-disorders/ophthalmology/the-ocular-fundus-in-animals?media=hybrid. Acesso em: 17 dez. 2026.",
+   "8. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Idiopathic epilepsy in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/idiopathic-epilepsy-dogs. Acesso em: 17 dez. 2026.",
+   "9. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hemangiosarcoma in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hemangiosarcoma-dogs. Acesso em: 17 dez. 2026.",
+   "10. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Elbow dysplasia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/elbow-dysplasia. Acesso em: 17 dez. 2026.",
+   "11. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Osteoarthritis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/osteoarthritis. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Labrador"
+ },
+ "cao-pastor-alemao": {
+  "titulo": "Pastor Alemão",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É alemão e trabalha com gente há mais de um século. O macho pesa de 30 kg a 40 kg e a fêmea, de 22 kg a 32 kg. É atento, seguro e equilibrado.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É alemão e trabalha com gente há mais de um século. O macho pesa de 30 kg a 40 kg e a fêmea, de 22 kg a 32 kg. É atento, seguro e equilibrado."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/German_Shepherd_-_DSC_0346_%2810096362833%29.jpg",
+    "x": "Pastor Alemão.",
+    "credito": "Foto: gomagoti, CC BY-SA 2.5, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento, a metade dos que morreram tinha mais de 10 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Quadril e cotovelo: a displasia é comum na raça. A chance de doença no cotovelo foi 4 vezes a dos cães sem raça definida."
+     },
+     {
+      "t": "li",
+      "x": "Barriga: está entre as raças mais atingidas pela torção do estômago, que pode matar e pede atendimento na hora."
+     },
+     {
+      "t": "li",
+      "x": "Digestão: pode faltar enzima do pâncreas. Ele come muito, emagrece e faz fezes moles e volumosas."
+     },
+     {
+      "t": "li",
+      "x": "Infecções: risco maior de parvovirose. A erliquiose, uma das doenças do carrapato, tem mais chance de virar crônica."
+     },
+     {
+      "t": "li",
+      "x": "Ouvido: infecção foi o problema mais registrado."
+     },
+     {
+      "t": "li",
+      "x": "Ossos do jovem: pode ter panosteíte, uma inflamação dos ossos longos do cão grande em crescimento, de 6 a 16 meses, com manqueira e dor que vão e voltam. Na raça, a genética parece pesar."
+     },
+     {
+      "t": "li",
+      "x": "Nervos e câncer: mielopatia degenerativa, que enfraquece as patas de trás do cão mais velho, e hemangiossarcoma."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3, 4, 5, 6, 7, 8, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Existe um gene, o MDR1, que deixa alguns cães pastores sensíveis a certos remédios, como a ivermectina. Um levantamento com 55 Pastores Alemães do Brasil não achou a alteração em nenhum. Isso não garante que o seu não tenha: existe teste genético."
+     },
+     {
+      "t": "li",
+      "x": "Use vermífugo e remédio contra carrapato só com o veterinário, e na quantidade que ele indicar para o peso."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [10]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Barriga inchada, ânsia sem vomitar e inquietação podem ser torção do estômago. Vá ao veterinário na hora."
+     },
+     {
+      "t": "li",
+      "x": "Sinais de displasia: corre com as duas patas de trás juntas, levanta com dificuldade, manca, evita escada. Só o veterinário confirma, com exame e radiografia."
+     },
+     {
+      "t": "li",
+      "x": "Piso liso: ponha tapete antiderrapante. Peso certo alivia as juntas."
+     },
+     {
+      "t": "li",
+      "x": "Divida a comida em mais de uma refeição por dia e não deixe comer correndo."
+     },
+     {
+      "t": "li",
+      "x": "Complete as vacinas do filhote e previna o carrapato o ano todo."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 5, 7, 11]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://fci.be/Nomenclature/Standards/166g01-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC5532765/. Acesso em: 17 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Canine hip dysplasia (CHD). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/canine-hip-dysplasia-chd. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7371807/. Acesso em: 17 dez. 2026.",
+   "5. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. Pancreatitis and Other Disorders of the Pancreas in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/en/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs. Acesso em: 17 dez. 2026.",
+   "7. MSD VETERINARY MANUAL. Ehrlichiosis and Related Infections in Dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/ehrlichiosis-and-related-infections-in-dogs. Acesso em: 17 dez. 2026.",
+   "8. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hemangiosarcoma in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hemangiosarcoma-dogs. Acesso em: 17 dez. 2026.",
+   "9. MSD VETERINARY MANUAL. Bone disorders in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/bone-disorders-in-dogs. Acesso em: 16 dez. 2026.",
+   "10. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC6067530/. Acesso em: 17 dez. 2026.",
+   "11. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Osteoarthritis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/osteoarthritis. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Pastor Alemão"
+ },
+ "cao-rottweiler": {
+  "titulo": "Rottweiler",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É alemão, forte e pesado: perto de 50 kg o macho e 42 kg a fêmea. É calmo, dedicado e gosta de trabalhar.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É alemão, forte e pesado: perto de 50 kg o macho e 42 kg a fêmea. É calmo, dedicado e gosta de trabalhar."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Rottweiler_standing_facing_left.jpg/960px-Rottweiler_standing_facing_left.jpg",
+    "x": "Rottweiler.",
+    "credito": "Foto: Dr. Manfred Herrmann (ADRK), CC BY-SA 3.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento, a metade dos que morreram tinha mais de 9 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Juntas: a chance de doença no cotovelo foi 6 vezes a dos cães sem raça definida, a maior entre as raças do levantamento. A displasia do quadril também é comum."
+     },
+     {
+      "t": "li",
+      "x": "Joelho: mais chance de romper o ligamento cruzado."
+     },
+     {
+      "t": "li",
+      "x": "Câncer: foi a causa de 1 em cada 3 mortes com motivo registrado. O tumor de osso (osteossarcoma) pesa na raça."
+     },
+     {
+      "t": "li",
+      "x": "Infecção: risco maior de parvovirose."
+     },
+     {
+      "t": "li",
+      "x": "Peso e ouvido: obesidade e infecção de ouvido estão entre os problemas mais comuns."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3, 4, 5, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Pata inchada ou mancar que não passa: peça radiografia logo. Pode ser junta, ligamento ou tumor de osso."
+     },
+     {
+      "t": "li",
+      "x": "Filhote magro na medida certa: crescer gordo força as juntas."
+     },
+     {
+      "t": "li",
+      "x": "Piso liso: ponha tapete antiderrapante."
+     },
+     {
+      "t": "li",
+      "x": "Complete as vacinas do filhote. Antes disso, apresente pessoas, sons e lugares limpos, longe de cães desconhecidos."
+     },
+     {
+      "t": "li",
+      "x": "Eduque desde filhote, com recompensa e sem castigo."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 6, 7, 8]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://dev.fci.be/Nomenclature/Standards/147g02-en.pdf. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC5698930/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7371807/. Acesso em: 17 dez. 2026.",
+   "4. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Canine hip dysplasia (CHD). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/canine-hip-dysplasia-chd. Acesso em: 17 dez. 2026.",
+   "5. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Elbow dysplasia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/elbow-dysplasia. Acesso em: 17 dez. 2026.",
+   "8. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Osteoarthritis. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/osteoarthritis. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Rottweiler"
+ },
+ "cao-border-collie": {
+  "titulo": "Border Collie",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Nasceu na Grã-Bretanha para pastorear. Pesa de 14 kg a 25 kg. É muito inteligente e precisa de tarefa e exercício todo dia.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Nasceu na Grã-Bretanha para pastorear. Pesa de 14 kg a 25 kg. É muito inteligente e precisa de tarefa e exercício todo dia."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Border_Collie_600.jpg",
+    "x": "Border Collie.",
+    "credito": "Foto: Sannse, CC BY-SA 3.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento, a metade passou dos 13 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3, 4]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nervos: epilepsia é mais comum na raça."
+     },
+     {
+      "t": "li",
+      "x": "Doença genética de armazenamento (lipofuscinose): está entre as raças com tendência."
+     },
+     {
+      "t": "li",
+      "x": "Hormônios: tireoide lenta (hipotireoidismo)."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [5, 6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Existe um gene, o MDR1, que deixa alguns cães pastores sensíveis a certos remédios, como a ivermectina. Um levantamento com 77 Border Collies do Brasil não achou a alteração em nenhum. Isso não garante que o seu não tenha: existe teste genético. No Collie, que é outra raça, a alteração é muito comum."
+     },
+     {
+      "t": "li",
+      "x": "Use vermífugo e remédio contra carrapato só com o veterinário, e na quantidade que ele indicar para o peso."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [8]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Convulsão: afaste os móveis, não ponha a mão na boca dele, marque o tempo e filme. Toda convulsão é caso de veterinário na hora, mesmo se a crise passar."
+     },
+     {
+      "t": "li",
+      "x": "Mais de 5 minutos, ou mais de uma em 24 horas, é risco de vida: corra para o pronto-socorro."
+     },
+     {
+      "t": "li",
+      "x": "Dê exercício e desafio para a cabeça todo dia. Sem ocupação, ele arruma confusão."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. FÉDÉRATION CYNOLOGIQUE INTERNATIONALE (FCI). Padrão da raça. Disponível em: https://www.fci.be/en/nomenclature/BORDER-COLLIE-297.html. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). Breed Weight Chart. Disponível em: https://www.akc.org/expert-advice/lifestyle/breed-weight-chart/. Acesso em: 17 dez. 2026.",
+   "3. AMERICAN KENNEL CLUB (AKC). Border Collie Dog Breed Information. Disponível em: https://www.akc.org/dog-breeds/border-collie/. Acesso em: 17 dez. 2026.",
+   "4. SCIENTIFIC REPORTS. Longevity of companion dog breeds: those at risk from early death. Disponível em: https://www.nature.com/articles/s41598-023-50458-w. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Idiopathic epilepsy in dogs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/idiopathic-epilepsy-dogs. Acesso em: 17 dez. 2026.",
+   "6. MERCK VETERINARY MANUAL. Table: Breeds of Dogs Prone to Genetic Storage Diseases-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/breeds-of-dogs-prone-to-genetic-storage-diseases. Acesso em: 17 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypothyroidism. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hypothyroidism. Acesso em: 17 dez. 2026.",
+   "8. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC6067530/. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Border Collie"
+ },
+ "cao-pit-bull": {
+  "titulo": "Pit Bull",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, BARRIGA INCHADA TENTANDO VOMITAR SEM SAIR NADA, FORÇA PARA URINAR SEM SAIR XIXI, FILHOTE COM VÔMITO E DIARREIA COM SANGUE, 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É o nome popular de raças parecidas. A CBKC lista o American Pit Bull Terrier e o American Staffordshire Terrier.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É o nome popular de raças parecidas. A CBKC lista o American Pit Bull Terrier e o American Staffordshire Terrier."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/001_American_Pit_Bull_Terrier.jpg/960px-001_American_Pit_Bull_Terrier.jpg",
+    "x": "Pit Bull.",
+    "credito": "Foto: geoggirl, CC BY 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "O Staffordshire pesa de 18 kg a 32 kg. Há pouca informação sobre o Pit Bull em si, então dizemos de qual raça é cada informação."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Infecção (American Pit Bull Terrier): risco maior de parvovirose."
+     },
+     {
+      "t": "li",
+      "x": "Pele (Pit Bull): está entre as raças atingidas pela alergia de pele. No levantamento de João Pessoa, foi a segunda mais vista entre os casos de sarna demodécica."
+     },
+     {
+      "t": "li",
+      "x": "Joelho (American Staffordshire): mais chance de romper o ligamento cruzado."
+     },
+     {
+      "t": "li",
+      "x": "Nervos (Pit Bull): uma alteração genética ligada à mielopatia degenerativa foi achada em cães do Uruguai. Ter a alteração não quer dizer que vai adoecer."
+     },
+     {
+      "t": "li",
+      "x": "Nervos (American Staffordshire): existe uma doença hereditária que tira o equilíbrio do cão adulto."
+     },
+     {
+      "t": "li",
+      "x": "Staffordshire Bull Terrier, primo inglês: convulsão com chance 2 vezes a dos outros cães. No mesmo levantamento, não houve diferença clara de agressividade para os outros cães."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5, 6, 7, 8, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Complete as vacinas do filhote. Antes disso, apresente pessoas, sons e lugares limpos, longe de cães desconhecidos."
+     },
+     {
+      "t": "li",
+      "x": "Coceira, falha no pelo ou ferida: peça exame da pele."
+     },
+     {
+      "t": "li",
+      "x": "Manca de uma pata de trás: peça exame do joelho."
+     },
+     {
+      "t": "li",
+      "x": "Anda cambaleando ou perde o equilíbrio: leve ao veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Eduque desde filhote, com recompensa e sem castigo."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo cão",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Cães (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. CONFEDERAÇÃO BRASILEIRA DE CINOFILIA (CBKC). Disponível em: https://cbkc.org/racas/page/0. Acesso em: 17 dez. 2026.",
+   "2. AMERICAN KENNEL CLUB (AKC). Breed Weight Chart. Disponível em: https://www.akc.org/expert-advice/lifestyle/breed-weight-chart/. Acesso em: 17 dez. 2026.",
+   "3. MSD VETERINARY MANUAL. Disorders of the stomach and intestines in dogs. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs. Acesso em: 16 dez. 2026.",
+   "4. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Atopic dermatitis (atopy). Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/atopic-dermatitis-atopy. Acesso em: 17 dez. 2026.",
+   "5. SCIELO BRASIL. Artigo científico. Disponível em: https://www.scielo.br/j/abmvz/a/wqkfqZ9pYPtc3fpSVWXc4cH/?format=pdf&lang=pt. Acesso em: 17 dez. 2026.",
+   "6. MERCK VETERINARY MANUAL. Table: Heritable Conformational Conditions Resulting in Canine Osteoarthritis-Merck Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.merckvetmanual.com/multimedia/table/heritable-conformational-conditions-resulting-in-canine-osteoarthritis. Acesso em: 17 dez. 2026.",
+   "7. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC13002109/. Acesso em: 17 dez. 2026.",
+   "8. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC12656862/. Acesso em: 17 dez. 2026.",
+   "9. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7510130/. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Pit Bull"
+ },
+ "gato-sem-raca-definida-srd": {
+  "titulo": "Sem raça definida (SRD)",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É o gato sem raça definida. Não tem peso nem jeito padrão.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É o gato sem raça definida. Não tem peso nem jeito padrão."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Three_stray_cats_in_Japan_street%2C_August_2014.jpg/960px-Three_stray_cats_in_Japan_street%2C_August_2014.jpg",
+    "x": "Gatos sem raça definida.",
+    "credito": "Foto: torne, CC BY 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento do Reino Unido, a expectativa de vida ao nascer foi de quase 12 anos, maior que a de várias raças."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Não ser de raça não protege de tudo: diabetes, rim, gengiva e obesidade também aparecem nele. Veja as doenças comuns do gato."
+     },
+     {
+      "t": "li",
+      "x": "Gato todo branco de dois olhos azuis: de 65 a 85 em cada 100 são surdos. Em alguns, a surdez é de um ouvido só."
+     },
+     {
+      "t": "li",
+      "x": "Gato branco ou de pele clara: mais câncer de pele por causa do sol, em orelha, nariz e pálpebra."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Se ele é branco, evite sol forte. Ferida ou casquinha na orelha ou no nariz que não sara pede consulta logo."
+     },
+     {
+      "t": "li",
+      "x": "Gato surdo deve viver dentro de casa, porque não ouve carro nem cachorro."
+     },
+     {
+      "t": "li",
+      "x": "Mantenha castrado e no peso certo: no levantamento, gatos castrados e de peso adequado viveram mais."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC11156239/. Acesso em: 17 dez. 2026.",
+   "2. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Ask Elizabeth: White Cats and Blindness/Deafness. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ask-elizabeth-white-cats-and-blindnessdeafness. Acesso em: 17 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Squamous Cell Cancer: Dangerous. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/squamous-cell-cancer-dangerous. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Sem raça definida (SRD)"
+ },
+ "gato-siames": {
+  "titulo": "Siamês",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Veio da Tailândia. É magro, comprido, falante e gosta de companhia.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Veio da Tailândia. É magro, comprido, falante e gosta de companhia."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG",
+    "x": "Siamês.",
+    "credito": "Foto: Meekahoo, CC BY-SA 3.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No levantamento do Reino Unido, a expectativa de vida ao nascer foi de quase 12 anos, perto da do gato sem raça."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Mama: o risco de câncer é o dobro do das outras raças, e ele aparece mais cedo."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: mais chance de sequestro da córnea, uma mancha escura no olho que dói."
+     },
+     {
+      "t": "li",
+      "x": "Pulmão: o Manual MSD põe a raça entre as mais atingidas pela asma, mas isso ainda não está provado."
+     },
+     {
+      "t": "li",
+      "x": "Fígado: pode herdar a amiloidose, em que uma proteína se acumula no órgão."
+     },
+     {
+      "t": "li",
+      "x": "Comportamento: mania de chupar ou comer lã e tecido, que pode entupir o intestino."
+     },
+     {
+      "t": "li",
+      "x": "Doenças genéticas de armazenamento: está entre as raças com tendência."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5, 6, 7, 8, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Uma vez por semana, passe a mão ao longo da barriga, onde ficam as mamas. Qualquer carocinho pede consulta logo."
+     },
+     {
+      "t": "li",
+      "x": "Converse com o veterinário sobre castrar cedo: diminui muito o risco de câncer de mama."
+     },
+     {
+      "t": "li",
+      "x": "Tosse ou chiado: leve ao veterinário. Respiração de boca aberta ou falta de ar: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Guarde lã, meia e elástico, e ofereça brinquedo e companhia."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 6, 8]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. THE CAT FANCIERS' ASSOCIATION (CFA). Siamese. Disponível em: https://cfa.org/breed/siamese/. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC11156239/. Acesso em: 17 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Mammary Tumors. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/mammary-tumors. Acesso em: 17 dez. 2026.",
+   "4. MSD VETERINARY MANUAL. Disorders of the Cornea in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/eye-disorders-of-cats/disorders-of-the-cornea-in-cats?ruleredirectid=458. Acesso em: 17 dez. 2026.",
+   "5. MSD VETERINARY MANUAL. Tracheobronchitis (Bronchitis, Bronchial Asthma) in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/tracheobronchitis-bronchitis-bronchial-asthma-in-cats. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Feline Asthma: What You Need To Know. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-asthma-what-you-need-know. Acesso em: 17 dez. 2026.",
+   "7. MSD VETERINARY MANUAL. Disorders of the Liver and Gallbladder in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/digestive-disorders-of-cats/disorders-of-the-liver-and-gallbladder-in-cats. Acesso em: 17 dez. 2026.",
+   "8. MSD VETERINARY MANUAL. Behavior Problems in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/behavior-of-cats/behavior-problems-in-cats. Acesso em: 17 dez. 2026.",
+   "9. MSD VETERINARY MANUAL. Table: Breeds of Cats Prone to Genetic Storage Diseases-MSD Veterinary Manual. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/multimedia/table/breeds-of-cats-prone-to-genetic-storage-diseases. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Siamês"
+ },
+ "gato-persa-e-exotico": {
+  "titulo": "Persa e Exótico",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "O Persa é calmo, carinhoso e de pelo longo. O Exótico segue o mesmo padrão do Persa, mas tem pelo curto. O Persa pesa perto de 4 kg.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "O Persa é calmo, carinhoso e de pelo longo. O Exótico segue o mesmo padrão do Persa, mas tem pelo curto. O Persa pesa perto de 4 kg."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/PER_Adele_Fleur_de_Mireille_%2811338493856%29.jpg/960px-PER_Adele_Fleur_de_Mireille_%2811338493856%29.jpg",
+    "x": "Gato Persa.",
+    "credito": "Foto: Nickolas Titkov, CC BY-SA 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No levantamento do Reino Unido, a expectativa de vida dele ao nascer foi de 11 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3, 4]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Rins: podem herdar os rins policísticos, que podem levar à falência do rim. Doença do rim foi a maior causa de morte do Persa num levantamento."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: lacrimejam muito e têm mais sequestro da córnea, uma mancha escura que dói."
+     },
+     {
+      "t": "li",
+      "x": "Respiração e dentes: o focinho achatado estreita a passagem do ar e aperta os dentes. Quanto mais achatado, pior."
+     },
+     {
+      "t": "li",
+      "x": "Pelo: foi o problema mais comum, em quase 13 de cada 100 num ano. Dá nó e bola de pelo."
+     },
+     {
+      "t": "li",
+      "x": "Coração: cardiomiopatia hipertrófica, em que o músculo engrossa."
+     },
+     {
+      "t": "li",
+      "x": "Infecção: a PIF é mais comum em gatos de raça, como o Persa."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 5, 6, 7, 8, 9, 10]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Avise o veterinário antes de qualquer anestesia se ele ronca ou respira com barulho."
+     },
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [7]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Escove o Persa todo dia e limpe o canto dos olhos com pano macio e úmido."
+     },
+     {
+      "t": "li",
+      "x": "Olho fechado, com mancha ou muita secreção: vá ao veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Pergunte sobre o ultrassom dos rins e o teste genético, principalmente antes de cruzar."
+     },
+     {
+      "t": "li",
+      "x": "Beber e urinar mais pode ser rim. Peça exame de sangue e de urina."
+     },
+     {
+      "t": "li",
+      "x": "Evite calor forte."
+     },
+     {
+      "t": "li",
+      "x": "Respiração rápida ou de boca aberta, ou patas de trás que param de repente: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Pergunte ao veterinário sobre o ecocardiograma, que mostra o coração. O gato pode ter a doença sem nenhum sinal."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 5, 6, 9]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. THE CAT FANCIERS' ASSOCIATION (CFA). Persian. Disponível em: https://cfa.org/breed/persian/. Acesso em: 17 dez. 2026.",
+   "2. THE CAT FANCIERS' ASSOCIATION (CFA). Exotic. Disponível em: https://cfa.org/breed/exotic/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC6748978/. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC11156239/. Acesso em: 17 dez. 2026.",
+   "5. MSD VETERINARY MANUAL. Congenital and inherited disorders of the urinary system in cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/kidney-and-urinary-tract-disorders-of-cats/congenital-and-inherited-disorders-of-the-urinary-system-in-cats. Acesso em: 16 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. Disorders of the Cornea in Cats. Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/eye-disorders-of-cats/disorders-of-the-cornea-in-cats?ruleredirectid=458. Acesso em: 17 dez. 2026.",
+   "7. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC6680495/. Acesso em: 17 dez. 2026.",
+   "8. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. The Danger of Hairballs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/danger-hairballs. Acesso em: 17 dez. 2026.",
+   "9. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypertrophic cardiomyopathy. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy. Acesso em: 16 dez. 2026.",
+   "10. MSD VETERINARY MANUAL. Feline Infectious Peritonitis (FIP). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-infectious-peritonitis-fip. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Persa e Exótico"
+ },
+ "gato-maine-coon": {
+  "titulo": "Maine Coon",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É americano e um dos maiores gatos: o macho pode passar de 9 kg. É sociável e carinhoso.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É americano e um dos maiores gatos: o macho pode passar de 9 kg. É sociável e carinhoso."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Tortie_maine_coon_in_grass.jpg/960px-Tortie_maine_coon_in_grass.jpg",
+    "x": "Maine Coon.",
+    "credito": "Foto: Cobaltxstrike, CC0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No levantamento do Reino Unido, a expectativa de vida ao nascer foi de quase 10 anos."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Coração: cardiomiopatia hipertrófica, em que o músculo engrossa. Cerca de 4 em cada 10 carregam uma alteração genética ligada à doença, e nem todos adoecem. O risco é maior em quem tem duas cópias."
+     },
+     {
+      "t": "li",
+      "x": "Quadril: em gatos que fizeram radiografia de triagem, 37 em cada 100 tinham algum sinal de displasia. Piora com a idade e com o peso."
+     },
+     {
+      "t": "li",
+      "x": "Bola de pelo: gato de pelo longo pode ter mais risco."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3, 4, 5, 6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Respiração rápida ou de boca aberta, ou patas de trás que param de repente: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Pergunte ao veterinário sobre o ecocardiograma, que mostra o coração. O gato pode ter a doença sem nenhum sinal."
+     },
+     {
+      "t": "li",
+      "x": "Parou de pular, manca ou anda duro: peça exame do quadril."
+     },
+     {
+      "t": "li",
+      "x": "Grande não é gordo: mantenha o peso que o veterinário indicar."
+     },
+     {
+      "t": "li",
+      "x": "Penteie 2 ou 3 vezes por semana."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. THE CAT FANCIERS' ASSOCIATION (CFA). Maine Coon Cat. Disponível em: https://cfa.org/breed/maine-coon-cat/. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC11156239/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7255676/. Acesso em: 17 dez. 2026.",
+   "4. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypertrophic cardiomyopathy. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy. Acesso em: 16 dez. 2026.",
+   "5. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC6868272/. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Is Your Cat Slowing Down? Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/your-cat-slowing-down. Acesso em: 17 dez. 2026.",
+   "7. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. The Danger of Hairballs. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/danger-hairballs. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Maine Coon"
+ },
+ "gato-angora-turco": {
+  "titulo": "Angorá Turco",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Veio da Turquia. É elegante, curioso, ativo e muito apegado à família.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Veio da Turquia. É elegante, curioso, ativo e muito apegado à família."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Turkish_Angora_in_Ankara_Zoo_%28AO%C3%87%29.JPG/960px-Turkish_Angora_in_Ankara_Zoo_%28AO%C3%87%29.JPG",
+    "x": "Angorá Turco.",
+    "credito": "Foto: Ankarakediler, CC BY 3.0, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "A associação americana de criadores (CFA) diz que a raça não tem doença própria conhecida."
+     },
+     {
+      "t": "li",
+      "x": "O gato branco pode nascer surdo, ainda mais se tem olho azul."
+     },
+     {
+      "t": "li",
+      "x": "Gato branco também tem mais câncer de pele por causa do sol, em orelha e nariz."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Se ele não reage a barulho, peça uma avaliação da audição. Gato surdo deve viver dentro de casa."
+     },
+     {
+      "t": "li",
+      "x": "Se ele é branco, evite sol forte. Ferida na orelha ou no nariz que não sara pede consulta logo."
+     },
+     {
+      "t": "li",
+      "x": "Dê altura para subir e brincadeira todo dia."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. THE CAT FANCIERS' ASSOCIATION (CFA). Turkish Angora. Disponível em: https://cfa.org/breed/turkish-angora/. Acesso em: 17 dez. 2026.",
+   "2. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Ask Elizabeth: White Cats and Blindness/Deafness. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ask-elizabeth-white-cats-and-blindnessdeafness. Acesso em: 17 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Squamous Cell Cancer: Dangerous. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/squamous-cell-cancer-dangerous. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Angorá Turco"
+ },
+ "gato-ragdoll": {
+  "titulo": "Ragdoll",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É um gato grande, de pelo semilongo, calmo e carinhoso.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É um gato grande, de pelo semilongo, calmo e carinhoso."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ragdoll_from_Gatil_Ragbelas.jpg",
+    "x": "Ragdoll.",
+    "credito": "Foto: Simone Johnsson, CC BY-SA 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "Num levantamento do Reino Unido, o peso do adulto ficou perto de 4,5 kg, e a metade dos que morreram passou dos 12 anos e 10 meses."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Coração: cardiomiopatia hipertrófica. Uma variante de um gene, achada na raça, aumenta o risco, ainda mais com duas cópias."
+     },
+     {
+      "t": "li",
+      "x": "Boca: doença da gengiva foi o problema mais comum, em quase 9 de cada 100 num ano."
+     },
+     {
+      "t": "li",
+      "x": "Barriga e peso: diarreia e obesidade vêm logo depois."
+     },
+     {
+      "t": "li",
+      "x": "Rins: foram a maior causa entre as mortes com motivo registrado nesse levantamento."
+     },
+     {
+      "t": "li",
+      "x": "Infecção: a PIF é mais comum em gatos de raça, como o Ragdoll."
+     },
+     {
+      "t": "li",
+      "x": "Sangue: num levantamento da Itália, 5 em cada 100 tinham sangue B e 18 em cada 100, o raro AB."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Peça a tipagem do sangue antes de uma transfusão ou de cruzar. Se a mãe tem sangue B e o filhote tem A, o primeiro leite pode causar uma anemia que mata o filhote."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [5, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Respiração rápida ou de boca aberta, ou patas de trás que param de repente: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Pergunte ao veterinário sobre o ecocardiograma, que mostra o coração. O gato pode ter a doença sem nenhum sinal."
+     },
+     {
+      "t": "li",
+      "x": "Escove os dentes e peça exame da boca em toda consulta. Se a gengiva está vermelha ou dói, vá ao veterinário antes de escovar."
+     },
+     {
+      "t": "li",
+      "x": "Controle o peso e escove o pelo."
+     },
+     {
+      "t": "li",
+      "x": "No gato mais velho, pergunte sobre exame dos rins."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC12587670/. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7255676/. Acesso em: 17 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypertrophic cardiomyopathy. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy. Acesso em: 16 dez. 2026.",
+   "4. MSD VETERINARY MANUAL. Feline Infectious Peritonitis (FIP). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-infectious-peritonitis-fip. Acesso em: 17 dez. 2026.",
+   "5. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC10741281/. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Anemia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ask-elizabeth-hereditary-anemia. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Ragdoll"
+ },
+ "gato-sphynx": {
+  "titulo": "Sphynx",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É o gato sem pelo. O peso fica perto de 5 kg.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É o gato sem pelo. O peso fica perto de 5 kg."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Arete-Walking_and_thinking_%283562719739%29.jpg/960px-Arete-Walking_and_thinking_%283562719739%29.jpg",
+    "x": "Sphynx.",
+    "credito": "Foto: Quinton Moran, CC BY-SA 2.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No levantamento do Reino Unido, a expectativa de vida ao nascer foi de quase 7 anos, a menor entre as raças analisadas. A conta veio de só 18 gatos, então o número pode mudar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Coração: num levantamento da Nova Zelândia com 55 gatos que pareciam saudáveis, cerca de 4 em cada 10 tinham ou vieram a ter cardiomiopatia hipertrófica."
+     },
+     {
+      "t": "li",
+      "x": "Músculos: pode herdar uma síndrome miastênica, que causa fraqueza no filhote. Existe teste genético."
+     },
+     {
+      "t": "li",
+      "x": "Pele: o câncer de pele ligado ao sol aparece mais em áreas sem pelo ou de pelo ralo."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Peça a tipagem do sangue antes de uma transfusão ou de cruzar. Se a mãe tem sangue B e o filhote tem A, o primeiro leite pode causar uma anemia que mata o filhote."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [6]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Respiração rápida ou de boca aberta, ou patas de trás que param de repente: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Pergunte ao veterinário sobre o ecocardiograma, que mostra o coração. O gato pode ter a doença sem nenhum sinal."
+     },
+     {
+      "t": "li",
+      "x": "No Sphynx, vale repetir o exame do coração ao longo da vida, porque a doença pode surgir depois."
+     },
+     {
+      "t": "li",
+      "x": "Filhote que cansa fácil, abaixa a cabeça ou fica fraco: leve ao veterinário."
+     },
+     {
+      "t": "li",
+      "x": "Proteja do frio e do sol. Pergunte ao veterinário como limpar a pele e as orelhas."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 4]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC11428990/. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC11156239/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7255676/. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC4556666/. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Squamous Cell Cancer: Dangerous. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/squamous-cell-cancer-dangerous. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Anemia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ask-elizabeth-hereditary-anemia. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Sphynx"
+ },
+ "gato-british-shorthair": {
+  "titulo": "British Shorthair",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É o gato inglês de pelo curto e denso, corpo forte e jeito tranquilo.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É o gato inglês de pelo curto e denso, corpo forte e jeito tranquilo."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Mystica_from_British_Empire_Cattery.jpg/960px-Mystica_from_British_Empire_Cattery.jpg",
+    "x": "British Shorthair.",
+    "credito": "Foto: BritishEmpire, CC BY-SA 3.0, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Coração: está entre as raças com mais cardiomiopatia hipertrófica."
+     },
+     {
+      "t": "li",
+      "x": "Sangue: é uma das raças com mais sangue B. Num levantamento do Reino Unido, quase 6 em cada 10 tinham. Em outros lugares foram 2 ou 3 em cada 10."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 3, 4, 5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Peça a tipagem do sangue antes de uma transfusão ou de cruzar. Se a mãe tem sangue B e o filhote tem A, o primeiro leite pode causar uma anemia que mata o filhote."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [4, 6]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Respiração rápida ou de boca aberta, ou patas de trás que param de repente: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Pergunte ao veterinário sobre o ecocardiograma, que mostra o coração. O gato pode ter a doença sem nenhum sinal."
+     },
+     {
+      "t": "li",
+      "x": "Controle o peso e chame para brincar todo dia."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. THE CAT FANCIERS' ASSOCIATION (CFA). British Shorthair. Disponível em: https://cfa.org/breed/british-shorthair/. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7255676/. Acesso em: 17 dez. 2026.",
+   "3. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypertrophic cardiomyopathy. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy. Acesso em: 16 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC10741281/. Acesso em: 17 dez. 2026.",
+   "5. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC9202916/. Acesso em: 17 dez. 2026.",
+   "6. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Anemia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ask-elizabeth-hereditary-anemia. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "British Shorthair"
+ },
+ "gato-bengal": {
+  "titulo": "Bengal",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "Nasceu do cruzamento do gato doméstico com o gato-leopardo asiático. É ativo e curioso.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "Nasceu do cruzamento do gato doméstico com o gato-leopardo asiático. É ativo e curioso."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Paintedcats_Red_Star_standing.jpg/960px-Paintedcats_Red_Star_standing.jpg",
+    "x": "Bengal.",
+    "credito": "Foto: Lightburst, CC BY-SA 4.0, Wikimedia Commons."
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Sobre a raça",
+    "blocos": [
+     {
+      "t": "p",
+      "x": "No levantamento do Reino Unido, a expectativa de vida ao nascer foi de 8 anos e meio."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1, 2, 3]"
+     }
+    ]
+   },
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Coração: está entre as raças com mais cardiomiopatia hipertrófica."
+     },
+     {
+      "t": "li",
+      "x": "Olhos: existe uma atrofia da retina descoberta na raça, que cega aos poucos. Só adoece quem tem duas cópias da variante ligada a essa doença."
+     },
+     {
+      "t": "li",
+      "x": "Infecção: a PIF é mais comum em gatos de raça, como o Bengal."
+     },
+     {
+      "t": "li",
+      "x": "Sangue: num levantamento do Reino Unido, os 100 Bengals testados tinham sangue A."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2, 4, 5, 6, 7]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Respiração rápida ou de boca aberta, ou patas de trás que param de repente: é emergência, vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Pergunte ao veterinário sobre o ecocardiograma, que mostra o coração. O gato pode ter a doença sem nenhum sinal."
+     },
+     {
+      "t": "li",
+      "x": "Pupila sempre grande ou esbarrar nas coisas aos poucos: peça exame dos olhos. Perda de visão de repente ou desorientação: vá na hora."
+     },
+     {
+      "t": "li",
+      "x": "Dê altura, brinquedo de caça e atenção todo dia. Sem gastar energia, ele pode se estressar."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [5]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. THE CAT FANCIERS' ASSOCIATION (CFA). Bengal. Disponível em: https://cfa.org/breed/bengal/. Acesso em: 17 dez. 2026.",
+   "2. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC9202916/. Acesso em: 17 dez. 2026.",
+   "3. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC11156239/. Acesso em: 17 dez. 2026.",
+   "4. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7255676/. Acesso em: 17 dez. 2026.",
+   "5. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Hypertrophic cardiomyopathy. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy. Acesso em: 16 dez. 2026.",
+   "6. MSD VETERINARY MANUAL. Feline Infectious Peritonitis (FIP). Rahway: Merck & Co. Disponível em: https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-infectious-peritonitis-fip. Acesso em: 17 dez. 2026.",
+   "7. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC10741281/. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Bengal"
+ },
+ "gato-scottish-fold": {
+  "titulo": "Scottish Fold",
+  "aviso": "FALTA DE AR, GENGIVA AZULADA OU BRANCA, CONVULSÃO, ATROPELAMENTO OU QUEDA, GATO QUE FAZ FORÇA E NÃO URINA (SOBRETUDO O MACHO), 24 HORAS SEM COMER OU BEBER E SUSPEITA DE ENVENENAMENTO (LÍRIO, PARACETAMOL, ANTIPULGAS DE CÃO) SÃO URGÊNCIA: LEVE AO VETERINÁRIO IMEDIATAMENTE. ESTE APLICATIVO TRAZ APENAS INDICATIVOS E SUGESTÕES PARA CONSCIENTIZAR: NÃO FAZ DIAGNÓSTICO E NÃO SUBSTITUI OS CUIDADOS DE UM VETERINÁRIO.",
+  "resumo": "É o gato de orelha dobrada. A dobra que dá a fama à raça vem de um gene que também estraga a cartilagem das juntas.",
+  "inicio": [
+   {
+    "t": "resumo",
+    "x": "É o gato de orelha dobrada. A dobra que dá a fama à raça vem de um gene que também estraga a cartilagem das juntas."
+   },
+   {
+    "t": "img",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tabby_Scottish_Fold_cat.jpg/960px-Tabby_Scottish_Fold_cat.jpg",
+    "x": "Scottish Fold.",
+    "credito": "Foto: TheNightmareOfRosguill, CC0, Wikimedia Commons."
+   },
+   {
+    "t": "p",
+    "x": "Fontes: [1]"
+   }
+  ],
+  "secoes": [
+   {
+    "titulo": "Predisposições da raça",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Juntas e ossos: o gene da orelha dobrada pode causar a osteocondrodisplasia, doença das juntas que dói e piora com o tempo. Uma cópia do gene já pode bastar. Os sinais e a gravidade variam de um gato para outro."
+     },
+     {
+      "t": "li",
+      "x": "Num levantamento com 1.131 gatos da Austrália, 12 tinham o diagnóstico e 64, a suspeita. Os casos confirmados apareceram quase sempre até os 2 anos e meio."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1]"
+     }
+    ]
+   },
+   {
+    "titulo": "Remédio e anestesia",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Nas fontes que lemos, nenhum remédio aparece como risco próprio desta raça. Isso não quer dizer que não exista. Nunca dê remédio por conta própria."
+     },
+     {
+      "t": "li",
+      "x": "Peça a tipagem do sangue antes de uma transfusão ou de cruzar. Se a mãe tem sangue B e o filhote tem A, o primeiro leite pode causar uma anemia que mata o filhote."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [2]"
+     }
+    ]
+   },
+   {
+    "titulo": "O que fazer em casa e pedir ao veterinário",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Não pula mais, anda duro, manca ou tem o rabo duro: peça exame e radiografia."
+     },
+     {
+      "t": "li",
+      "x": "Não cruze gatos de orelha dobrada."
+     },
+     {
+      "t": "li",
+      "x": "Use caixa de areia de borda baixa e degrau para subir no sofá."
+     },
+     {
+      "t": "p",
+      "x": "Fontes: [1]"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuidados de todo gato",
+    "blocos": [
+     {
+      "t": "li",
+      "x": "Sinais vitais, urgências, filhote, adulto e idoso, doenças comuns, tóxicos, vacinas e leis estão no guia Gatos (geral)."
+     }
+    ]
+   }
+  ],
+  "referencias": [
+   "1. PUBMED CENTRAL (PMC). Artigo científico. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC10685627/. Acesso em: 17 dez. 2026.",
+   "2. CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE. Anemia. Disponível em: https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ask-elizabeth-hereditary-anemia. Acesso em: 17 dez. 2026."
+  ],
+  "nome": "Scottish Fold"
  }
 };
